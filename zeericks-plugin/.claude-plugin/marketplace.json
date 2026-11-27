@@ -1,0 +1,13 @@
+{
+  "name": "zeericks-local",
+  "owner": {
+    "name": "MACHUNGO ERICK"
+  },
+  "plugins": [
+    {
+      "name": "zeericks",
+      "source": "./",
+      "description": "ZeeRicks task authoring"
+    }
+  ]
+}

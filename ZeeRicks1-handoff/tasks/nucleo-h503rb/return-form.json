@@ -1,0 +1,134 @@
+{
+  "type": "nucleo-h503rb",
+  "rules": "Every field needs a value, or \"not used\" with a reason. proof is the command and exit code that ran it, or \"NOT RUN: reason\". See DELIVERY.md.",
+  "limits": {
+    "wrong_answers_min": 1,
+    "wrong_answers_max": 3,
+    "steps_max": 20
+  },
+  "fields": [
+    {
+      "screen": "3.1",
+      "field": "task files",
+      "path": "environment/data/task/",
+      "required": true,
+      "value": null,
+      "proof": null,
+      "note": "starter project, bug report or change request, bench log, datasheet extracts, drivers or register notes. Flat, no nested folders."
+    },
+    {
+      "screen": "3.1",
+      "field": "setup hook",
+      "path": "hooks/setup.sh",
+      "required": false,
+      "value": null,
+      "proof": null,
+      "note": ""
+    },
+    {
+      "screen": "3.1",
+      "field": "teardown hook",
+      "path": "hooks/teardown.sh",
+      "required": false,
+      "value": null,
+      "proof": null,
+      "note": ""
+    },
+    {
+      "screen": "4.1",
+      "field": "title",
+      "path": "title.txt",
+      "required": true,
+      "value": null,
+      "proof": null,
+      "note": ""
+    },
+    {
+      "screen": "4.2",
+      "field": "context",
+      "path": "agent/CONTEXT.md",
+      "required": false,
+      "value": null,
+      "proof": null,
+      "note": "who it is for, data layout, answer format"
+    },
+    {
+      "screen": "4.3",
+      "field": "prompt",
+      "path": "agent/PROMPT.md",
+      "required": true,
+      "value": null,
+      "proof": null,
+      "note": "as the engineer would receive it; no cause, method or grading hint"
+    },
+    {
+      "screen": "5.1",
+      "field": "steps",
+      "path": "references/steps.md",
+      "required": true,
+      "value": null,
+      "proof": null,
+      "note": "idea in one sentence, the trap, which checks catch it, anything measured on the bench"
+    },
+    {
+      "screen": "5.2",
+      "field": "answer paths",
+      "path": [
+        "/app/<project>/"
+      ],
+      "required": true,
+      "value": null,
+      "proof": null,
+      "note": "replaces /app/answer.txt"
+    },
+    {
+      "screen": "5.2",
+      "field": "correct answer",
+      "path": "references/gold.py",
+      "required": true,
+      "value": null,
+      "proof": null,
+      "note": ""
+    },
+    {
+      "screen": "5.3",
+      "field": "common mistakes",
+      "path": [
+        "references/naive_a.py"
+      ],
+      "required": true,
+      "value": null,
+      "proof": null,
+      "note": "one mistake each; first line a comment naming it"
+    },
+    {
+      "screen": "5.4",
+      "field": "verifier files",
+      "path": [
+        "verifier/report.py"
+      ],
+      "required": true,
+      "value": null,
+      "proof": null,
+      "note": "report.py writes /out/reward.json. BLOCKED: bench input format unknown"
+    },
+    {
+      "screen": "5.4",
+      "field": "scored steps",
+      "path": "form only",
+      "required": false,
+      "value": null,
+      "proof": null,
+      "note": "statement, check name in report or judge, mistakes that get it wrong"
+    },
+    {
+      "screen": "-",
+      "field": "handoff for taskers",
+      "path": "HANDOFF.md",
+      "required": true,
+      "value": null,
+      "proof": null,
+      "note": "dependency map and safe edits (AUTHORING-QUALITY.md)"
+    }
+  ]
+}

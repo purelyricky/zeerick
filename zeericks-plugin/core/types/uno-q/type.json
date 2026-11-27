@@ -1,0 +1,49 @@
+{
+  "id": "uno-q",
+  "short": "uno",
+  "family": "firmware",
+  "title": "Arduino UNO Q (Arduino sketch on Zephyr)",
+  "image": "ghcr.io/talentrator/dop-docker-images/arduino-unoq@sha256:b573aa9a42038a6b028ced9779d5d71cc0b561c78174b979d86e9e5702d9f00f",
+  "image_download_gb": 0.34,
+  "cpus": 4,
+  "memory": "8g",
+  "grade_timeout_s": 900,
+  "smoke": "unoq-smoke-test",
+  "domains": [
+    "fw-uno-q"
+  ],
+  "requires_standard": false,
+  "answer_paths": [],
+  "reference_command": "python3",
+  "build": "unoq-build",
+  "entry": ".ino",
+  "answer_example": "/app/mysketch/",
+  "serial_input": "/app/serial.log",
+  "failure_categories": [
+    "wrong_answer",
+    "no_submission",
+    "no_answer_file",
+    "build_failed",
+    "tests_failed",
+    "not_measured",
+    "tampering",
+    "budget_breach"
+  ],
+  "handout_extensions": [
+    ".ino",
+    ".c",
+    ".h",
+    ".cpp",
+    ".txt",
+    ".md",
+    ".csv",
+    ".log",
+    ".slcp",
+    ".cmake",
+    "makefile",
+    ".ld",
+    ".s",
+    ".json"
+  ],
+  "forbidden_handout_extensions": []
+}

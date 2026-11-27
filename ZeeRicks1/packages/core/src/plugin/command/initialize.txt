@@ -1,0 +1,39 @@
+Create or update `AGENTS.md` for this ZeeRicks1 workspace.
+
+This folder is usually an authoring workspace, not a code repository: the work is producing CAD tasks for the Hashlist task builder (FreeCAD CLI), and the operator ends up with `submit/<task-id>/`. `AGENTS.md` is loaded into every session here, so it must tell a fresh session what the goal is, how the pipeline runs, where things live and what it must never do.
+
+User-provided focus or constraints (honor these):
+$ARGUMENTS
+
+## How to investigate
+
+Read these first, and trust what they say over any older prose:
+- the existing `AGENTS.md` at `${path}`, if there is one
+- `zeericks1.json`, `opencode.jsonc` and `.opencode/command/*.md` (the slash commands this workspace offers)
+- `status/deferred.json`: which integrations (freecad, jev, research, make) are verified, pending or failed
+- `sources.json` or `sources.example.json`, and `intake.json` or `intake.example.json`
+- `work/*/state.json` and the tail of each `journal.jsonl`: which tasks exist and where they stopped
+- `submit/` and `fixture-out/`: what is a real package and what is a test run
+- the output of the `doctor` command, if the existing `AGENTS.md` shows how to run the CLI
+
+If the workspace is actually a code repository (a `package.json`, a `src/` tree, no `work/` or `status/`), say so and write the file for that repository instead, using its manifests, scripts and CI as the source of truth.
+
+## What the file must carry
+
+- The goal in two sentences: what the operator types, what they get.
+- The seven pipeline stages (propose, ground, invent part, author, quality review, lean gate, export) in one line each, and the fact that they are deterministic and run with `make`.
+- The task design rules in short: name the standard and edition without the clause, every scored number sourced with an explicit allowance, thresholds not topology, observable requirements only, STEP and text handouts only, the excluded examples.
+- A folder map, the exact command prefix for the CLI, the slash commands, and the `make` exit codes.
+- The hard rules: never press Verify, Run or Submit; never present fake, synthetic or fixture output as a real package; never invent a limit, clause or source; keep the AI-authored label; change markers only through `selftest`; when a capability is missing, name it and stop.
+- What is blocked right now, taken from `status/deferred.json`, and what the operator must provide. Mark it as a snapshot with today's date so it can be refreshed.
+
+## Questions
+
+Only ask the operator something the workspace cannot answer. Use the `question` tool for one short batch at most. Good questions: which standards or books they have rights to use, which models they run tasks against, naming conventions for task ids.
+
+## Writing rules
+
+- Keep it compact. Every line should answer: "Would an agent likely get this wrong without it?" If not, leave it out.
+- Prefer exact paths, commands and exit codes over prose. Exclude generic advice, tutorials and long file trees.
+- Never put a secret, an API key or a consent reference's contents in the file.
+- If `AGENTS.md` already exists at `${path}`, improve it in place. Keep verified guidance, delete stale claims (especially a status snapshot that no longer matches `status/deferred.json`), and reconcile it with the workspace as it is now.

@@ -1,0 +1,20 @@
+{
+  "jev": {
+    "model": "jev-1.14.0",
+    "key_file": "../pinecone.md"
+  },
+  "embedder": {
+    "kind": "pinecone",
+    "model": "llama-text-embed-v2",
+    "dim": 1024
+  },
+  "generator": {
+    "kind": "app"
+  },
+  "domain": "cad",
+  "store": "pinecone",
+  "pinecone": {
+    "key_file": "../pinecone.md",
+    "index": "zeericks1"
+  }
+}

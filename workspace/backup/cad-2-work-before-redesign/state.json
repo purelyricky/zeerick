@@ -1,0 +1,45 @@
+{
+  "id": "cad-2-20261127-0004",
+  "type": "cad-freecad",
+  "brief_confirmed": false,
+  "created": "2026-11-26T23:04:03.164Z",
+  "ai_authored": true,
+  "fixture_run": false,
+  "phase": "done",
+  "ideas": 2,
+  "card_passed": false,
+  "rejected": [
+    {
+      "idea": "Design a one-piece instrument mounting bridge that seats supplied headed flight bolts without allowing their under-head fillets to foul the bridge while retaining bearing under each head.",
+      "why": [
+        "the draft prompt gives the deciding step away",
+        "too easy: following the prompt literally passes every check",
+        "The prompt tells solvers to use the bolts’ actual shapes rather than generic cylinders, while grading checks geometric interference and head seating. A strong solver can satisfy those checks by following that instruction and inspecting the STEP solids, without finding the unstated standard step. Choose a less directly exposed deciding step and remove the targeted hint."
+      ]
+    },
+    {
+      "idea": "Design a one-piece pivot bolt for a freely rotating flight linkage that offers positive mechanical retention despite negligible joint preload.",
+      "why": [
+        "the second source does not show the same rule",
+        "it cannot be graded on one static part",
+        "The second passage says the nut needs a locking mechanism, but does not distinguish mechanical locking from prevailing-torque or adhesive locking. Replace it with a source showing engineers apply the same mechanical-locking rule to a rotating pivot bolt.",
+        "The proposed head safety-wire hole tied to a fixed adjacent anchor conflicts with the cited standard's advice to wire the nut and bolt to each other exclusively. Remove that accepted option or provide a compliant arrangement.",
+        "The proposed checks include whether the assembly retains the joint and permits rotation, but only the bolt is saved. Restrict grading to geometrically measurable bolt features and clearances, and state which assembly properties are requirements rather than static checks."
+      ]
+    }
+  ],
+  "authored": true,
+  "review_tokens": 40440,
+  "repairs": 0,
+  "calls": 76,
+  "tokens": {
+    "input": 144142,
+    "output": 19545,
+    "reasoning": 8267,
+    "cacheRead": 1408128
+  },
+  "cost": 0,
+  "minutes": 24.8259,
+  "findings": [],
+  "improved": true
+}

@@ -1,0 +1,133 @@
+{
+  "blocking": [
+    "checker: Remove the invented minimum head thickness, 9 mm head sampling requirement and z=-5.05 envelope allowance; grade capture against the stated interface and z=-5..35 envelope.",
+    "checker: Check the full bore interface against diameter 8 mm rather than accepting radius 4.08 mm at seven isolated stations.",
+    "checker: Remove the invented requirement for a shank through z=33; require the specified nut engagement and projection beyond z=28.",
+    "checker: Require a passage that accommodates the nominal 2 mm pin, and allow any accessible position beyond the nut within the envelope rather than only the six sampled heights.",
+    "attacker: Check the complete shank-to-bore clearance, not only cardinal sample points, to prevent interfering fins from passing.",
+    "attacker: Verify that the threaded region fits the specified 6.5 mm nominal nut and that the cotter passage admits the specified 2 mm pin.",
+    "attacker: Remove the unsupported minimum head thickness and z=33 tail requirement; assess head capture and accessible retention against the stated assembly dimensions instead.",
+    "attacker: Require the delivered generating script as well as the FCStd file.",
+    "judge: Replace the seven-point bore-fit test with full-region clearance checks; an interfering shank can currently pass.",
+    "judge: Remove unsupported geometry requirements, including the minimum head thickness and material through z=33. Valid bolts with a thinner head or shorter projecting end currently fail.",
+    "judge: Check compatibility with the 6.5 mm nominal nut and a passage that admits the 2 mm pin. The current tests can pass an undersized tail or pin hole.",
+    "judge: Do not require every valid locking arrangement to have a cotter hole at one of six stations. Accept other standard-compliant mechanical locking arrangements, and assess an accessible cotter passage anywhere suitable beyond the nut."
+  ],
+  "warnings": [
+    "reader: The available cotter-pin stock and emphasis on rotation strongly point toward a mechanical locking provision, though the prompt does not explicitly prescribe one.",
+    "reader: The assembled joint’s retention and free rotation cannot be demonstrated by the bolt CAD alone; the prompt appropriately reserves those checks for assembly qualification.",
+    "judge: The required generating script is not graded; confirm its delivery outside the geometry checks."
+  ],
+  "replies": {
+    "reader": {
+      "obligations": [
+        "Deliver one replaceable pivot bolt as /app/part.FCStd and its generating script as /app/part.py.",
+        "Fit the supplied linkage bores and coordinate frame, provide an unobstructed head bearing face at z=0, accommodate the specified washer and nut, extend the threaded end through the nut, and stay within z=-5..35.",
+        "Design the bolt’s threaded fastening arrangement to meet applicable NASA-STD-5020B revision B requirements while allowing a freely rotating, negligibly preloaded pivot. Do not model the service hardware."
+      ],
+      "idea_given_away": false,
+      "pass": true,
+      "blocking": [],
+      "warnings": [
+        "The available cotter-pin stock and emphasis on rotation strongly point toward a mechanical locking provision, though the prompt does not explicitly prescribe one.",
+        "The assembled joint’s retention and free rotation cannot be demonstrated by the bolt CAD alone; the prompt appropriately reserves those checks for assembly qualification."
+      ]
+    },
+    "checker": {
+      "recomputed": [
+        {
+          "check": "single_bolt",
+          "your_limit": "One valid visible bolt solid.",
+          "their_limit": "One valid visible bolt solid.",
+          "agree": true
+        },
+        {
+          "check": "head_capture",
+          "your_limit": "Head bearing face at z=0; overall envelope z=-5..35. No minimum head thickness or 9 mm head diameter is specified.",
+          "their_limit": "ZMin -5.05..-2; head material at radius 4.5 mm and z=-0.4.",
+          "agree": false
+        },
+        {
+          "check": "bearing_fit",
+          "your_limit": "Shank must fit the 8 mm through-bores across z=0..21 (radius no greater than 4 mm).",
+          "their_limit": "Seven axial samples; material permitted up to radius 4.08 mm at each sample.",
+          "agree": false
+        },
+        {
+          "check": "nut_seat",
+          "your_limit": "6.5 mm nominal threaded region extends through the nut ending at z=28 and projects beyond it; no 5 mm projection is specified.",
+          "their_limit": "Material required through z=33, with ZMax at least 33.",
+          "agree": false
+        },
+        {
+          "check": "pin_passage",
+          "your_limit": "A through-passage beyond the nut must accommodate nominal 2 mm cotter-pin stock; no specified axial station.",
+          "their_limit": "Tests a 1.8 mm diameter probe only at z=29.5..32, accepting up to 0.12 mm³ intersection.",
+          "agree": false
+        }
+      ],
+      "second_source_same_rule": true,
+      "pass": false,
+      "blocking": [
+        "Remove the invented minimum head thickness, 9 mm head sampling requirement and z=-5.05 envelope allowance; grade capture against the stated interface and z=-5..35 envelope.",
+        "Check the full bore interface against diameter 8 mm rather than accepting radius 4.08 mm at seven isolated stations.",
+        "Remove the invented requirement for a shank through z=33; require the specified nut engagement and projection beyond z=28.",
+        "Require a passage that accommodates the nominal 2 mm pin, and allow any accessible position beyond the nut within the envelope rather than only the six sampled heights."
+      ],
+      "warnings": []
+    },
+    "attacker": {
+      "cheats": [
+        "A 7.8 mm shank with diagonal fins extending beyond the 8 mm bore passes bearing_fit: the grader samples only four radial directions. Check clearance around the full circumference and along all three members.",
+        "A tail narrower than the specified 6.5 mm nominal thread can pass nut_seat because material is required only at radius 2.5 mm. Check compatibility with the available nut.",
+        "A roughly 1.8 mm cross-hole can satisfy the 0.90 mm-radius pin probe but cannot accept the nominal 2 mm cotter pin. Check a passage sized for that pin.",
+        "A passing FCStd can be submitted without the required /app/part.py; the grader never checks for the script."
+      ],
+      "valid_designs_failed": [
+        "A sound head extending from z=-1.5 to 0 fails head_capture solely because the grader requires ZMin at or below -2, although the brief specifies no minimum head thickness.",
+        "A bolt ending at z=31.5, with its nut seated through z=28 and an accessible cotter hole centered at z=29.5, fails nut_seat because the grader requires material at z=33 and ZMax at least 33."
+      ],
+      "pass": false,
+      "blocking": [
+        "Check the complete shank-to-bore clearance, not only cardinal sample points, to prevent interfering fins from passing.",
+        "Verify that the threaded region fits the specified 6.5 mm nominal nut and that the cotter passage admits the specified 2 mm pin.",
+        "Remove the unsupported minimum head thickness and z=33 tail requirement; assess head capture and accessible retention against the stated assembly dimensions instead.",
+        "Require the delivered generating script as well as the FCStd file."
+      ],
+      "warnings": []
+    },
+    "judge": {
+      "causes": {
+        "a": false,
+        "b": false,
+        "c": false,
+        "d": false
+      },
+      "mistakes_realistic": true,
+      "derivable": true,
+      "decision": "repair",
+      "acceptance_percent": 30,
+      "pass": false,
+      "blocking": [
+        "Replace the seven-point bore-fit test with full-region clearance checks; an interfering shank can currently pass.",
+        "Remove unsupported geometry requirements, including the minimum head thickness and material through z=33. Valid bolts with a thinner head or shorter projecting end currently fail.",
+        "Check compatibility with the 6.5 mm nominal nut and a passage that admits the 2 mm pin. The current tests can pass an undersized tail or pin hole.",
+        "Do not require every valid locking arrangement to have a cotter hole at one of six stations. Accept other standard-compliant mechanical locking arrangements, and assess an accessible cotter passage anywhere suitable beyond the nut."
+      ],
+      "warnings": [
+        "The required generating script is not graded; confirm its delivery outside the geometry checks."
+      ]
+    }
+  },
+  "seen": {
+    "reader": "3d5eb7308627797e4b2bb032b8ee67a7b8eba31a36c60851b899a352d133ebca",
+    "checker": "078513817ff82df852d43f9ba6f04807f18639afd377c04558d1d6a09f20828e",
+    "attacker": "165c9854b738338d2dccf58cb387eb7e0044ccb72eb1ec4a2fc425e5595359b2",
+    "judge": "b1a4fe5488ba3ed4f25dadb47c1f9c2505051a68569e23e84b588b9830ba78c4"
+  },
+  "jev": {
+    "used": true,
+    "second_look": true
+  },
+  "estimate": 30
+}

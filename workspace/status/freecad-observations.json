@@ -1,0 +1,25 @@
+{
+  "at": "2026-11-27T00:23:51.541Z",
+  "runner": {
+    "kind": "docker",
+    "image": "ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c",
+    "version": "1.1.4",
+    "digest": "ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c",
+    "detail": "FreeCAD 1.1.4 Revision: 20260928 (Git shallow)"
+  },
+  "observations": {
+    "fcstd_entries": [
+      "Document.xml",
+      "Box.Shape.brp"
+    ],
+    "has_GuiDocument_xml": false,
+    "visibility_property": [
+      [
+        "Box",
+        true
+      ]
+    ],
+    "trivial_grade_seconds": 0.007,
+    "open_seconds": 0.007
+  }
+}

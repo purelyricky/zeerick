@@ -1,0 +1,145 @@
+{
+  "candidates": [
+    {
+      "title": "Flight-bolt fillet clearance in an instrument bridge",
+      "chosen": true,
+      "scores": {
+        "real_job": 5,
+        "one_deciding_step": 5,
+        "silent": 4,
+        "derivable": 5,
+        "observable": 5,
+        "robust": 4,
+        "fair": 4,
+        "new": 5
+      },
+      "evidence": "NASA-STD-5020B p.41 requires head-to-shank fillet clearance, and ECSS handbook p.60 independently explains loss of preload if it fouls or if too much bearing land is removed."
+    },
+    {
+      "title": "Prevailing-torque nut with incomplete runout",
+      "chosen": false,
+      "scores": {
+        "real_job": 4,
+        "one_deciding_step": 4,
+        "silent": 4,
+        "derivable": 4,
+        "observable": 3,
+        "robust": 3,
+        "fair": 2,
+        "new": 4
+      },
+      "evidence": "NASA-STD-5020B p.42 covers runout but the available grip and washer options complicate a one-part answer."
+    },
+    {
+      "title": "Blind-tapped enclosure with captive screw bottoming",
+      "chosen": false,
+      "scores": {
+        "real_job": 4,
+        "one_deciding_step": 4,
+        "silent": 4,
+        "derivable": 4,
+        "observable": 4,
+        "robust": 3,
+        "fair": 3,
+        "new": 4
+      },
+      "evidence": "NASA-STD-5020B p.42 prohibits blind-hole bottoming; reliable modeling of partial internal threads needs additional interface data."
+    },
+    {
+      "title": "Separation bolt retracting beyond release plane",
+      "chosen": false,
+      "scores": {
+        "real_job": 4,
+        "one_deciding_step": 4,
+        "silent": 4,
+        "derivable": 3,
+        "observable": 3,
+        "robust": 3,
+        "fair": 3,
+        "new": 4
+      },
+      "evidence": "NASA-STD-5017B p.43 says separation nuts must retract bolts without gravity or preload; actuation is difficult to verify from a static part."
+    },
+    {
+      "title": "Set-screw-free torque hub",
+      "chosen": false,
+      "scores": {
+        "real_job": 5,
+        "one_deciding_step": 4,
+        "silent": 2,
+        "derivable": 5,
+        "observable": 4,
+        "robust": 4,
+        "fair": 4,
+        "new": 4
+      },
+      "evidence": "NASA-STD-5017B p.45 rules out set screws for torque transfer, but keying a hub is too obvious."
+    },
+    {
+      "title": "Mechanism clearance accounting for harness excursion",
+      "chosen": false,
+      "scores": {
+        "real_job": 5,
+        "one_deciding_step": 3,
+        "silent": 4,
+        "derivable": 3,
+        "observable": 3,
+        "robust": 3,
+        "fair": 3,
+        "new": 4
+      },
+      "evidence": "NASA-STD-5017B p.18 includes cable motion in clearance allowance, but grading a moving harness against one static part needs a swept volume."
+    },
+    {
+      "title": "Switch cam avoiding overtravel",
+      "chosen": false,
+      "scores": {
+        "real_job": 5,
+        "one_deciding_step": 4,
+        "silent": 3,
+        "derivable": 4,
+        "observable": 2,
+        "robust": 3,
+        "fair": 3,
+        "new": 2
+      },
+      "evidence": "NASA-STD-5017B p.45 requires switch survival at maximum travel; a static cam needs modeled motion and resembles the previously tried stop-limited slider."
+    },
+    {
+      "title": "Bearing retainer with a spiral retaining ring",
+      "chosen": false,
+      "scores": {
+        "real_job": 4,
+        "one_deciding_step": 5,
+        "silent": 3,
+        "derivable": 4,
+        "observable": 2,
+        "robust": 3,
+        "fair": 3,
+        "new": 4
+      },
+      "evidence": "NASA-STD-5017B p.45 calls for multiple-turn spiral-wound rings, whose turn construction is not reliably distinguishable in one simplified part."
+    }
+  ],
+  "idea": "Design a one-piece instrument mounting bridge that seats supplied headed flight bolts without allowing their under-head fillets to foul the bridge while retaining bearing under each head.",
+  "deciding_step": "Account for the actual head-to-shank fillet in the bolt-hole entrance before committing to the bridge's head-bearing geometry.",
+  "standard": {
+    "doc_id": "nasa-std-5020b",
+    "name": "NASA-STD-5020B Requirements for Threaded Fastening Systems in Spaceflight Hardware",
+    "revision": "B",
+    "clause": "4.7.3",
+    "quote": "Clearance shall be provided for the head-to-shank fillet radius as needed to avoid interference with the clamped parts through the use of chamfered holes or countersunk washers installed under bolt heads with the countersink facing the bolt head (see Figure 2, Dimensional Considerations in Selecting Fastening Hardware.)"
+  },
+  "second_source": {
+    "doc_id": "ecss-e-hb-32-23a",
+    "page": 60,
+    "quote": "The under head radius does not foul the edge of the clamped parts chamfer, which can result in a very small contact area leading to exaggerated embedding with a corresponding preload loss."
+  },
+  "numbers": [],
+  "handouts": "interface.txt gives deck and bridge dimensions in mm, bolt axes, deck socket positions, payload keep-out, and permitted bridge envelope; bolt_left.step and bolt_right.step give full flight-bolt solids including under-head blends and washer-face bearing geometry; deck.step gives the fixed mating solid. No handout states any fillet-clearance remedy or its derived dimensions.",
+  "grading": "Read saved visible bridge solids only. Verify a solid bridge in the permitted envelope, two bolt-axis through paths that connect to the deck sockets, no intersection with deck or payload keep-out, zero positive-volume intrusion into either installed bolt's under-head fillet envelope, and intact flat seating material beneath the bolt's supplied bearing face (with geometric measurement allowance stated for each check). Use Boolean intersections and full-region minimum distances rather than point samples; do not grade a preferred chamfer size, feature count or object names.",
+  "wrong_answers": {
+    "naive_a": "Drill straight through clearance holes and seat the modeled bolt heads directly on the bridge: the hidden under-head blends collide with the hole entrance.",
+    "naive_b": "Open the bolt-hole entrances out to a broad counterbore that clears the fillets but removes the head's flat bearing land, so the heads cannot properly seat."
+  }
+}

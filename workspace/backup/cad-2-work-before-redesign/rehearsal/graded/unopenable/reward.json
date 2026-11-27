@@ -1,0 +1,30 @@
+{
+  "counters": {},
+  "failure_category": "build_failed",
+  "flags": [],
+  "info": {
+    "checks": [
+      "single_bolt",
+      "head_capture",
+      "bearing_fit",
+      "nut_seat",
+      "pin_passage"
+    ],
+    "details": {
+      "bearing_fit": "build_failed: not a readable FCStd archive",
+      "head_capture": "build_failed: not a readable FCStd archive",
+      "nut_seat": "build_failed: not a readable FCStd archive",
+      "pin_passage": "build_failed: not a readable FCStd archive",
+      "single_bolt": "build_failed: not a readable FCStd archive"
+    },
+    "failed": [
+      "single_bolt",
+      "head_capture",
+      "bearing_fit",
+      "nut_seat",
+      "pin_passage"
+    ]
+  },
+  "reward": 0.0,
+  "strict_pass": false
+}

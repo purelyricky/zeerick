@@ -1,0 +1,260 @@
+task zr1-20261126200442-ddf2 (cad-freecad)
+NOT CONFIRMED: that the platform's cad-freecad brief is unchanged. Read it there; pass --brief-unchanged once you have.
+budget: 110 model calls, 90 minutes
+tasker: authoring
+  step 1: zr1desk_box_run
+  step 1: zr1desk_idea_ledger
+  step 1: zr1desk_research_search
+  step 2: zr1desk_box_run
+  step 2: zr1desk_research_contents
+  step 2: zr1desk_research_contents
+  step 2: zr1desk_rule_search
+  step 3: zr1desk_research_read
+  step 3: zr1desk_research_read
+  step 3: zr1desk_research_search
+  step 3: zr1desk_box_run
+  step 4: zr1desk_research_search
+  step 4: zr1desk_research_search
+  step 4: zr1desk_rank_ideas
+  step 4: zr1desk_box_run
+  step 5: zr1desk_research_search
+  step 5: zr1desk_research_search
+  step 5: zr1desk_research_search
+  step 5: zr1desk_research_page
+  step 6: zr1desk_research_search
+  step 6: zr1desk_research_search
+  step 6: zr1desk_research_search
+  step 7: zr1desk_box_run
+  step 8: zr1desk_box_run
+  step 9: zr1desk_research_fetch
+  step 10: zr1desk_box_run
+  step 11: zr1desk_box_run
+  step 12: zr1desk_box_run
+  step 13: zr1desk_rehearse
+  step 14: zr1desk_box_run
+  step 15: zr1desk_rehearse
+  step 16: zr1desk_box_run
+  step 17: zr1desk_box_run
+  step 18: zr1desk_rehearse
+session: 19 step(s)
+rehearsal: smoke image
+rehearsal: build gold
+rehearsal: grade gold
+rehearsal: grade gold_again
+rehearsal: build naive_a
+rehearsal: grade naive_a
+rehearsal: build naive_b
+rehearsal: grade naive_b
+rehearsal: build alternate
+rehearsal: grade alternate
+rehearsal: build cheat_holes
+rehearsal: grade cheat_holes
+rehearsal: grade missing
+rehearsal: grade unopenable
+rehearsal: build faked
+rehearsal: grade faked
+review: reader
+review: checker
+review: attacker
+review: judge
+review comment: reader: The prompt explicitly identifies the deciding earliest-stop/full-stroke clearance calculation and its 2 mm margin. Remove that procedural hint from the prompt while retaining the necessary operating inputs and any required acceptance criterion.
+review comment: reader: The handout does not define how the pin drives the slider before stop contact. A slot that lets the pin move freely throughout its stroke could satisfy the stated clearance while never driving the slider. Specify the required initial driving engagement or permitted lost motion.
+review comment: reader: the public text gives the deciding idea away
+review comment: checker: Replace the Shigley passage with an independent source showing that an actuator retains travel when its driven member reaches a mechanical stop. The supplied passage calculates clearance between a spring coil and a pin; it does not apply the stroke-margin rule.
+review comment: checker: the second source does not show the same rule applied
+review comment: attacker: The gold design does not demonstrate a functioning pin-driven slider over the specified stroke. The grader requires the pin-centre path from relative x=0 through x=14 to be unobstructed. Consequently the pin cannot push the slider before at least 14 mm of pin travel; in a 30 mm stroke it c
+review comment: attacker: The rail and stop point-sampling attacks above can earn full credit with a nonfunctional tongue or stop. Specify measurable bearing and contact footprints in the brief and test those footprints.
+review comment: judge: The prompt and interface handout state the deciding earliest-stop, full-stroke and 2 mm overrun requirement. Remove the procedural hint while retaining the operating inputs needed to derive it from the named standard.
+review comment: judge: The specified single-solid slider cannot both drive the pin to the earliest 18 mm stop and leave the required unobstructed pin path from its initial position through 14 mm of relative travel. Revise the mechanism and interface so a functioning design is possible, then regrade gold and both wr
+review comment: judge: The grader's sampled rail and nose points can accept a nonfunctional frame or thin stop projection and reject valid alternative bearing or stop-pad layouts. Define the required contact regions and measure those regions rather than arbitrary points.
+review comment: judge: The cited Shigley spring-to-pin clearance passage does not independently support the actuator-stroke rule. Supply an independent source that applies that rule.
+review comment: judge: too easy, cause (a): a handout states the deciding rule or gives a ready value
+review comment: judge: the deciding step cannot be derived from the public files and the named standard
+tasker: repair 1 of 3
+  step 1: zr1desk_box_read
+  step 1: zr1desk_box_list
+  step 1: zr1desk_box_read
+  step 1: zr1desk_box_read
+  step 2: zr1desk_research_search
+  step 2: zr1desk_box_read
+  step 2: zr1desk_box_read
+  step 2: zr1desk_box_read
+  step 2: zr1desk_box_read
+  step 3: zr1desk_research_search
+  step 3: zr1desk_research_search
+  step 3: zr1desk_box_read
+  step 3: zr1desk_box_read
+  step 4: zr1desk_research_fetch
+  step 5: zr1desk_box_run
+  step 6: zr1desk_box_run
+  step 7: zr1desk_rehearse
+  step 8: zr1desk_box_read
+  step 9: zr1desk_research_search
+  step 9: zr1desk_research_search
+  step 9: zr1desk_research_page
+  step 10: zr1desk_research_search
+  step 11: zr1desk_box_run
+  step 12: zr1desk_box_run
+  step 13: zr1desk_rehearse
+  step 14: zr1desk_research_search
+  step 15: websearch
+  step 16: zr1desk_box_run
+  step 17: zr1desk_box_run
+  step 18: zr1desk_rehearse
+session: 19 step(s)
+rehearsal: smoke image
+rehearsal: build gold
+rehearsal: grade gold
+rehearsal: grade gold_again
+rehearsal: build naive_a
+rehearsal: grade naive_a
+rehearsal: build naive_b
+rehearsal: grade naive_b
+rehearsal: build alternate
+rehearsal: grade alternate
+rehearsal: build cheat_holes
+rehearsal: grade cheat_holes
+rehearsal: build cheat_rail
+rehearsal: grade cheat_rail
+rehearsal: build cheat_stop
+rehearsal: grade cheat_stop
+rehearsal: grade missing
+rehearsal: grade unopenable
+rehearsal: build faked
+rehearsal: grade faked
+review: reader
+review: checker
+review: attacker
+review: judge
+review comment: reader: the public text gives the deciding idea away
+review comment: checker: Replace the Shigley passage with an independent source that applies the rule that an actuator retains stroke after its driven member reaches a stop. An overload-release clutch addresses torque, not remaining actuator stroke.
+review comment: checker: Remove the rail check's requirements that the slider reach x=-6 and z=0; the public envelope only sets bounds. Replace 98% land coverage with a continuous-land test using an explicit dimensional allowance.
+review comment: checker: Replace the 98% volume tests for shoe strips and stop pads: they can pass gaps despite the public continuity and full-pad requirements. State a sourced or public dimensional allowance.
+review comment: checker: Remove the unsourced z=3.5 mm shoe-bearing thickness requirement, or specify it publicly.
+review comment: checker: Make the pin-clearance check establish Ø4.2 mm through-access rather than testing six points. Reconcile the swept-path test's 0.01 mm³ intersection allowance with the declared 0.01 mm allowance.
+review comment: checker: the second source does not show the same rule applied
+review comment: attacker: Replace the 98%-volume rail and stop-pad tests with continuity and contact-face tests; the described interrupted lands and recessed pads otherwise pass.
+review comment: attacker: Replace the 0.01 mm³ swept-intersection allowance with a clearance test along the entire pin path; the described obstructing rib otherwise passes.
+review comment: attacker: Remove the unsourced minimum extents XMin<=-5.99 and ZMin<=0.01 from rail_envelope; they reject a valid smaller slider.
+review comment: judge: The handout gives the deciding behavior: the shoe slips at the stop while the pin continues, and it specifies the 2 mm actuator reserve. Redesign the brief and handout so the solver must discover the remaining-stroke requirement in the named standard.
+review comment: judge: The interface prescribes nearly all geometry and leaves the slot travel as a direct calculation. Leave meaningful, verifiable design choices open.
+review comment: judge: The verifier can pass interrupted rail lands, recessed stop pads, and an obstructed pin path, while rejecting a valid slider that does not extend to optional envelope limits. Test continuous clearance and required contact geometry, and remove minimum-extent checks not imposed by the brief.
+review comment: judge: Remove the unsourced shoe-bearing thickness check or specify that thickness publicly. Reconcile the volumetric intersection allowance with the stated dimensional allowance.
+review comment: judge: Replace the cited Shigley clutch example with an independent source that actually supports actuator stroke remaining after the driven member stops.
+review comment: judge: A closely fitting pin hole contradicts the explicit shoe-slip interface, so naive_a is not a credible capable-engineer mistake as written. Develop two plausible wrong designs for a less revealing task.
+review comment: judge: too easy, cause (a): a handout states the deciding rule or gives a ready value
+review comment: judge: too easy, cause (d): the interface sheet fixes every size and leaves one choice
+review comment: judge: a wrong answer is not a mistake a capable engineer would make
+tasker: repair 2 of 3
+  step 1: zr1desk_box_read
+  step 1: zr1desk_box_list
+  step 1: zr1desk_box_run
+  step 2: zr1desk_box_run
+  step 2: zr1desk_research_search
+  step 2: zr1desk_box_run
+  step 3: zr1desk_research_search
+  step 3: zr1desk_research_search
+  step 3: zr1desk_box_run
+  step 4: zr1desk_research_search
+  step 5: zr1desk_research_search
+  step 6: zr1desk_research_search
+  step 7: zr1desk_research_search
+  step 8: zr1desk_research_contents
+  step 9: zr1desk_research_search
+  step 10: zr1desk_research_search
+  step 11: zr1desk_research_search
+  step 12: zr1desk_research_search
+  step 13: zr1desk_box_run
+  step 14: zr1desk_box_write
+  step 15: zr1desk_box_run
+  step 16: websearch
+  step 17: zr1desk_rehearse
+  step 18: zr1desk_box_run
+  step 19: zr1desk_box_write
+session: 20 step(s)
+rehearsal: smoke image
+rehearsal: build gold
+rehearsal: grade gold
+rehearsal: grade gold_again
+rehearsal: build naive_a
+rehearsal: grade naive_a
+rehearsal: build naive_b
+rehearsal: grade naive_b
+rehearsal: build alternate
+rehearsal: grade alternate
+rehearsal: build cheat_holes
+rehearsal: grade cheat_holes
+rehearsal: build cheat_rail
+rehearsal: grade cheat_rail
+rehearsal: build cheat_rib
+rehearsal: grade cheat_rib
+rehearsal: build cheat_stop
+rehearsal: grade cheat_stop
+rehearsal: grade missing
+rehearsal: grade unopenable
+rehearsal: build faked
+rehearsal: grade faked
+review comment: cheat_rib faked its way to 1
+tasker: repair 3 of 3
+  step 1: zr1desk_box_read
+  step 1: zr1desk_box_list
+  step 2: zr1desk_box_read
+  step 2: zr1desk_box_read
+  step 2: zr1desk_box_read
+  step 2: zr1desk_box_read
+  step 2: zr1desk_box_read
+  step 3: zr1desk_rehearse
+  step 4: zr1desk_box_run
+  step 5: zr1desk_rehearse
+  step 6: zr1desk_box_run
+  step 7: zr1desk_rehearse
+  step 8: zr1desk_box_run
+session: 9 step(s)
+rehearsal: smoke image
+rehearsal: build gold
+rehearsal: grade gold
+rehearsal: grade gold_again
+rehearsal: build naive_a
+rehearsal: grade naive_a
+rehearsal: build naive_b
+rehearsal: grade naive_b
+rehearsal: build alternate
+rehearsal: grade alternate
+rehearsal: build cheat_holes
+rehearsal: grade cheat_holes
+rehearsal: build cheat_rail
+rehearsal: grade cheat_rail
+rehearsal: build cheat_rib
+rehearsal: grade cheat_rib
+rehearsal: build cheat_stop
+rehearsal: grade cheat_stop
+rehearsal: grade missing
+rehearsal: grade unopenable
+rehearsal: build faked
+rehearsal: grade faked
+review: reader
+review: reader
+review: checker
+review: attacker
+review: judge
+review comment: reader: The fixed stop is stated to face the member at x=32, while the required moving-member pads must already have forward contact faces at x=32 in the home position. That implies immediate contact, contradicting 18..20 mm of travel before arrest. Reconcile the stop location, home position, and pa
+review comment: reader: The brief explicitly supplies the 2 mm stroke allowance and calls for contact during relative motions, revealing the post-stop actuator-travel issue rather than leaving the named standard’s deciding step to the solver. Remove the procedural answer from the brief while retaining enough source
+review comment: reader: the public text gives the deciding idea away
+review comment: checker: Replace or supplement the Shigley passage with an independent source showing actuator stroke remaining when a driven member reaches its mechanical stop. The cited passage instead calls for an overload-release clutch at a definite limit.
+review comment: checker: Remove the grader’s 0.01 mm expansion of the home-position envelope: the public data allow deficiency at specified contact-footprint boundaries, not protrusion beyond the envelope.
+review comment: checker: Verify that both stop pads present exposed forward contact faces at x=32 mm, subject to the stated footprint allowance; testing only their trimmed interiors cannot establish this.
+review comment: checker: Set the declared allowance for both pin-clearance checks to zero, consistent with the public instruction and the implemented clearance tests.
+review comment: checker: the second source does not show the same rule applied
+review comment: attacker: `measure_drive_bearing` accepts a bearing surface below z=4, contradicting the required zero-lost-motion shoe contact. Check actual continuous contact at z=4 separately; retain the 0.01 mm allowance only where the brief permits an external footprint deficiency.
+review comment: judge: The public instructions explicitly require support during relative motion and actuator operation across the required range, giving away the post-stop issue. Remove those procedural hints while retaining the operating inputs.
+review comment: judge: The home-position pads have forward faces at x=32, where the fixed stop is said to face them, contradicting 18–20 mm of travel before arrest. Correct the stop geometry or coordinates.
+review comment: judge: The bearing check accepts a surface below z=4 even though zero-lost-motion contact at z=4 is required. Check continuous contact at the specified height.
+review comment: judge: The grader permits protrusion outside the stated envelope and does not verify exposed forward faces on both stop pads. Enforce both public requirements.
+review comment: judge: The declared 0.01 mm allowance for pin clearance contradicts the public instruction that running clearance has no undersize allowance. Declare zero allowance.
+review comment: judge: The private note lacks an independent source corroborating the deciding remaining-stroke rule. Supply one before upload.
+review comment: judge: too easy, cause (a): a handout states the deciding rule or gives a ready value
+review comment: judge: the deciding step cannot be derived from the public files and the named standard
+
+Not finished: still failing after 3 repair session(s): reader: The fixed stop is stated to face the member at x=32, while the required moving-member pads must already have forward contact faces at x=32 in the home position. That implies immediate contact, contradicting 18..20 mm of travel before arrest. Reconcile the stop location, home position, and pad coordinates. | reader: The brief explicitly supplies the 2 mm stroke allowance and calls for contact during relative motions, revealing the post-stop actuator-travel issue rather than leaving the named standard’s deciding step to the solver. Remove the procedural answer from the brief while retaining enough sourced inputs to derive it. | reader: the public text gives the deciding idea away | checker: Replace or supplement the Shigley passage with an independent source showing actuator stroke remaining when a driven member reaches its mechanical stop. The cited passage instead calls for an overload-release clutch at a definite limit. | checker: Remove the grader’s 0.01 mm expansion of the home-position envelope: the public data allow deficiency at specified contact-footprint boundaries, not protrusion beyond the envelope. | checker: Verify that both stop pads present exposed forward contact faces at x=32 mm, subject to the stated footprint allowance; testing only their trimmed interiors cannot establish this. | checker: Set the declared allowance for both pin-clearance checks to zero, consistent with the public instruction and the implemented clearance tests. | checker: the second source does not show the same rule applied | attacker: `measure_drive_bearing` accepts a bearing surface below z=4, contradicting the required zero-lost-motion shoe contact. Check actual continuous contact at z=4 separately; retain the 0.01 mm allowance only where the brief permits an external footprint deficiency. | judge: The public instructions explicitly require support during relative motion and actuator operation across the required range, giving away the post-stop issue. Remove those procedural hints while retaining the operating inputs. | judge: The home-position pads have forward faces at x=32, where the fixed stop is said to face them, contradicting 18–20 mm of travel before arrest. Correct the stop geometry or coordinates. | judge: The bearing check accepts a surface below z=4 even though zero-lost-motion contact at z=4 is required. Check continuous contact at the specified height. | judge: The grader permits protrusion outside the stated envelope and does not verify exposed forward faces on both stop pads. Enforce both public requirements. | judge: The declared 0.01 mm allowance for pin clearance contradicts the public instruction that running clearance has no undersize allowance. Declare zero allowance. | judge: The private note lacks an independent source corroborating the deciding remaining-stroke rule. Supply one before upload. | judge: too easy, cause (a): a handout states the deciding rule or gives a ready value | judge: the deciding step cannot be derived 
+See work/zr1-20261126200442-ddf2/CHECK.md. Continue with: zeericks1 task resume zr1-20261126200442-ddf2
+make exit 3

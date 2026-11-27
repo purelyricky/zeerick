@@ -1,0 +1,35 @@
+{
+  "category": "wrong_answer",
+  "checks": [
+    {
+      "name": "single_bolt",
+      "weight": 1,
+      "detail": "holds",
+      "passed": true
+    },
+    {
+      "name": "head_capture",
+      "weight": 1,
+      "detail": "holds",
+      "passed": true
+    },
+    {
+      "name": "bearing_fit",
+      "weight": 1,
+      "detail": "holds",
+      "passed": true
+    },
+    {
+      "name": "nut_seat",
+      "weight": 1,
+      "detail": "holds",
+      "passed": true
+    },
+    {
+      "name": "pin_passage",
+      "weight": 1,
+      "detail": "condition not met",
+      "passed": false
+    }
+  ]
+}

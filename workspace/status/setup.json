@@ -1,0 +1,52 @@
+{
+  "documents": {
+    "nasa-std-5020b": {
+      "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/B/0/2021-08-06-nasa-std-5020b_final.pdf",
+      "sha256": "26e758e41bae4e71d9f0a72775af614d9e062c7f1467105003a032b1ab4c206c",
+      "bytes": 2268757,
+      "fetched": "2026-11-26T19:57:15.628Z"
+    },
+    "nasa-std-5017b": {
+      "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/B/2022-12-06-NASA-STD-5017B-Approved.pdf",
+      "sha256": "9fc0210ae0ecc656f8ceadf7b6a5243b3760db0b805e55b3b3e6d1a634866ac4",
+      "bytes": 1264015,
+      "fetched": "2026-11-26T19:57:16.844Z"
+    },
+    "ecss-e-hb-32-23a": {
+      "url": "https://ecss.nl/wp-content/uploads/2023/02/ECSS-E-HB-32-23A-Rev.1(6February2023).pdf",
+      "sha256": "b9717cc47a8e4334448b147451edd6ea9a66f2c75e50b8ba30e38569c51c2152",
+      "bytes": 9021935,
+      "fetched": "2026-11-26T19:57:26.507Z"
+    },
+    "nasa-std-5001b": {
+      "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/B-w/CHANGE-3/3/2022-10-24-NASA-STD-5001B-w-Change-3-Approved.pdf",
+      "sha256": "f4d15692f1181ee1b9d47f3394bb2a7f79b707e98cdba6d5bf523e8e4cfb6bb5",
+      "bytes": 558597,
+      "fetched": "2026-11-27T00:15:09.282Z"
+    },
+    "nasa-sp-8007-rev2": {
+      "url": "https://ntrs.nasa.gov/api/citations/20205011530/downloads/20205011530%20Rev%202FINALa%201-2023.pdf",
+      "sha256": "299dfb8807862f174768356353f39c6bf6993596cb6f5933dd4fd23181e8837b",
+      "bytes": 4025433,
+      "fetched": "2026-11-27T00:15:11.328Z"
+    },
+    "nasa-std-5018": {
+      "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline-w/CHANGE-1/1/nasa-std-5018_revalidated.pdf",
+      "sha256": "6d982091d63406b4659f38efbc2fbd103c735207630f2bcf9667d29616dcf17d",
+      "bytes": 263794,
+      "fetched": "2026-11-27T00:15:11.894Z"
+    },
+    "nasa-tm-106943": {
+      "url": "https://ntrs.nasa.gov/api/citations/19960012183/downloads/19960012183.pdf",
+      "sha256": "89cd09d34d46df4f639ef293aeb2c4a2e660a92b727fbdacd981bcef479729a4",
+      "bytes": 1020278,
+      "fetched": "2026-11-27T00:15:12.426Z"
+    },
+    "nasa-tm-x-73305": {
+      "url": "https://ntrs.nasa.gov/api/citations/19760071125/downloads/19760071125.pdf",
+      "sha256": "432967acd7384af808495878e01a555d3a61caebbdd6f79e167aaec4b3b3b417",
+      "bytes": 29153897,
+      "fetched": "2026-11-27T00:15:15.924Z"
+    }
+  }
+}

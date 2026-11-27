@@ -1,0 +1,87 @@
+rehearsal 2026-11-26T19:45:39.995Z
+image ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c
+digest on this machine: sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c
+package hash 5347aecf809a2fc76aab5b4531492b6e970c11bced901ae9a5b235d799074a2e
+result: PASSED
+
+--- smoke image: exit 0, 0.4 s
+$ docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c -c freecadcmd --version
+FreeCAD 1.1.4 Revision: 20260928 (Git shallow)
+
+--- build gold: exit 0, 0.8 s
+$ docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\bin:/stage/bin:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\ref\gold:/stage/ref:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\built\gold:/collect -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\in\environment\data\task:/stage/task:ro --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/build.sh gold.py
+FreeCAD 1.1.4, Libs: 1.1.4R20260928 (Git shallow)
+(C) 2001-2026 FreeCAD contributors
+FreeCAD is free and open-source software licensed under the terms of LGPL2+ license.
+
+Recompute......
+						(100 %)
+
+--- grade gold: exit 0, 0.8 s
+$ docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\bin:/stage/bin:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\in\verifier:/stage/verifier:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\built\gold\answer:/stage/answer:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\graded\gold:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh
+(no output)
+
+--- grade gold_again: exit 0, 0.7 s
+$ docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\bin:/stage/bin:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\in\verifier:/stage/verifier:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\built\gold\answer:/stage/answer:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\graded\gold_again:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh
+(no output)
+
+--- build naive_a: exit 0, 0.7 s
+$ docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\bin:/stage/bin:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\ref\naive_a:/stage/ref:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\built\naive_a:/collect -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\in\environment\data\task:/stage/task:ro --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/build.sh naive_a.py
+FreeCAD 1.1.4, Libs: 1.1.4R20260928 (Git shallow)
+(C) 2001-2026 FreeCAD contributors
+FreeCAD is free and open-source software licensed under the terms of LGPL2+ license.
+
+Recompute......
+						(100 %)
+
+--- grade naive_a: exit 0, 0.7 s
+$ docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\bin:/stage/bin:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\in\verifier:/stage/verifier:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\built\naive_a\answer:/stage/answer:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\graded\naive_a:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh
+(no output)
+
+--- build naive_b: exit 0, 0.7 s
+$ docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\bin:/stage/bin:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\ref\naive_b:/stage/ref:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\built\naive_b:/collect -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\in\environment\data\task:/stage/task:ro --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/build.sh naive_b.py
+FreeCAD 1.1.4, Libs: 1.1.4R20260928 (Git shallow)
+(C) 2001-2026 FreeCAD contributors
+FreeCAD is free and open-source software licensed under the terms of LGPL2+ license.
+
+Recompute......
+						(100 %)
+
+--- grade naive_b: exit 0, 0.7 s
+$ docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\bin:/stage/bin:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\in\verifier:/stage/verifier:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\built\naive_b\answer:/stage/answer:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\graded\naive_b:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh
+(no output)
+
+--- build alternate: exit 0, 0.7 s
+$ docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\bin:/stage/bin:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\ref\alternate:/stage/ref:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\built\alternate:/collect -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\in\environment\data\task:/stage/task:ro --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/build.sh alternate.py
+FreeCAD 1.1.4, Libs: 1.1.4R20260928 (Git shallow)
+(C) 2001-2026 FreeCAD contributors
+FreeCAD is free and open-source software licensed under the terms of LGPL2+ license.
+
+Recompute......
+						(100 %)
+
+--- grade alternate: exit 0, 0.7 s
+$ docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\bin:/stage/bin:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\in\verifier:/stage/verifier:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\built\alternate\answer:/stage/answer:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\graded\alternate:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh
+(no output)
+
+--- grade missing: exit 0, 0.6 s
+$ docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\bin:/stage/bin:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\in\verifier:/stage/verifier:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\hostile\missing:/stage/answer:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\graded\missing:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh
+(no output)
+
+--- grade unopenable: exit 0, 0.6 s
+$ docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\bin:/stage/bin:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\in\verifier:/stage/verifier:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\hostile\unopenable:/stage/answer:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\graded\unopenable:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh
+(no output)
+
+--- build faked: exit 0, 0.6 s
+$ docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\bin:/stage/bin:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\hostile\faked:/collect --entrypoint freecadcmd ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/fake.py
+FreeCAD 1.1.4, Libs: 1.1.4R20260928 (Git shallow)
+(C) 2001-2026 FreeCAD contributors
+FreeCAD is free and open-source software licensed under the terms of LGPL2+ license.
+
+Recompute......
+						(100 %)
+
+--- grade faked: exit 0, 0.7 s
+$ docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\bin:/stage/bin:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\in\verifier:/stage/verifier:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\hostile\faked:/stage/answer:ro -v C:\Users\Window\AppData\Local\Temp\claude\aa35adbb1ad799a9\30b6b6df-21cd-4896-b5e3-5752ce55ac19\scratchpad\reh-sleeve\graded\faked:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh
+(no output)
+

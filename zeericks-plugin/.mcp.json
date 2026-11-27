@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "desk": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/server/start.cjs"
+      ],
+      "env": {
+        "ZEERICKS1_WORKSPACE": "${user_config.workspace}"
+      }
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "candidates": [
+    {
+      "title": "Cascaded limit-shear pivot bolt, toleranced grip and nut engagement",
+      "chosen": true,
+      "scores": {
+        "real_job": 5,
+        "one_deciding_step": 4,
+        "silent": 5,
+        "derivable": 5,
+        "observable": 4,
+        "robust": 4,
+        "fair": 4,
+        "new": 5
+      },
+      "evidence": "NASA-STD-5020B \u00a7\u00a74.4.1/4.7.4/4.7.5 force successive shear sizing, grip and washer-stack, complete-thread reach and an accessible outboard lock; a static bolt reveals each geometric outcome."
+    },
+    {
+      "title": "Pivot fastener positive retention",
+      "chosen": false,
+      "scores": {
+        "real_job": 5,
+        "one_deciding_step": 5,
+        "silent": 4,
+        "derivable": 5,
+        "observable": 3,
+        "robust": 4,
+        "fair": 3,
+        "new": 5
+      },
+      "evidence": "NASA-STD-5020B \u00a74.6.2 requires mechanical locking of bolts serving as pivot axes, while ECSS describes the low-preload pivot bearing joint; checking physical locking accommodation in a saved bolt is possible but alternative mechanical fixes need care."
+    },
+    {
+      "title": "Blind tapped boss bottom relief",
+      "chosen": false,
+      "scores": {
+        "real_job": 5,
+        "one_deciding_step": 5,
+        "silent": 4,
+        "derivable": 5,
+        "observable": 5,
+        "robust": 5,
+        "fair": 5,
+        "new": 2
+      },
+      "evidence": "NASA-STD-5020B \u00a74.7.5(b) forbids bolt end and incomplete-thread contact in blind holes, but this is too close to earlier bolt interference work."
+    },
+    {
+      "title": "Full-diameter bolt runout outside mating nut",
+      "chosen": false,
+      "scores": {
+        "real_job": 5,
+        "one_deciding_step": 5,
+        "silent": 4,
+        "derivable": 5,
+        "observable": 4,
+        "robust": 5,
+        "fair": 4,
+        "new": 2
+      },
+      "evidence": "NASA-STD-5020B \u00a74.7.5(a) identifies incomplete runout thread engagement; another bolt interface risks repeating the prior fastening bridge."
+    },
+    {
+      "title": "Prevailing locking segment needs fully formed thread",
+      "chosen": false,
+      "scores": {
+        "real_job": 4,
+        "one_deciding_step": 4,
+        "silent": 4,
+        "derivable": 5,
+        "observable": 2,
+        "robust": 3,
+        "fair": 3,
+        "new": 3
+      },
+      "evidence": "NASA-STD-5020B \u00a74.7.4 covers the locking-feature location, but an external part cannot prove engagement from a bare nut geometry without prescribing its specific internals."
+    },
+    {
+      "title": "Separation bolt extractor without preload",
+      "chosen": false,
+      "scores": {
+        "real_job": 5,
+        "one_deciding_step": 5,
+        "silent": 4,
+        "derivable": 4,
+        "observable": 2,
+        "robust": 3,
+        "fair": 2,
+        "new": 5
+      },
+      "evidence": "NASA-STD-5017B \u00a74.14.1 mandates retraction past the separation plane without preload or gravity, but one static part cannot establish actual extraction."
+    },
+    {
+      "title": "Kickoff interface for jettison",
+      "chosen": false,
+      "scores": {
+        "real_job": 5,
+        "one_deciding_step": 5,
+        "silent": 4,
+        "derivable": 4,
+        "observable": 2,
+        "robust": 2,
+        "fair": 3,
+        "new": 5
+      },
+      "evidence": "NASA-STD-5017B \u00a74.14.2 requires kickoff springs, whose force and actuation cannot be verified on one saved solid."
+    },
+    {
+      "title": "Multiple-turn spiral retaining ring",
+      "chosen": false,
+      "scores": {
+        "real_job": 4,
+        "one_deciding_step": 5,
+        "silent": 3,
+        "derivable": 5,
+        "observable": 3,
+        "robust": 4,
+        "fair": 3,
+        "new": 4
+      },
+      "evidence": "NASA-STD-5017B \u00a74.17.1 specifies multiple-turn spiral-wound rings, but buying rather than machining a ring and testing actual turns is awkward."
+    },
+    {
+      "title": "Thermally floating bearing seat",
+      "chosen": false,
+      "scores": {
+        "real_job": 5,
+        "one_deciding_step": 3,
+        "silent": 3,
+        "derivable": 4,
+        "observable": 3,
+        "robust": 3,
+        "fair": 4,
+        "new": 4
+      },
+      "evidence": "NASA-STD-5017B \u00a74.1.2 accounts for thermal and alignment tolerance stacks; the deciding step is broad and heat-distorted geometry hard to distinguish from generous free sizing."
+    }
+  ],
+  "idea": "Cascaded limit-load pivot-bolt selection and tolerance-stack grip, full thread and pin position.",
+  "deciding_step": "Factor the per-plane load without friction before selecting stock, then carry the grip/washer choice through runout clearance, nut engagement and outboard retention.",
+  "standard": {
+    "doc_id": "nasa-std-5020b",
+    "name": "NASA-STD-5020B Requirements for Threaded Fastening Systems in Spaceflight Hardware",
+    "revision": "B",
+    "clause": "4.4.1",
+    "quote": "[TFSR 8] Threaded fastening system hardware shall withstand ultimate design loads (limit load times the ultimate factor of safety and fitting factor) without failure when subjected to:"
+  },
+  "second_source": {
+    "doc_id": "nasa-rp-1228",
+    "page": 26,
+    "quote": "Standard design practice is to choose a grip length such that the threads are never in bearing (shear), Where an exact grip length is not available, the thickness of the washers used under the nut or bolthead can be varied enough to allow proper grip."
+  },
+  "numbers": [
+    {
+      "name": "link pivot bore",
+      "value": 8,
+      "unit": "mm",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "Proposed assembly interface: 8 mm pivot bore."
+    },
+    {
+      "name": "bearing stack",
+      "value": 21,
+      "unit": "mm",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "Proposed assembly interface: 21 mm total rotating bearing stack."
+    },
+    {
+      "name": "available pin wire diameter",
+      "value": 2,
+      "unit": "mm",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "Proposed inventory: 2 mm cotter pin, available alongside prevailing-torque nut and thread adhesive."
+    }
+  ],
+  "handouts": "Revised 10 mm bore STEP plus inventory of limit loads, program factors, allowable, stock sizes, tolerance stack, washers, nut and pin",
+  "grading": "Whole-region Boolean volume tests for stock shear region, grip, bore, runout, thread engagement, cotter passage",
+  "wrong_answers": {
+    "naive_a": "Relief groove in shear plane",
+    "naive_b": "Nominal stack only",
+    "naive_c": "Ignore thread runout",
+    "naive_d": "Tip stops too early",
+    "naive_e": "Pin blocked by nut"
+  }
+}

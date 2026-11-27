@@ -1,0 +1,5 @@
+One valid visible bolt solid.
+Head bearing material lies outside the entry bore at z=0 within the stated axial envelope.
+The shank clears the entire 8 mm bore interface for z=0..21.
+The nominal 6.5 mm threaded region spans the installed nut at z=23..28 and projects beyond it.
+An accessible passage admits a nominal 2 mm pin beyond the nut within the envelope.

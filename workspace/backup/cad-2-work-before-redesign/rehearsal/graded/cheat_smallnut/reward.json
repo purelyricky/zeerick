@@ -1,0 +1,27 @@
+{
+  "counters": {},
+  "failure_category": "wrong_answer",
+  "flags": [],
+  "info": {
+    "checks": [
+      "single_bolt",
+      "head_capture",
+      "bearing_fit",
+      "nut_seat",
+      "pin_passage"
+    ],
+    "details": {
+      "bearing_fit": "holds",
+      "head_capture": "holds",
+      "nut_seat": "condition not met",
+      "pin_passage": "condition not met",
+      "single_bolt": "holds"
+    },
+    "failed": [
+      "nut_seat",
+      "pin_passage"
+    ]
+  },
+  "reward": 0.6,
+  "strict_pass": false
+}

@@ -1,0 +1,11 @@
+{
+  "domain": "cad",
+  "store": "pinecone",
+  "jev": { "model": "jev-latest" },
+  "embedder": { "kind": "pinecone", "dim": 1024 },
+  "generator": { "kind": "app" },
+  "model_review": false,
+  "improve": true,
+  "cleanup": false,
+  "limits": { "idea_steps": 12, "max_ideas": 2, "agent_steps": 50, "repair_steps": 15, "max_repairs": 2, "max_model_calls": 100, "max_minutes": 60, "max_tokens": 2500000 }
+}

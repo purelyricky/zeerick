@@ -1,0 +1,42 @@
+{
+  "id": "cad-freecad",
+  "short": "cad",
+  "family": "cad",
+  "title": "CAD (FreeCAD CLI)",
+  "image": "ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c",
+  "image_download_gb": 1.18,
+  "cpus": 2,
+  "memory": "4g",
+  "grade_timeout_s": 900,
+  "smoke": "freecadcmd --version",
+  "domains": [
+    "cad"
+  ],
+  "requires_standard": true,
+  "answer_paths": [
+    "/app/part.FCStd",
+    "/app/part.py"
+  ],
+  "reference_command": "python3",
+  "failure_categories": [
+    "wrong_answer",
+    "no_answer_file",
+    "build_failed",
+    "tests_failed",
+    "not_measured",
+    "tampering",
+    "budget_breach"
+  ],
+  "handout_extensions": [
+    ".step",
+    ".stp",
+    ".md",
+    ".txt",
+    ".png",
+    ".jpg",
+    ".jpeg"
+  ],
+  "forbidden_handout_extensions": [
+    ".pdf"
+  ]
+}

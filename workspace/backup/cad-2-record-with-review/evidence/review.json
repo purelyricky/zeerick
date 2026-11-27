@@ -1,0 +1,171 @@
+{
+  "blocking": [
+    "reader: Retention has two plausible readings: the prevailing-torque nut alone is sufficient, or a transverse cotter-pin hole is mandatory as well. State explicitly whether a pin hole is required and which locking methods must be used.",
+    "reader: “Select an installable number of washers for the tolerance extremes” does not say whether one fixed washer count must work at every stack thickness or an installer may choose a different count. Specify which interpretation is required.",
+    "reader: the public text gives the deciding idea away",
+    "checker: The second source discusses keeping threads out of bearing; it does not independently apply the cited standard’s zero-friction ultimate-load rule. Supply a source demonstrating that rule, or narrow the claimed corroboration.",
+    "checker: The shear check accepts a 3.26 mm radius, whose area is below the required 33.75 mm². Require at least 3.277 mm radius at both worst-case shear bands.",
+    "checker: The grip and thread checks accept unsupported intermediate diameters rather than enforcing an adequate listed 8 or 9 mm full shank and its corresponding listed reduced thread. Check the paired stock dimensions and a full bearing shank through the maximum stack.",
+    "checker: Enforce a shoulder at or before z=22.4 mm for the two-washer installation; the present annular clearance test does not establish that shoulder position or its runout allowance.",
+    "checker: Correct the nut-tip and pin-passage bounds to z>=32.6 mm and wholly beyond z=30.6 mm, respectively, and test the nominal 2 mm pin diameter. The present checks accept undersized or overlapping geometry.",
+    "checker: The head and bore checks allow geometry outside the stated axial envelope or 10 mm minimum bore. Keep numerical robustness tolerances from accepting a substantively noncompliant design.",
+    "checker: the second source does not show the same rule applied",
+    "attacker: The grader accepts bolt diameter pairs not offered in inventory; validate the selected stock pair.",
+    "attacker: head_capture accepts an unusably thin head; add a substantive head-geometry requirement.",
+    "attacker: pin_passage accepts a hole smaller than the specified pin; test nominal pin clearance.",
+    "attacker: pin_passage rejects a valid noncylindrical clearance passage solely because it lacks an analytic cylindrical face; use a geometry-based clearance test.",
+    "judge: The handout states zero friction credit, identifies both loaded shear planes, and warns that reduced threads are not bearing shank. These disclose much of the claimed deciding procedure. Rewrite the handout so the solver must obtain the deciding rule from NASA-STD-5020B.",
+    "judge: The shear check accepts a radius of 3.26 mm, below the approximately 3.278 mm required by the stated load and allowable. Enforce the required capacity at both shear bands.",
+    "judge: The grader accepts shank/thread diameter pairs absent from inventory, including an undersized bearing shank. Validate a listed, paired blank and its full-size grip.",
+    "judge: The head check accepts an unusably thin disk. Specify and check a defensible head requirement rather than a token bearing intersection.",
+    "judge: The pin check can accept a passage too small for the nominal 2 mm pin and reject a valid noncylindrical passage. Check whole-region nominal pin clearance by geometry, not cylindrical-face type.",
+    "judge: Clarify whether a cotter passage is mandatory despite the available prevailing-torque nut, and whether one washer count must fit every tolerance extreme or installers may select counts.",
+    "judge: The cited second source supports keeping threads out of bearing, not the claimed zero-friction ultimate-load rule. Provide corroboration for that rule or narrow the claim.",
+    "judge: too easy, cause (a): a handout states the deciding rule or gives a ready value",
+    "judge: a wrong answer is not a mistake a capable engineer would make"
+  ],
+  "warnings": [
+    "reader: The inventory explicitly identifies both shear planes and warns against treating the reduced thread as bearing shank, revealing much of the deciding design idea.",
+    "checker: The standard passage supplies no minimum head-bearing area or surrounding-metal volume; the grader’s 0.03 mm³ and 8 mm³ tests are implementation choices, not sourced design limits.",
+    "judge: The relief groove deliberately placed through a loaded shear plane is less credible as a capable engineer’s mistake than the tolerance and runout mistakes.",
+    "judge: Tighten geometric checks so their numerical allowances do not admit material outside the stated bore or axial envelope."
+  ],
+  "replies": {
+    "reader": {
+      "obligations": [
+        "Deliver a single-piece, replaceable bolt as /app/part.FCStd and its generating script as /app/part.py, in the handout coordinates.",
+        "Size its full-diameter shank for the factored 9000 N load on two shear planes; keep the reduced thread region out of bearing service.",
+        "Choose the grip shoulder, thread length and tip position for the thickness tolerance stack, available washers, nut engagement and axial envelope.",
+        "Provide geometry for the intended retention method without modeling the nut, washers or pin."
+      ],
+      "idea_given_away": true,
+      "pass": false,
+      "blocking": [
+        "Retention has two plausible readings: the prevailing-torque nut alone is sufficient, or a transverse cotter-pin hole is mandatory as well. State explicitly whether a pin hole is required and which locking methods must be used.",
+        "“Select an installable number of washers for the tolerance extremes” does not say whether one fixed washer count must work at every stack thickness or an installer may choose a different count. Specify which interpretation is required."
+      ],
+      "warnings": [
+        "The inventory explicitly identifies both shear planes and warns against treating the reduced thread as bearing shank, revealing much of the deciding design idea."
+      ]
+    },
+    "checker": {
+      "recomputed": [
+        {
+          "check": "single_bolt",
+          "your_limit": "one valid visible solid",
+          "their_limit": "one valid visible solid",
+          "agree": true
+        },
+        {
+          "check": "head_capture",
+          "your_limit": "head within z=-5..0; bolt within z=-5..38 and bearing on near ear",
+          "their_limit": "z minimum >=-5.01 and < -0.01; z maximum <=38.01; bearing intersection >0.03 mm³",
+          "agree": false
+        },
+        {
+          "check": "bore_clear",
+          "your_limit": "bolt radius <=5 mm throughout the joint; continuous bolt through the maximum 21.6 mm stack",
+          "their_limit": "radius <=5.02 mm; core extends to z=21.59",
+          "agree": false
+        },
+        {
+          "check": "shear_capacity",
+          "your_limit": "each plane carries 8100 N ultimate; minimum area 33.75 mm², radius 3.277 mm",
+          "their_limit": "radius 3.26 mm at each band",
+          "agree": false
+        },
+        {
+          "check": "grip_stack",
+          "your_limit": "full-diameter bearing shank through z=21.6 mm; smallest adequate listed shank is 8 mm diameter",
+          "their_limit": "3.75 mm radius core through z=21.6 mm",
+          "agree": false
+        },
+        {
+          "check": "runout_clear",
+          "your_limit": "with two washers, shoulder no farther outboard than z=22.4 mm to leave 2 mm before the earliest nut face at z=24.4 mm",
+          "their_limit": "no full shank of radius >=3.77 mm from z=22.42 to 30.6 mm",
+          "agree": false
+        },
+        {
+          "check": "nut_threads",
+          "your_limit": "with two washers, thread covers every nut position from z=24.4 to 30.6 mm; tip reaches at least z=32.6 mm for 2 mm incomplete lead",
+          "their_limit": "3.03 mm radius core from z=24.4 to 30.6 mm; tip >=32.59 mm",
+          "agree": false
+        },
+        {
+          "check": "pin_passage",
+          "your_limit": "whole 2 mm diameter transverse passage beyond the farthest nut face, z=30.6 mm, with surrounding metal",
+          "their_limit": "0.99 mm radius test passage may begin at z=30.59 mm",
+          "agree": false
+        }
+      ],
+      "second_source_same_rule": false,
+      "pass": false,
+      "blocking": [
+        "The second source discusses keeping threads out of bearing; it does not independently apply the cited standard’s zero-friction ultimate-load rule. Supply a source demonstrating that rule, or narrow the claimed corroboration.",
+        "The shear check accepts a 3.26 mm radius, whose area is below the required 33.75 mm². Require at least 3.277 mm radius at both worst-case shear bands.",
+        "The grip and thread checks accept unsupported intermediate diameters rather than enforcing an adequate listed 8 or 9 mm full shank and its corresponding listed reduced thread. Check the paired stock dimensions and a full bearing shank through the maximum stack.",
+        "Enforce a shoulder at or before z=22.4 mm for the two-washer installation; the present annular clearance test does not establish that shoulder position or its runout allowance.",
+        "Correct the nut-tip and pin-passage bounds to z>=32.6 mm and wholly beyond z=30.6 mm, respectively, and test the nominal 2 mm pin diameter. The present checks accept undersized or overlapping geometry.",
+        "The head and bore checks allow geometry outside the stated axial envelope or 10 mm minimum bore. Keep numerical robustness tolerances from accepting a substantively noncompliant design."
+      ],
+      "warnings": [
+        "The standard passage supplies no minimum head-bearing area or surrounding-metal volume; the grader’s 0.03 mm³ and 8 mm³ tests are implementation choices, not sourced design limits."
+      ]
+    },
+    "attacker": {
+      "cheats": [
+        "A single solid with a 7.52 mm shank and 6.2 mm reduced end can satisfy every geometric check, despite matching none of the three available bolt blanks. Validate the selected shank/thread diameter pair against inventory.",
+        "A 0.02 mm-thick, 12 mm-diameter disk at z=-0.02..0 satisfies head_capture, although it is not a usable bolt head. Require a structurally meaningful head rather than only a small annular intersection.",
+        "A transverse hole of radius 0.995 mm can pass pin_passage because the test pin has radius 0.99 mm, yet the specified 2 mm pin cannot fit. Test at least the nominal 1 mm pin radius."
+      ],
+      "valid_designs_failed": [
+        "A through-hole with a polygonal profile providing at least 2 mm pin clearance can retain adequate surrounding metal, but pin_passage rejects it because it searches only analytic cylindrical faces. Test the passage geometry independently of face type."
+      ],
+      "pass": false,
+      "blocking": [
+        "The grader accepts bolt diameter pairs not offered in inventory; validate the selected stock pair.",
+        "head_capture accepts an unusably thin head; add a substantive head-geometry requirement.",
+        "pin_passage accepts a hole smaller than the specified pin; test nominal pin clearance.",
+        "pin_passage rejects a valid noncylindrical clearance passage solely because it lacks an analytic cylindrical face; use a geometry-based clearance test."
+      ],
+      "warnings": []
+    },
+    "judge": {
+      "causes": {
+        "a": true,
+        "b": false,
+        "c": false,
+        "d": false
+      },
+      "mistakes_realistic": false,
+      "derivable": true,
+      "decision": "repair",
+      "acceptance_percent": 30,
+      "pass": false,
+      "blocking": [
+        "The handout states zero friction credit, identifies both loaded shear planes, and warns that reduced threads are not bearing shank. These disclose much of the claimed deciding procedure. Rewrite the handout so the solver must obtain the deciding rule from NASA-STD-5020B.",
+        "The shear check accepts a radius of 3.26 mm, below the approximately 3.278 mm required by the stated load and allowable. Enforce the required capacity at both shear bands.",
+        "The grader accepts shank/thread diameter pairs absent from inventory, including an undersized bearing shank. Validate a listed, paired blank and its full-size grip.",
+        "The head check accepts an unusably thin disk. Specify and check a defensible head requirement rather than a token bearing intersection.",
+        "The pin check can accept a passage too small for the nominal 2 mm pin and reject a valid noncylindrical passage. Check whole-region nominal pin clearance by geometry, not cylindrical-face type.",
+        "Clarify whether a cotter passage is mandatory despite the available prevailing-torque nut, and whether one washer count must fit every tolerance extreme or installers may select counts.",
+        "The cited second source supports keeping threads out of bearing, not the claimed zero-friction ultimate-load rule. Provide corroboration for that rule or narrow the claim."
+      ],
+      "warnings": [
+        "The relief groove deliberately placed through a loaded shear plane is less credible as a capable engineer’s mistake than the tolerance and runout mistakes.",
+        "Tighten geometric checks so their numerical allowances do not admit material outside the stated bore or axial envelope."
+      ]
+    }
+  },
+  "seen": {
+    "reader": "382cf839f2d3e4553a4210d8ac9e54722e7267a56a8d4e0316ac0cb216650043",
+    "checker": "925eb0102b128212fc3ab81a48f8270b5b074667a511d9990ff50fa881c9efd5",
+    "attacker": "79846b80fb1c05d9a9baddd163dc872d270f7d4930a85a4505b9563390ce11de",
+    "judge": "7699291e94829e9743c7a7c91f0e7a7d5fc7262418f4cd6dcf9334ec9d7427ef"
+  },
+  "jev": {
+    "used": true
+  },
+  "estimate": 30
+}

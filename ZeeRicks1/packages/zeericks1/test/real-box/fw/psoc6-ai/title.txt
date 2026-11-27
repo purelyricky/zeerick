@@ -1,0 +1,1 @@
+FIXTURE counter psoc6-ai

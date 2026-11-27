@@ -1,0 +1,8 @@
+{
+  "ghcr.io/talentrator/dop-docker-images/stm32cube-h5@sha256:f0c94ffbab9e9d8092a6eb248c9a90f44c484bd8130784e046179a9aed8a6879": "2026-11-26T20:44:30.740Z",
+  "ghcr.io/talentrator/dop-docker-images/arduino-nano-matter@sha256:7a5d426c70e473691565c16a0e9c3138d37f5b3e2cae1149d9a8b64a15ed97ae": "2026-11-26T20:47:37.743Z",
+  "ghcr.io/talentrator/dop-docker-images/arduino-unoq@sha256:b573aa9a42038a6b028ced9779d5d71cc0b561c78174b979d86e9e5702d9f00f": "2026-11-26T20:50:44.350Z",
+  "ghcr.io/talentrator/dop-docker-images/simplicity-sdk@sha256:7267608c27f541772217a5b685dddcd3ca9ac419215a4e9683eda17284a3fea9": "2026-11-26T20:52:17.449Z",
+  "ghcr.io/talentrator/dop-docker-images/mtb-psoc6@sha256:bd6185f02276b75d313fd857620f573480685d86c58b0dbf301108c511ad1a07": "2026-11-26T21:02:54.665Z",
+  "ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c": "2026-11-26T21:05:57.299Z"
+}

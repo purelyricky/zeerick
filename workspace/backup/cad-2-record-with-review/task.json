@@ -1,0 +1,278 @@
+{
+  "idea": "Select and geometrically realize a replaceable rotating-link pivot bolt by cascading ultimate shear sizing, toleranced grip and washers, nut thread engagement, and outboard retention.",
+  "deciding_step": "For the ultimate shear case determine the load path allowed by the standard, then choose a listed matched full-shank/reduced-thread blank and carry tolerance, runout, lead, and mechanical retention through the complete stack.",
+  "standard": {
+    "doc_id": "nasa-std-5020b",
+    "name": "NASA-STD-5020B Requirements for Threaded Fastening Systems in Spaceflight Hardware",
+    "revision": "B",
+    "clause": "4.4.6",
+    "quote": "a. [TFSR 13] Use of friction to react shear loads shall only be permissible for analysis at limit load (alignment, fatigue, and fracture) or yield load."
+  },
+  "second_source": {
+    "doc_id": "nasa-rp-1228",
+    "page": 26,
+    "quote": "Standard design practice is to choose a grip length such that the threads are never in bearing (shear), Where an exact grip length is not available, the thickness of the washers used under the nut or bolthead can be varied enough to allow proper grip."
+  },
+  "numbers": [
+    {
+      "name": "limit transverse load",
+      "value": 9000,
+      "unit": "N",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "Limit transverse shear load on the middle member 9000 N"
+    },
+    {
+      "name": "ultimate safety factor",
+      "value": 1.5,
+      "unit": "ratio",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "FSu=1.5"
+    },
+    {
+      "name": "fitting factor",
+      "value": 1.2,
+      "unit": "ratio",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "FF=1.2"
+    },
+    {
+      "name": "ultimate shear allowable",
+      "value": 240,
+      "unit": "N/mm\u00b2",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "Fsu=240 N/mm\u00b2"
+    },
+    {
+      "name": "member nominal total",
+      "value": 21,
+      "unit": "mm",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "nominally z=0..5 (near ear), 5..16 (rotating link), 16..21 (far ear)"
+    },
+    {
+      "name": "member thickness tolerance",
+      "value": 0.2,
+      "unit": "mm",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "5\u00b10.2, 11\u00b10.2, 5\u00b10.2 mm"
+    },
+    {
+      "name": "bore",
+      "value": 10.0,
+      "unit": "mm",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "Through-bores diameter 10 mm minimum"
+    },
+    {
+      "name": "washer thickness",
+      "value": 2.0,
+      "unit": "mm",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "available 2 mm thick each, maximum two"
+    },
+    {
+      "name": "nut thickness",
+      "value": 5,
+      "unit": "mm",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "Nut thickness 5.0 mm"
+    },
+    {
+      "name": "pitch",
+      "value": 1,
+      "unit": "mm",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "All have 1 mm thread pitch"
+    },
+    {
+      "name": "cotter diameter",
+      "value": 2.0,
+      "unit": "mm",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "nominal diameter 2 mm"
+    },
+    {
+      "name": "axial envelope top",
+      "value": 38,
+      "unit": "mm",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "Overall axial envelope z=-5..38 mm"
+    },
+    {
+      "name": "axial envelope bottom",
+      "value": -5,
+      "unit": "mm",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "Overall axial envelope z=-5..38 mm"
+    },
+    {
+      "name": "shank stock 6",
+      "value": 6,
+      "unit": "mm",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "shanks of 6, 8, or 9 mm"
+    },
+    {
+      "name": "shank stock 8",
+      "value": 8,
+      "unit": "mm",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "shanks of 6, 8, or 9 mm"
+    },
+    {
+      "name": "shank stock 9",
+      "value": 9,
+      "unit": "mm",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "shanks of 6, 8, or 9 mm"
+    },
+    {
+      "name": "thread 5",
+      "value": 5,
+      "unit": "mm",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "respectively 5, 6.5, or 7.5 mm"
+    },
+    {
+      "name": "thread 6.5",
+      "value": 6.5,
+      "unit": "mm",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "respectively 5, 6.5, or 7.5 mm"
+    },
+    {
+      "name": "thread 7.5",
+      "value": 7.5,
+      "unit": "mm",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "respectively 5, 6.5, or 7.5 mm"
+    },
+    {
+      "name": "incomplete runout extent",
+      "value": 2,
+      "unit": "thread pitches",
+      "origin": "standard",
+      "doc_id": "nasa-std-5020b",
+      "quote": "Incomplete runout threads\nover distance up to 2 p"
+    },
+    {
+      "name": "complete thread protrusion",
+      "value": 2,
+      "unit": "thread pitches",
+      "origin": "standard",
+      "doc_id": "nasa-std-5020b",
+      "quote": "Incomplete lead threads\nover distance up to 2 p"
+    },
+    {
+      "name": "minimum head land diameter",
+      "value": 11,
+      "unit": "mm",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "at least an 11 mm diameter continuous bearing land at least 2 mm thick"
+    },
+    {
+      "name": "minimum head thickness",
+      "value": 2,
+      "unit": "mm",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "at least an 11 mm diameter continuous bearing land at least 2 mm thick"
+    }
+  ],
+  "checks": [
+    {
+      "name": "single_bolt",
+      "statement": "Exactly one valid visible solid."
+    },
+    {
+      "name": "head_capture",
+      "statement": "Head captures the near ear while respecting the axial envelope."
+    },
+    {
+      "name": "bore_clear",
+      "statement": "Continuous bolt clears the whole joint bore."
+    },
+    {
+      "name": "shear_capacity",
+      "statement": "Both shear bands retain factored-load shank area."
+    },
+    {
+      "name": "grip_stack",
+      "statement": "Full bearing grip spans the worst-case assembled joint."
+    },
+    {
+      "name": "runout_clear",
+      "statement": "Shoulder leaves space for runout above at most two washers."
+    },
+    {
+      "name": "nut_threads",
+      "statement": "Reduced thread envelope spans worst-case nut and complete lead."
+    },
+    {
+      "name": "pin_passage",
+      "statement": "Outboard whole pin passage clears nut and retains surrounding metal."
+    }
+  ],
+  "mistakes": {
+    "naive_a": {
+      "summary": "Credit friction under ultimate shear, selecting the listed 6/5 mm blank rather than the adequate 8/6.5 mm blank.",
+      "fails": [
+        "shear_capacity",
+        "grip_stack"
+      ]
+    },
+    "naive_b": {
+      "summary": "Select grip from nominal rather than maximum thickness.",
+      "fails": [
+        "grip_stack"
+      ]
+    },
+    "naive_c": {
+      "summary": "Forget the two-pitch runout behind the nut.",
+      "fails": [
+        "runout_clear"
+      ]
+    },
+    "naive_d": {
+      "summary": "Set tip length only for nominal nut engagement and leave insufficient lead and cotter clearance.",
+      "fails": [
+        "grip_stack",
+        "nut_threads",
+        "pin_passage"
+      ]
+    },
+    "naive_e": {
+      "summary": "Place the cotter hole inside the nut envelope.",
+      "fails": [
+        "grip_stack",
+        "nut_threads",
+        "pin_passage"
+      ]
+    }
+  },
+  "not_used": {
+    "hooks/setup.sh": "No setup needed.",
+    "hooks/teardown.sh": "No teardown needed.",
+    "agent/CONTEXT.md": "Handout and prompt provide all needed information."
+  }
+}

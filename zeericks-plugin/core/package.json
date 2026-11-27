@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "@zeericks1/core",
+  "version": "0.1.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "ZeeRicks1 CAD task authoring pipeline: make, research, FreeCAD runner, Jev adapter",
+  "bin": { "zeericks1-core": "./src/cli.ts" },
+  "exports": {
+    ".": "./src/index.ts",
+    "./cli": "./src/cli.ts",
+    "./*": "./src/*.ts"
+  },
+  "scripts": {
+    "test": "bun test --timeout 30000",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@types/bun": "catalog:",
+    "typescript": "catalog:"
+  }
+}

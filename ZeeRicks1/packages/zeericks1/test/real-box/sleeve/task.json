@@ -1,0 +1,30 @@
+{
+  "idea": "FIXTURE",
+  "deciding_step": "FIXTURE",
+  "numbers": [],
+  "checks": [
+    {
+      "name": "bore_clearance",
+      "statement": "The bore is 10.15 to 10.30 mm."
+    },
+    {
+      "name": "length",
+      "statement": "The sleeve is at least 8 mm long."
+    }
+  ],
+  "mistakes": {
+    "naive_a": {
+      "summary": "no clearance",
+      "fails": [
+        "bore_clearance"
+      ]
+    },
+    "naive_b": {
+      "summary": "too short",
+      "fails": [
+        "length"
+      ]
+    }
+  },
+  "not_used": {}
+}

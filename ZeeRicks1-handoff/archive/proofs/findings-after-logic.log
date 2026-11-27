@@ -1,0 +1,55 @@
+
+=== F4
+references/steps-5.1.txt, references/steps.md
+| 5.1 | steps | paste references/steps-5.1.txt into the one-step-a-line box; references/steps.md is the four-part note the brief asks for | {"note":"references/steps.md","box_5_1":"references/steps-5.
+
+=== F5 handbook as the standard / invented number
+synth-handbook-a is a handbook, not a standard; the deciding fact must come from a design standard
+ratio = 2.2 does not appear in its own quotation; it cannot be guessed
+no standard in library -> blocked | no design standard in the library; run: zeericks1 setup (it fetches the public ones)
+
+=== F6 no alternate design
+false evidence/alternate.py is missing: build a different valid design and show it scores 1.00
+
+=== F7 judge answers cause (b) yes
+stopped | still failing after 0 repair session(s): judge: too easy, cause (b): the trap is on the bought part's data sheet or in every catalogue
+
+=== F8 nested handout
+[ "handout parts/a.step is nested; handouts sit directly in task/" ]
+false environment/data/task/parts/a.step: handouts sit directly in task/, never in a sub-folder
+
+=== F9 second source without the literal number
+blocking: []
+
+=== F10 ordinary words
+blocking: []
+warnings: [ "public text refers to a clause, section or requirement number; check it is not the deciding one",
+  "verifier/grade.py mentions labels, face or edge counts, gold or a reference; check no valid design is failed for differing from yours"
+]
+
+=== F11 six shared words
+blocking: [] | warning: public text repeats six consecutive words of the deciding step
+
+=== F12 Jev says no, reviewer passed
+exported | reviewers asked: reader,reader,checker,attacker,judge
+
+=== F13 both wrongs fail the same check
+blocking: []
+
+=== F14 PNG figure with text numbers / PDF
+png blocking: [] | pdf: [ "handout s.pdf: no PDF handouts" ]
+
+=== F16 form.json
+3.1  task files           value: ["environment/data/task/datasheet.txt"]              proof: listed inside the box at /app/data/task/: datasheet.txt
+3.1  setup hook           value: "not used: nothing to prepare"                       proof: NOT RUN: not used
+3.1  teardown hook        value: "not used: the script saves the part itself"         proof: NOT RUN: not used
+4.1  title                value: "FIXTURE widget seat"                                proof: NOT RUN: text, not executable; present
+4.2  context              value: "not used: the prompt is enough"                     proof: NOT RUN: not used
+4.3  prompt               value: "agent/PROMPT.md"                                    proof: NOT RUN: text, not executable; passed the studio's leak and 
+5.1  steps                value: {"note":"references/steps.md","box_5_1":"reference   proof: NOT RUN: text; 2 step line(s), names equal the reward.json c
+5.2  answer paths         value: ["/app/part.FCStd","/app/part.py"]                   proof: docker run --rm --name zr1 --network none --cpus 2 --memory 
+5.2  correct answer       value: "references/gold.py"                                 proof: docker run --rm --name zr1 --network none --cpus 2 --memory 
+5.3  common mistakes      value: ["references/naive_a.py","references/naive_b.py"]    proof: naive_a: docker run --rm --name zr1 --network none --cpus 2 
+5.4  verifier files       value: ["verifier/grade.py","verifier/report.py"]           proof: gold: exit 0, reward 1 | missing: exit 0, reward 0 | unopena
+5.4  scored steps         value: [{"statement":"The part seats on the shaft with th   proof: each name is in reward.json info.checks; docker run --rm --n
+-    handoff for taskers  value: "HANDOFF.md"                                         proof: NOT RUN: text, not executable; present

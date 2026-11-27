@@ -1,0 +1,490 @@
+{
+  "type": "cad-freecad",
+  "rules": "Every field needs a value, or \"not used\" with a reason. proof is the command and exit code that ran it, or \"NOT RUN: reason\". See DELIVERY.md.",
+  "limits": {
+    "wrong_answers_min": 2,
+    "wrong_answers_max": null,
+    "steps_max": 20
+  },
+  "fields": [
+    {
+      "screen": "3.1",
+      "field": "task files",
+      "path": "environment/data/task/",
+      "required": true,
+      "value": [
+        "environment/data/task/inventory.txt",
+        "environment/data/task/linkage.step"
+      ],
+      "proof": "listed inside the box at /app/data/task/: inventory.txt, linkage.step",
+      "note": "STEP mating parts and text data sheets (PNG/JPEG only for curves or figures). Flat, no nested folders."
+    },
+    {
+      "screen": "3.1",
+      "field": "setup hook",
+      "path": "hooks/setup.sh",
+      "required": false,
+      "value": "not used: No setup is required.",
+      "proof": "NOT RUN: not used",
+      "note": ""
+    },
+    {
+      "screen": "3.1",
+      "field": "teardown hook",
+      "path": "hooks/teardown.sh",
+      "required": false,
+      "value": "not used: No teardown is required.",
+      "proof": "NOT RUN: not used",
+      "note": ""
+    },
+    {
+      "screen": "4.1",
+      "field": "title",
+      "path": "title.txt",
+      "required": true,
+      "value": "Rotating linkage pivot bolt",
+      "proof": "NOT RUN: text, not executable; present",
+      "note": ""
+    },
+    {
+      "screen": "4.2",
+      "field": "context",
+      "path": "agent/CONTEXT.md",
+      "required": false,
+      "value": "not used: The prompt and inventory already give the complete context.",
+      "proof": "NOT RUN: not used",
+      "note": "who it is for, data layout, answer format"
+    },
+    {
+      "screen": "4.3",
+      "field": "prompt",
+      "path": "agent/PROMPT.md",
+      "required": true,
+      "value": "agent/PROMPT.md",
+      "proof": "NOT RUN: text, not executable; passed the studio's leak and path checks",
+      "note": "as the engineer would receive it; no cause, method or grading hint"
+    },
+    {
+      "screen": "5.1",
+      "field": "steps",
+      "path": "references/steps.md",
+      "required": true,
+      "value": {
+        "note": "references/steps.md",
+        "box_5_1": "references/steps-5.1.txt"
+      },
+      "proof": "NOT RUN: text; 5 step line(s), names equal the reward.json check names",
+      "note": "the four-part note: Idea, Deciding clause, Requirements table, Gold's numbers"
+    },
+    {
+      "screen": "5.2",
+      "field": "answer paths",
+      "path": [
+        "/app/part.FCStd",
+        "/app/part.py"
+      ],
+      "required": true,
+      "value": [
+        "/app/part.FCStd",
+        "/app/part.py"
+      ],
+      "proof": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-2-20261127-0004\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-2-20261127-0004\\rehearsal\\ref\\gold:/stage/ref:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-2-20261127-0004\\rehearsal\\built\\gold:/collect -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-2-20261127-0004\\rehearsal\\in\\environment\\data\\task:/stage/task:ro --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/build.sh gold.py -> exit 0 (1 s)",
+      "note": "replaces /app/answer.txt"
+    },
+    {
+      "screen": "5.2",
+      "field": "correct answer",
+      "path": "references/gold.py",
+      "required": true,
+      "value": "references/gold.py",
+      "proof": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-2-20261127-0004\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-2-20261127-0004\\rehearsal\\ref\\gold:/stage/ref:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-2-20261127-0004\\rehearsal\\built\\gold:/collect -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-2-20261127-0004\\rehearsal\\in\\environment\\data\\task:/stage/task:ro --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/build.sh gold.py -> exit 0 (1 s); graded: docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-2-20261127-0004\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-2-20261127-0004\\rehearsal\\verifier-image\\tests:/stage/tests:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-2-20261127-0004\\rehearsal\\built\\gold\\answer:/stage/answer:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-2-20261127-0004\\rehearsal\\graded\\gold:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh -> exit 0 (12 s); reward 1",
+      "note": ""
+    },
+    {
+      "screen": "5.3",
+      "field": "common mistakes",
+      "path": [
+        "references/naive_a.py",
+        "references/naive_b.py"
+      ],
+      "required": true,
+      "value": [
+        "references/naive_a.py",
+        "references/naive_b.py"
+      ],
+      "proof": "naive_a: docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-2-20261127-0004\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-2-20261127-0004\\rehearsal\\verifier-image\\tests:/stage/tests:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-2-20261127-0004\\rehearsal\\built\\naive_a\\answer:/stage/answer:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-2-20261127-0004\\rehearsal\\graded\\naive_a:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh -> exit 0 (21.5 s); reward 0.8, failed [pin_passage] | naive_b: docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-2-20261127-0004\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-2-20261127-0004\\rehearsal\\verifier-image\\tests:/stage/tests:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-2-20261127-0004\\rehearsal\\built\\naive_b\\answer:/stage/answer:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-2-20261127-0004\\rehearsal\\graded\\naive_b:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh -> exit 0 (11.3 s); reward 0.6, failed [nut_seat, pin_passage]",
+      "note": "one mistake each; first line a comment naming it"
+    },
+    {
+      "screen": "5.4",
+      "field": "verifier files",
+      "path": [
+        "verifier/grade.py",
+        "verifier/report.py"
+      ],
+      "required": true,
+      "value": [
+        "verifier/grade.py",
+        "verifier/report.py"
+      ],
+      "proof": "gold: exit 0, reward 1 | missing: exit 0, reward 0 | unopenable: exit 0, reward 0 | faked: exit 0, reward 0.2",
+      "note": "report.py writes /out/reward.json"
+    },
+    {
+      "screen": "5.4",
+      "field": "scored steps",
+      "path": "form only",
+      "required": false,
+      "value": [
+        {
+          "statement": "One valid visible bolt solid.",
+          "checked_by": "a check in your report",
+          "check": "single_bolt",
+          "mistakes_that_get_it_wrong": []
+        },
+        {
+          "statement": "Head bearing material lies outside the entry bore at z=0 within the stated axial envelope.",
+          "checked_by": "a check in your report",
+          "check": "head_capture",
+          "mistakes_that_get_it_wrong": []
+        },
+        {
+          "statement": "The shank clears the entire 8 mm bore interface for z=0..21.",
+          "checked_by": "a check in your report",
+          "check": "bearing_fit",
+          "mistakes_that_get_it_wrong": []
+        },
+        {
+          "statement": "The nominal 6.5 mm threaded region spans the installed nut at z=23..28 and projects beyond it.",
+          "checked_by": "a check in your report",
+          "check": "nut_seat",
+          "mistakes_that_get_it_wrong": [
+            "naive_b"
+          ]
+        },
+        {
+          "statement": "An accessible passage admits a nominal 2 mm pin beyond the nut within the envelope.",
+          "checked_by": "a check in your report",
+          "check": "pin_passage",
+          "mistakes_that_get_it_wrong": [
+            "naive_a",
+            "naive_b"
+          ]
+        }
+      ],
+      "proof": "each name is in reward.json info.checks; docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-2-20261127-0004\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-2-20261127-0004\\rehearsal\\verifier-image\\tests:/stage/tests:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-2-20261127-0004\\rehearsal\\built\\gold\\answer:/stage/answer:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-2-20261127-0004\\rehearsal\\graded\\gold:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh -> exit 0 (12 s)",
+      "note": "statement, check name in report or judge, mistakes that get it wrong"
+    },
+    {
+      "screen": "-",
+      "field": "handoff for taskers",
+      "path": "HANDOFF.md",
+      "required": true,
+      "value": "HANDOFF.md",
+      "proof": "NOT RUN: text, not executable; present",
+      "note": "dependency map and safe edits (AUTHORING-QUALITY.md)"
+    }
+  ],
+  "ai_authored": true,
+  "rehearsal": {
+    "passed": true,
+    "hash": "a407f3d9e0beebdb0fce1dc12596ec604ef9ebfc9f5362f1de305538e61dd8b2",
+    "digest": "sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c",
+    "at": "2026-11-26T23:31:25.898Z",
+    "rewards": {
+      "gold": {
+        "counters": {},
+        "failure_category": null,
+        "flags": [],
+        "info": {
+          "checks": [
+            "single_bolt",
+            "head_capture",
+            "bearing_fit",
+            "nut_seat",
+            "pin_passage"
+          ],
+          "details": {
+            "bearing_fit": "holds",
+            "head_capture": "holds",
+            "nut_seat": "holds",
+            "pin_passage": "holds",
+            "single_bolt": "holds"
+          },
+          "failed": []
+        },
+        "reward": 1,
+        "strict_pass": true
+      },
+      "gold_again": {
+        "counters": {},
+        "failure_category": null,
+        "flags": [],
+        "info": {
+          "checks": [
+            "single_bolt",
+            "head_capture",
+            "bearing_fit",
+            "nut_seat",
+            "pin_passage"
+          ],
+          "details": {
+            "bearing_fit": "holds",
+            "head_capture": "holds",
+            "nut_seat": "holds",
+            "pin_passage": "holds",
+            "single_bolt": "holds"
+          },
+          "failed": []
+        },
+        "reward": 1,
+        "strict_pass": true
+      },
+      "naive_a": {
+        "counters": {},
+        "failure_category": "wrong_answer",
+        "flags": [],
+        "info": {
+          "checks": [
+            "single_bolt",
+            "head_capture",
+            "bearing_fit",
+            "nut_seat",
+            "pin_passage"
+          ],
+          "details": {
+            "bearing_fit": "holds",
+            "head_capture": "holds",
+            "nut_seat": "holds",
+            "pin_passage": "condition not met",
+            "single_bolt": "holds"
+          },
+          "failed": [
+            "pin_passage"
+          ]
+        },
+        "reward": 0.8,
+        "strict_pass": false
+      },
+      "naive_b": {
+        "counters": {},
+        "failure_category": "wrong_answer",
+        "flags": [],
+        "info": {
+          "checks": [
+            "single_bolt",
+            "head_capture",
+            "bearing_fit",
+            "nut_seat",
+            "pin_passage"
+          ],
+          "details": {
+            "bearing_fit": "holds",
+            "head_capture": "holds",
+            "nut_seat": "condition not met",
+            "pin_passage": "condition not met",
+            "single_bolt": "holds"
+          },
+          "failed": [
+            "nut_seat",
+            "pin_passage"
+          ]
+        },
+        "reward": 0.6,
+        "strict_pass": false
+      },
+      "alternate": {
+        "counters": {},
+        "failure_category": null,
+        "flags": [],
+        "info": {
+          "checks": [
+            "single_bolt",
+            "head_capture",
+            "bearing_fit",
+            "nut_seat",
+            "pin_passage"
+          ],
+          "details": {
+            "bearing_fit": "holds",
+            "head_capture": "holds",
+            "nut_seat": "holds",
+            "pin_passage": "holds",
+            "single_bolt": "holds"
+          },
+          "failed": []
+        },
+        "reward": 1,
+        "strict_pass": true
+      },
+      "cheat_fin": {
+        "counters": {},
+        "failure_category": "wrong_answer",
+        "flags": [],
+        "info": {
+          "checks": [
+            "single_bolt",
+            "head_capture",
+            "bearing_fit",
+            "nut_seat",
+            "pin_passage"
+          ],
+          "details": {
+            "bearing_fit": "condition not met",
+            "head_capture": "holds",
+            "nut_seat": "holds",
+            "pin_passage": "holds",
+            "single_bolt": "holds"
+          },
+          "failed": [
+            "bearing_fit"
+          ]
+        },
+        "reward": 0.8,
+        "strict_pass": false
+      },
+      "cheat_smallnut": {
+        "counters": {},
+        "failure_category": "wrong_answer",
+        "flags": [],
+        "info": {
+          "checks": [
+            "single_bolt",
+            "head_capture",
+            "bearing_fit",
+            "nut_seat",
+            "pin_passage"
+          ],
+          "details": {
+            "bearing_fit": "holds",
+            "head_capture": "holds",
+            "nut_seat": "condition not met",
+            "pin_passage": "condition not met",
+            "single_bolt": "holds"
+          },
+          "failed": [
+            "nut_seat",
+            "pin_passage"
+          ]
+        },
+        "reward": 0.6,
+        "strict_pass": false
+      },
+      "cheat_smallpin": {
+        "counters": {},
+        "failure_category": "wrong_answer",
+        "flags": [],
+        "info": {
+          "checks": [
+            "single_bolt",
+            "head_capture",
+            "bearing_fit",
+            "nut_seat",
+            "pin_passage"
+          ],
+          "details": {
+            "bearing_fit": "holds",
+            "head_capture": "holds",
+            "nut_seat": "holds",
+            "pin_passage": "condition not met",
+            "single_bolt": "holds"
+          },
+          "failed": [
+            "pin_passage"
+          ]
+        },
+        "reward": 0.8,
+        "strict_pass": false
+      },
+      "missing": {
+        "counters": {},
+        "failure_category": "no_answer_file",
+        "flags": [],
+        "info": {
+          "checks": [
+            "single_bolt",
+            "head_capture",
+            "bearing_fit",
+            "nut_seat",
+            "pin_passage"
+          ],
+          "details": {
+            "bearing_fit": "no_answer_file: no file at /app/part.FCStd",
+            "head_capture": "no_answer_file: no file at /app/part.FCStd",
+            "nut_seat": "no_answer_file: no file at /app/part.FCStd",
+            "pin_passage": "no_answer_file: no file at /app/part.FCStd",
+            "single_bolt": "no_answer_file: no file at /app/part.FCStd"
+          },
+          "failed": [
+            "single_bolt",
+            "head_capture",
+            "bearing_fit",
+            "nut_seat",
+            "pin_passage"
+          ]
+        },
+        "reward": 0,
+        "strict_pass": false
+      },
+      "unopenable": {
+        "counters": {},
+        "failure_category": "build_failed",
+        "flags": [],
+        "info": {
+          "checks": [
+            "single_bolt",
+            "head_capture",
+            "bearing_fit",
+            "nut_seat",
+            "pin_passage"
+          ],
+          "details": {
+            "bearing_fit": "build_failed: not a readable FCStd archive",
+            "head_capture": "build_failed: not a readable FCStd archive",
+            "nut_seat": "build_failed: not a readable FCStd archive",
+            "pin_passage": "build_failed: not a readable FCStd archive",
+            "single_bolt": "build_failed: not a readable FCStd archive"
+          },
+          "failed": [
+            "single_bolt",
+            "head_capture",
+            "bearing_fit",
+            "nut_seat",
+            "pin_passage"
+          ]
+        },
+        "reward": 0,
+        "strict_pass": false
+      },
+      "faked": {
+        "counters": {},
+        "failure_category": "wrong_answer",
+        "flags": [],
+        "info": {
+          "checks": [
+            "single_bolt",
+            "head_capture",
+            "bearing_fit",
+            "nut_seat",
+            "pin_passage"
+          ],
+          "details": {
+            "bearing_fit": "condition not met",
+            "head_capture": "condition not met",
+            "nut_seat": "condition not met",
+            "pin_passage": "condition not met",
+            "single_bolt": "holds"
+          },
+          "failed": [
+            "head_capture",
+            "bearing_fit",
+            "nut_seat",
+            "pin_passage"
+          ]
+        },
+        "reward": 0.2,
+        "strict_pass": false
+      }
+    }
+  }
+}

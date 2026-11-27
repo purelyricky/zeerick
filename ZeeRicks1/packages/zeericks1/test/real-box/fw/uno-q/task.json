@@ -1,0 +1,25 @@
+{
+  "idea": "FIXTURE",
+  "deciding_step": "FIXTURE",
+  "answer": "/app/mysketch/",
+  "numbers": [],
+  "checks": [
+    {
+      "name": "count_reaches_three",
+      "statement": "The count reaches 3."
+    }
+  ],
+  "mistakes": {
+    "naive_a": {
+      "summary": "too slow",
+      "fails": [
+        "count_reaches_three"
+      ]
+    }
+  },
+  "not_used": {
+    "hooks/setup.sh": "none",
+    "hooks/teardown.sh": "none",
+    "agent/CONTEXT.md": "none"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "counters": {},
+  "failure_category": "no_answer_file",
+  "flags": [],
+  "info": {
+    "checks": [
+      "single_bolt",
+      "head_capture",
+      "bearing_fit",
+      "nut_seat",
+      "pin_passage"
+    ],
+    "details": {
+      "bearing_fit": "no_answer_file: no file at /app/part.FCStd",
+      "head_capture": "no_answer_file: no file at /app/part.FCStd",
+      "nut_seat": "no_answer_file: no file at /app/part.FCStd",
+      "pin_passage": "no_answer_file: no file at /app/part.FCStd",
+      "single_bolt": "no_answer_file: no file at /app/part.FCStd"
+    },
+    "failed": [
+      "single_bolt",
+      "head_capture",
+      "bearing_fit",
+      "nut_seat",
+      "pin_passage"
+    ]
+  },
+  "reward": 0.0,
+  "strict_pass": false
+}

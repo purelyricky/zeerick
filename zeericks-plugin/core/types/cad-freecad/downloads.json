@@ -1,0 +1,114 @@
+[
+  {
+    "doc_id": "nasa-std-5020b",
+    "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/B/0/2021-08-06-nasa-std-5020b_final.pdf",
+    "title": "NASA-STD-5020B Requirements for Threaded Fastening Systems in Spaceflight Hardware",
+    "authors": [
+      "NASA"
+    ],
+    "publisher": "NASA",
+    "edition": "B",
+    "date": "2021",
+    "authority": "standard",
+    "language": "en",
+    "domain": "cad"
+  },
+  {
+    "doc_id": "nasa-std-5017b",
+    "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/B/2022-12-06-NASA-STD-5017B-Approved.pdf",
+    "title": "NASA-STD-5017B Design and Development Requirements for Mechanisms",
+    "authors": [
+      "NASA"
+    ],
+    "publisher": "NASA",
+    "edition": "B",
+    "date": "2022",
+    "authority": "standard",
+    "language": "en",
+    "domain": "cad"
+  },
+  {
+    "doc_id": "ecss-e-hb-32-23a",
+    "url": "https://ecss.nl/wp-content/uploads/2023/02/ECSS-E-HB-32-23A-Rev.1(6February2023).pdf",
+    "title": "ECSS-E-HB-32-23A Rev.1 Space engineering: Threaded fasteners handbook",
+    "authors": [
+      "ECSS Secretariat"
+    ],
+    "publisher": "ESA Requirements and Standards Division",
+    "edition": "A Rev.1",
+    "date": "2023",
+    "authority": "handbook",
+    "language": "en",
+    "domain": "cad"
+  },
+  {
+    "doc_id": "nasa-std-5001b",
+    "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/B-w/CHANGE-3/3/2022-10-24-NASA-STD-5001B-w-Change-3-Approved.pdf",
+    "title": "NASA-STD-5001B Structural Design and Test Factors of Safety for Spaceflight Hardware",
+    "authors": [
+      "NASA"
+    ],
+    "publisher": "NASA",
+    "edition": "B w/Change 3",
+    "date": "2022",
+    "authority": "standard",
+    "language": "en",
+    "domain": "cad"
+  },
+  {
+    "doc_id": "nasa-sp-8007-rev2",
+    "url": "https://ntrs.nasa.gov/api/citations/20205011530/downloads/20205011530%20Rev%202FINALa%201-2023.pdf",
+    "title": "NASA/SP-8007-2020/REV 2 Buckling of Thin-Walled Circular Cylinders",
+    "authors": [
+      "NASA"
+    ],
+    "publisher": "NASA",
+    "edition": "Rev 2",
+    "date": "2020",
+    "authority": "handbook",
+    "language": "en",
+    "domain": "cad"
+  },
+  {
+    "doc_id": "nasa-std-5018",
+    "url": "https://standards.nasa.gov/sites/default/files/standards/NASA/Baseline-w/CHANGE-1/1/nasa-std-5018_revalidated.pdf",
+    "title": "NASA-STD-5018 Strength Design and Verification Criteria for Glass, Ceramics, and Windows in Human Space Flight Applications",
+    "authors": [
+      "NASA"
+    ],
+    "publisher": "NASA",
+    "edition": "Baseline w/Change 1",
+    "date": "2011",
+    "authority": "standard",
+    "language": "en",
+    "domain": "cad"
+  },
+  {
+    "doc_id": "nasa-tm-106943",
+    "url": "https://ntrs.nasa.gov/api/citations/19960012183/downloads/19960012183.pdf",
+    "title": "NASA TM-106943 Preloaded Joint Analysis Methodology for Space Flight Systems",
+    "authors": [
+      "NASA"
+    ],
+    "publisher": "NASA",
+    "edition": "TM-106943",
+    "date": "1995",
+    "authority": "handbook",
+    "language": "en",
+    "domain": "cad"
+  },
+  {
+    "doc_id": "nasa-tm-x-73305",
+    "url": "https://ntrs.nasa.gov/api/citations/19760071125/downloads/19760071125.pdf",
+    "title": "NASA TM X-73305 Astronautic Structures Manual, Volume I",
+    "authors": [
+      "NASA"
+    ],
+    "publisher": "NASA",
+    "edition": "Volume I",
+    "date": "1975",
+    "authority": "handbook",
+    "language": "en",
+    "domain": "cad"
+  }
+]

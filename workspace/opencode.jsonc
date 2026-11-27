@@ -1,0 +1,17 @@
+{
+  // ZeeRicks1 workspace. `zeericks1 init` fills in the placeholders below.
+  // The research tools start through the launcher, never a bare `bun run`: the launcher restores the TUI preload.
+  "default_agent": "zeericks1",
+  // Reading your own books never needs a yes. Direct tools (not Code Mode), so every agent sees them.
+  "permissions": [{ "action": "zeericks1-research*", "resource": "*", "effect": "allow" }],
+  "mcp": {
+    "servers": {
+      "zeericks1-research": {
+        "type": "local",
+        "codemode": false,
+        "command": ["node", "C:/Users/Window/Downloads/ZeeRicks1-handoff/ZeeRicks1/packages/cli/bin/zeericks1.cjs", "research", "serve"],
+        "environment": { "ZEERICKS1_WORKSPACE": "C:/Users/Window/Downloads/ZeeRicks1-handoff/workspace" }
+      }
+    }
+  }
+}

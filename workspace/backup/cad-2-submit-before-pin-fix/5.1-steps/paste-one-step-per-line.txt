@@ -1,0 +1,8 @@
+Exactly one valid visible solid.
+Head captures the near ear while respecting the axial envelope.
+Continuous bolt clears the whole joint bore.
+Both shear bands retain factored-load shank area.
+Full bearing grip spans the worst-case assembled joint.
+Shoulder leaves space for runout above at most two washers.
+Reduced thread envelope spans worst-case nut and complete lead.
+Outboard whole pin passage clears nut and retains surrounding metal.

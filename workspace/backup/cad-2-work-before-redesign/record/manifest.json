@@ -1,0 +1,72 @@
+{
+  "task_id": "cad-2-20261127-0004",
+  "type": "cad-freecad",
+  "label": "AI-authored",
+  "ai_authored": true,
+  "created": "2026-11-26T23:34:47.712Z",
+  "state": "checked",
+  "harness": {
+    "name": "zeericks1",
+    "version": "0.2.0"
+  },
+  "fixture_run": false,
+  "platform_verified": false,
+  "brief_confirmed_unchanged": false,
+  "model_review": true,
+  "image": "ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c",
+  "image_digest": "sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c",
+  "rehearsed_hash": "a407f3d9e0beebdb0fce1dc12596ec604ef9ebfc9f5362f1de305538e61dd8b2",
+  "tools": {
+    "model": "openai/gpt-6-sol",
+    "jev": "jev-1.14.0",
+    "model_calls": 76,
+    "tokens": 1620522,
+    "cost": 0
+  },
+  "upload_files": {
+    "3-task-files/inventory.txt": {
+      "sha256": "4e244173609bb1a73a10513eb2f81e3997e1c2b48c5f094cf4cef6908db0adff",
+      "bytes": 1237
+    },
+    "3-task-files/linkage.step": {
+      "sha256": "f3a6a40b6a8e4e961c2b2f05c19c84368d44e0fb48d8038f6979190b18d45e72",
+      "bytes": 18475
+    },
+    "4-prompt/PROMPT.md": {
+      "sha256": "5144fc174ff1af52e19d378417dabf620099da1d7d45e9707b35f48dd688f72e",
+      "bytes": 785
+    },
+    "4-prompt/title.txt": {
+      "sha256": "acd536dfde3d74463211f3c0a55eecc1e7c7d19b62e7ee8b5cdc3e39f2bcece8",
+      "bytes": 28
+    },
+    "5.1-steps/paste-one-step-per-line.txt": {
+      "sha256": "7d36192ef28990edc3b6d696dc25cffba1fcf1065af439ab1770a805a07269da",
+      "bytes": 361
+    },
+    "5.1-steps/steps.md": {
+      "sha256": "e487b0bdd12822461f5c45a813cde69561f8640dea7c3e98c8a6d2052ce47947",
+      "bytes": 2026
+    },
+    "5.2-correct-answer/gold.py": {
+      "sha256": "3d238cf48df87f88d992bb5f2f211891eebdc0970584c87c8eaaf205fbe403b7",
+      "bytes": 1520
+    },
+    "5.3-common-mistakes/naive_a.py": {
+      "sha256": "cbf3bfc112ae29f263645fa724ba2d1153494d84ae11f1374cb4fd92aec4f468",
+      "bytes": 915
+    },
+    "5.3-common-mistakes/naive_b.py": {
+      "sha256": "bdbe3649c36f5cb7d6812aad949636ec30e602154a40c0e2eabe4fa63c0bfd5c",
+      "bytes": 898
+    },
+    "5.4-verifier/grade.py": {
+      "sha256": "676fcbc4c2c18fe30b7fe0bde7fe2bf3212243f75c93f2964c7ad052e60f4360",
+      "bytes": 9483
+    },
+    "5.4-verifier/report.py": {
+      "sha256": "ba120a6e237b8691715238d7c22e70789cb0d3332711b4102b2b5b875272cd14",
+      "bytes": 2085
+    }
+  }
+}

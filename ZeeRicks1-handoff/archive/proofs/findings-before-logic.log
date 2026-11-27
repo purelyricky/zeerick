@@ -1,0 +1,59 @@
+
+=== F4 uploaded 05-steps.md vs evidence/steps-full.md
+fit: The part seats on the shaft with the stated fit.
+assembly: The part can be installed along the stated path.
+deciding: The seat is deep enough for the stated rotation.
+four-part headings uploaded: false | in evidence only: true
+
+=== F5 where the 'standard' comes from
+{"identifier":"SYNTH-1","edition":"S1","clause":"§6.3","doc":"synth-handbook-a","authority":"handbook","locator":"p.2 §6.3"}
+
+=== F6 builds the gate runs
+[ "gold", "naive_a", "naive_b", "empty", "missing" ]
+
+=== F7 questions the review asks (system prompt sent to the model)
+1. Does the prompt hint at the clause, the cause or the method?
+2. Can the deciding step be derived offline from the handouts and the named standard?
+3. Does every scored number come from the brief, a handout or the standard, and does each measured check have an allowance?
+4. Is any designer-free size being checked against gold?
+5. Would a valid design that differs from gold (another bought size, another fixing) pass?
+6. Is each mistake one a capable engineer would really make, and does it fail only its named checks?
+7. Does the prompt ask for both /app/part.FCStd and /app/part.py, with no PDF handouts?
+8. Is anything private in the model's folder?
+
+=== F8 nested handouts
+[ "04-environment/datasheet.md", "04-environment/parts/shaft2.step", "04-environment/shaft.step" ]
+
+=== F9 second source without the literal number
+rejected: no second independent source gives the same rule and number
+
+=== F10 ordinary words fail the review
+'cross section 5 mm': ["the brief refers to a clause or section"]
+'golden-yellow, naively': ["public text mentions \"naive\"","public text mentions \"gold\""]
+check code with a comment 'reference': ["checks use face/edge counts, labels or the reference part, which are gold-specific"]
+
+=== F11 six shared words fail
+["the brief repeats six consecutive words of the deciding step"]
+
+=== F12 a Jev 'no' vetoes a question the reviewer passed
+[
+  {
+    q: 1,
+    generator: true,
+    jev: {
+      p: 0.9,
+      model: "stub",
+      verdict: false,
+    },
+    det: 0,
+  }
+]
+
+=== F13 a check broken by both wrongs cannot be declared
+[ "every requirement is broken by a mistake; gold-only checks need at least one shared requirement" ]
+
+=== F14 PNG handout
+["handout curve.png is not STEP or text"]
+
+=== F16 form.json and builder fields in the export
+form.json: false | hooks: [] | files: 01-title.txt, 03-PROMPT.md, 04-environment/datasheet.md, 04-environment/shaft.step, 05-steps.md, 06-gold.py, 07-naive_a.py, 07-naive_b.py, 08-verifier/grade.py, 08-verifier/report.py, 08-verifier/rules.json, 08-verifier/scene.FCStd, DO-NOT-UPLOAD-FIXTURE-RUN.txt, manifest.json, README-upload.md

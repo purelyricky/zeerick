@@ -1,0 +1,16 @@
+{
+  "name": "zeericks",
+  "version": "0.3.0",
+  "description": "Author CAD (FreeCAD) and firmware tasks: a tasker agent in a locked box with a book library, an idea judge, rehearsal, four reviewers and export.",
+  "author": {
+    "name": "MACHUNGO ERICK"
+  },
+  "userConfig": {
+    "workspace": {
+      "type": "directory",
+      "title": "ZeeRicks workspace folder",
+      "description": "The folder holding zeericks1.json, the book library, work/ and submit/.",
+      "required": true
+    }
+  }
+}

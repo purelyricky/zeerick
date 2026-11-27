@@ -1,0 +1,49 @@
+{
+  "id": "nucleo-h503rb",
+  "short": "nucleo",
+  "family": "firmware",
+  "title": "NUCLEO-H503RB (STM32CubeH5 C firmware)",
+  "image": "ghcr.io/talentrator/dop-docker-images/stm32cube-h5@sha256:f0c94ffbab9e9d8092a6eb248c9a90f44c484bd8130784e046179a9aed8a6879",
+  "image_download_gb": 0.22,
+  "cpus": 2,
+  "memory": "4g",
+  "grade_timeout_s": 900,
+  "smoke": "stm32h5-smoke-test",
+  "domains": [
+    "fw-nucleo-h503rb"
+  ],
+  "requires_standard": false,
+  "answer_paths": [],
+  "reference_command": "python3",
+  "build": "stm32h5-build",
+  "entry": "CMakeLists.txt",
+  "answer_example": "/app/myproject/",
+  "serial_input": "/app/serial.log",
+  "failure_categories": [
+    "wrong_answer",
+    "no_submission",
+    "no_answer_file",
+    "build_failed",
+    "tests_failed",
+    "not_measured",
+    "tampering",
+    "budget_breach"
+  ],
+  "handout_extensions": [
+    ".ino",
+    ".c",
+    ".h",
+    ".cpp",
+    ".txt",
+    ".md",
+    ".csv",
+    ".log",
+    ".slcp",
+    ".cmake",
+    "makefile",
+    ".ld",
+    ".s",
+    ".json"
+  ],
+  "forbidden_handout_extensions": []
+}

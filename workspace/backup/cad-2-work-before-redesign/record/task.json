@@ -1,0 +1,84 @@
+{
+  "idea": "Design a one-piece pivot bolt for a freely rotating flight linkage that offers positive mechanical retention despite negligible joint preload.",
+  "deciding_step": "For a bolt that serves as the axis of relative rotation in service, add a mechanical locking feature rather than relying on a frictional or adhesive locking feature.",
+  "standard": {
+    "doc_id": "nasa-std-5020b",
+    "name": "NASA-STD-5020B Requirements for Threaded Fastening Systems in Spaceflight Hardware",
+    "revision": "B",
+    "clause": "4.6.2",
+    "quote": "[TFSR 17] A mechanical locking feature shall be used on any bolt subject to rotation in operation."
+  },
+  "second_source": {
+    "doc_id": "roloff-matek-22",
+    "page": 351,
+    "quote": "Bild 9-18: Bolzen mit Kopf und Gewindezapfen ist durch Kronenmutter mit Splint gesichert."
+  },
+  "numbers": [
+    {
+      "name": "bore",
+      "value": 8,
+      "unit": "mm",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "Their through-bores have diameter 8 mm."
+    },
+    {
+      "name": "bearing stack",
+      "value": 21,
+      "unit": "mm",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "Three coaxial members occupy z=0..5, 5..16, 16..21."
+    },
+    {
+      "name": "pin stock",
+      "value": 2,
+      "unit": "mm",
+      "origin": "handout",
+      "doc_id": "",
+      "quote": "split cotter pin stock nominal diameter 2 mm;"
+    }
+  ],
+  "checks": [
+    {
+      "name": "single_bolt",
+      "statement": "One valid visible bolt solid."
+    },
+    {
+      "name": "head_capture",
+      "statement": "Head bearing material lies outside the entry bore at z=0 within the stated axial envelope."
+    },
+    {
+      "name": "bearing_fit",
+      "statement": "The shank clears the entire 8 mm bore interface for z=0..21."
+    },
+    {
+      "name": "nut_seat",
+      "statement": "The nominal 6.5 mm threaded region spans the installed nut at z=23..28 and projects beyond it."
+    },
+    {
+      "name": "pin_passage",
+      "statement": "An accessible passage admits a nominal 2 mm pin beyond the nut within the envelope."
+    }
+  ],
+  "mistakes": {
+    "naive_a": {
+      "summary": "Friction-only locking without a mechanical hole.",
+      "fails": [
+        "pin_passage"
+      ]
+    },
+    "naive_b": {
+      "summary": "The hole sits inside the nut and disrupts its seating.",
+      "fails": [
+        "nut_seat",
+        "pin_passage"
+      ]
+    }
+  },
+  "not_used": {
+    "hooks/setup.sh": "No setup is required.",
+    "hooks/teardown.sh": "No teardown is required.",
+    "agent/CONTEXT.md": "The prompt and inventory already give the complete context."
+  }
+}

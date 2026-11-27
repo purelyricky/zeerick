@@ -1,0 +1,116 @@
+Programs
+  have   python
+  have   uv
+  have   node
+  have   docker (running)
+
+Images and documents
+  have   image    1.18 GB compressed ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c
+  fetch  document 2.3 MB             nasa-std-5020b  https://standards.nasa.gov/sites/default/files/standards/NASA/B/0/2021-08-06-nasa-std-5020b_final.pdf
+  fetch  document 1.3 MB             nasa-std-5017b  https://standards.nasa.gov/sites/default/files/standards/NASA/B/2022-12-06-NASA-STD-5017B-Approved.pdf
+  fetch  document 9.0 MB             ecss-e-hb-32-23a  https://ecss.nl/wp-content/uploads/2023/02/ECSS-E-HB-32-23A-Rev.1(6February2023).pdf
+
+Fetch these 3 item(s), about 0.01 GB? [y/N] fetching nasa-std-5020b
+  2268757 bytes, sha256 26e758e41bae4e71d9f0a72775af614d9e062c7f1467105003a032b1ab4c206c
+fetching nasa-std-5017b
+  1264015 bytes, sha256 9fc0210ae0ecc656f8ceadf7b6a5243b3760db0b805e55b3b3e6d1a634866ac4
+fetching ecss-e-hb-32-23a
+  9021935 bytes, sha256 b9717cc47a8e4334448b147451edd6ea9a66f2c75e50b8ba30e38569c51c2152
+
+Library
+nasa-std-5020b: converting
+nasa-std-5017b: converting
+ecss-e-hb-32-23a: converting
+nasa-std-5017b: pages 20/117
+nasa-std-5020b: pages 20/114
+ecss-e-hb-32-23a: pages 20/245
+nasa-std-5020b: pages 40/114
+nasa-std-5017b: pages 40/117
+ecss-e-hb-32-23a: pages 40/245
+nasa-std-5017b: pages 60/117
+nasa-std-5020b: pages 60/114
+ecss-e-hb-32-23a: pages 60/245
+nasa-std-5017b: pages 80/117
+nasa-std-5020b: pages 80/114
+ecss-e-hb-32-23a: pages 80/245
+nasa-std-5017b: pages 100/117
+nasa-std-5020b: pages 100/114
+nasa-std-5020b: pages 114/114
+nasa-std-5020b: {"pages": 114, "images": 122, "page_pictures": 114, "characters": 244377}
+nasa-std-5017b: pages 117/117
+nasa-std-5017b: {"pages": 117, "images": 13, "page_pictures": 117, "characters": 318060}
+ecss-e-hb-32-23a: pages 100/245
+ecss-e-hb-32-23a: pages 120/245
+ecss-e-hb-32-23a: pages 140/245
+ecss-e-hb-32-23a: pages 160/245
+ecss-e-hb-32-23a: pages 180/245
+ecss-e-hb-32-23a: pages 200/245
+ecss-e-hb-32-23a: pages 220/245
+ecss-e-hb-32-23a: pages 240/245
+ecss-e-hb-32-23a: pages 245/245
+ecss-e-hb-32-23a: {"pages": 245, "images": 573, "page_pictures": 245, "characters": 456747}
+shigley-11e: 2810 passages
+shigley-11e: 0 changed passage(s) to write, 0 to remove
+shigley-10e: 2575 passages
+shigley-10e: 0 changed passage(s) to write, 0 to remove
+machinerys-32-pocket: 1196 passages
+machinerys-32-pocket: 0 changed passage(s) to write, 0 to remove
+roloff-matek-22: 3086 passages
+roloff-matek-22: 0 changed passage(s) to write, 0 to remove
+nasa-rp-1228: 181 passages
+nasa-rp-1228: 0 changed passage(s) to write, 0 to remove
+skf-aerospace-2022: 1474 passages
+skf-aerospace-2022: 0 changed passage(s) to write, 0 to remove
+nasa-std-5020b: 304 passages
+nasa-std-5020b: 200/304 written
+nasa-std-5020b: 304/304 written
+nasa-std-5017b: 331 passages
+nasa-std-5017b: 200/331 written
+nasa-std-5017b: 331/331 written
+ecss-e-hb-32-23a: 681 passages
+ecss-e-hb-32-23a: 200/681 written
+ecss-e-hb-32-23a: 400/681 written
+ecss-e-hb-32-23a: 600/681 written
+ecss-e-hb-32-23a: 681/681 written
+  cad: 9 document(s), 12638 passages
+
+Page check (20 rule cards against their pages)
+  recorded 2026-11-26T19:57:01.178Z by claude-sonnet-5-5 (Claude Code session, read the page pictures) (model): 0/20 wrong
+
+Smoke tests
+  ok    freecadcmd reports 1.1.4  (runner docker, reported 1.1.4, digest ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c)
+  ok    image digest is the one the platform's build screen recorded  (have sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c, platform sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c)
+  ok    selftest script ran under freecadcmd  (exit 0, 1080 ms)
+  ok    script-side FreeCAD version matches  (1.1.4)
+  ok    build a box and save it as FCStd  (2480)
+  ok    reopen and count visible solids  (visible solids=1 objects=1)
+  ok    volume of the reopened box is 6000 mm^3  (6000.0)
+  ok    a hidden object is excluded from the visible count  (after Visibility=False)
+  ok    read a STEP file back  (solids=1 volume=6000.0)
+  ok    no macro runs on open  (marker file absent)
+  ok    boolean measurement works  (124.99999999999997)
+  note  saved file has GuiDocument.xml: false; visibility properties: [["Box",true]]
+  note  trivial grade 0.007 s, open 0.005 s
+=> freecad: verified  docker 1.1.4 ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c
+  ok    GET /v1/models answers  (2 model(s))
+  ok    one synthetic request validates against the documented schema, IDs and value ranges  (210 ms, model jev-1.14.0)
+  ok    answers use the supplied IDs and sensible values  (choice technical, noul 0.99)
+  ok    an invalid key is rejected (401 or 403)  (HTTP 401)
+  ok    a request with no questions is rejected (400 or 422)  (HTTP 422)
+=> jev: verified  model jev-1.14.0
+  ok    ingest finds documents  (9 doc(s), 12638 chunk(s), 0 rule card(s); skipped 0)
+  ok    ingesting twice leaves no duplicates  (chunks 12638→12638, rules 28→28)
+  ok    10 known clauses return the right page and edition
+  ok    numeric tables are flagged for a page check  (1994 table chunk(s))
+  ok    spot-check recorded  (0/20 wrong (0%))
+=> research: verified  pinecone, embedder pinecone-integrated/llama-text-embed-v2/1024, 12638 chunks, 28 cards
+
+Only a person can supply
+  have   model sign-in: openai/gpt-6-sol (checked on first use)
+  have   Pinecone key
+  have   Jev key
+  NEEDS  before each batch: read the brief on the platform and confirm it is unchanged (make --brief-unchanged)
+  NEEDS  firmware only: one working bench grader from the team, and the dop repository (ask for both)
+  NEEDS  before the first Run: confirm on the account used that Run does not submit for review
+
+setup done.

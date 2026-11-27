@@ -1,0 +1,49 @@
+{
+  "id": "nano-matter",
+  "short": "nano",
+  "family": "firmware",
+  "title": "Arduino Nano Matter (Arduino sketch)",
+  "image": "ghcr.io/talentrator/dop-docker-images/arduino-nano-matter@sha256:7a5d426c70e473691565c16a0e9c3138d37f5b3e2cae1149d9a8b64a15ed97ae",
+  "image_download_gb": 0.52,
+  "cpus": 4,
+  "memory": "8g",
+  "grade_timeout_s": 900,
+  "smoke": "nano-matter-smoke-test",
+  "domains": [
+    "fw-nano-matter"
+  ],
+  "requires_standard": false,
+  "answer_paths": [],
+  "reference_command": "python3",
+  "build": "nano-matter-build",
+  "entry": ".ino",
+  "answer_example": "/app/mysketch/",
+  "serial_input": "/app/serial.log",
+  "failure_categories": [
+    "wrong_answer",
+    "no_submission",
+    "no_answer_file",
+    "build_failed",
+    "tests_failed",
+    "not_measured",
+    "tampering",
+    "budget_breach"
+  ],
+  "handout_extensions": [
+    ".ino",
+    ".c",
+    ".h",
+    ".cpp",
+    ".txt",
+    ".md",
+    ".csv",
+    ".log",
+    ".slcp",
+    ".cmake",
+    "makefile",
+    ".ld",
+    ".s",
+    ".json"
+  ],
+  "forbidden_handout_extensions": []
+}

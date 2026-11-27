@@ -1,0 +1,1 @@
+FIXTURE counter xg24-devkit

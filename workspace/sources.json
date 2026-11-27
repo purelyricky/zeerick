@@ -1,0 +1,212 @@
+{
+  "sources": [
+    {
+      "doc_id": "shigley-11e",
+      "domain": "cad",
+      "path": "../ZeeRicks1-handoff/books/Shigley's Mechanical Engineering.pdf",
+      "title": "Shigley's Mechanical Engineering Design",
+      "authors": [
+        "Richard G. Budynas",
+        "J. Keith Nisbett"
+      ],
+      "publisher": "McGraw-Hill Education",
+      "edition": "11th",
+      "date": "2020",
+      "authority": "textbook",
+      "language": "en"
+    },
+    {
+      "doc_id": "shigley-10e",
+      "domain": "cad",
+      "path": "../ZeeRicks1-handoff/books/Richard G. Budynas and J. Keith Nisbett, Shigley's Mechanical Engineering Design, 10th ed..pdf",
+      "title": "Shigley's Mechanical Engineering Design",
+      "authors": [
+        "Richard G. Budynas",
+        "J. Keith Nisbett"
+      ],
+      "publisher": "McGraw-Hill Education",
+      "edition": "10th",
+      "date": "2015",
+      "authority": "textbook",
+      "language": "en"
+    },
+    {
+      "doc_id": "machinerys-32-pocket",
+      "domain": "cad",
+      "path": "../ZeeRicks1-handoff/books/Machinery's Handbook 32 Pocket Companion_ Quick Access to -- Erik Oberg, Franklin D_ Jones, Holbrook L_ Horton, Henry H.pdf",
+      "title": "Machinery's Handbook Pocket Companion (from the 32nd Edition)",
+      "authors": [
+        "Richard P. Pohanish",
+        "Christopher J. McCauley",
+        "Laura Brengelman"
+      ],
+      "publisher": "Industrial Press",
+      "edition": "32nd (Pocket Companion)",
+      "date": "2024",
+      "authority": "handbook",
+      "language": "en"
+    },
+    {
+      "doc_id": "roloff-matek-22",
+      "domain": "cad",
+      "path": "../ZeeRicks1-handoff/books/Roloff_Matek Maschinenelemente_ Normung, Berechnung, -- Herbert Wittel, Dieter Muhs,.pdf",
+      "title": "Roloff/Matek Maschinenelemente: Normung, Berechnung, Gestaltung",
+      "authors": [
+        "Herbert Wittel",
+        "Dieter Muhs",
+        "Dieter Jannasch",
+        "Joachim Voßiek"
+      ],
+      "publisher": "Springer Vieweg",
+      "edition": "22. Auflage",
+      "date": "2015",
+      "authority": "textbook",
+      "language": "de",
+      "glyphs": {
+        "¼": "=",
+        "þ": "+"
+      }
+    },
+    {
+      "doc_id": "nasa-rp-1228",
+      "domain": "cad",
+      "path": "../ZeeRicks1-handoff/books/Richard T. Barrett, Fastener Design Manual, NASA RP-1228.pdf",
+      "title": "Fastener Design Manual (NASA RP-1228)",
+      "authors": [
+        "Richard T. Barrett"
+      ],
+      "publisher": "NASA",
+      "edition": "RP-1228",
+      "date": "1990",
+      "authority": "public",
+      "language": "en",
+      "ocr": true
+    },
+    {
+      "doc_id": "skf-aerospace-2022",
+      "domain": "cad",
+      "path": "../ZeeRicks1-handoff/books/SKF, Bearing interfaces.pdf",
+      "title": "SKF Aerospace bearings catalogue",
+      "authors": [
+        "SKF Group"
+      ],
+      "publisher": "SKF",
+      "edition": "2022",
+      "date": "2022",
+      "authority": "maker",
+      "language": "en"
+    },
+    {
+      "doc_id": "nasa-std-5020b",
+      "title": "NASA-STD-5020B Requirements for Threaded Fastening Systems in Spaceflight Hardware",
+      "authors": [
+        "NASA"
+      ],
+      "publisher": "NASA",
+      "edition": "B",
+      "date": "2021",
+      "authority": "standard",
+      "language": "en",
+      "domain": "cad",
+      "path": "standards/nasa-std-5020b.pdf"
+    },
+    {
+      "doc_id": "nasa-std-5017b",
+      "title": "NASA-STD-5017B Design and Development Requirements for Mechanisms",
+      "authors": [
+        "NASA"
+      ],
+      "publisher": "NASA",
+      "edition": "B",
+      "date": "2022",
+      "authority": "standard",
+      "language": "en",
+      "domain": "cad",
+      "path": "standards/nasa-std-5017b.pdf"
+    },
+    {
+      "doc_id": "ecss-e-hb-32-23a",
+      "title": "ECSS-E-HB-32-23A Rev.1 Space engineering: Threaded fasteners handbook",
+      "authors": [
+        "ECSS Secretariat"
+      ],
+      "publisher": "ESA Requirements and Standards Division",
+      "edition": "A Rev.1",
+      "date": "2023",
+      "authority": "handbook",
+      "language": "en",
+      "domain": "cad",
+      "path": "standards/ecss-e-hb-32-23a.pdf"
+    },
+    {
+      "doc_id": "nasa-std-5001b",
+      "title": "NASA-STD-5001B Structural Design and Test Factors of Safety for Spaceflight Hardware",
+      "authors": [
+        "NASA"
+      ],
+      "publisher": "NASA",
+      "edition": "B w/Change 3",
+      "date": "2022",
+      "authority": "standard",
+      "language": "en",
+      "domain": "cad",
+      "path": "standards/nasa-std-5001b.pdf"
+    },
+    {
+      "doc_id": "nasa-sp-8007-rev2",
+      "title": "NASA/SP-8007-2020/REV 2 Buckling of Thin-Walled Circular Cylinders",
+      "authors": [
+        "NASA"
+      ],
+      "publisher": "NASA",
+      "edition": "Rev 2",
+      "date": "2020",
+      "authority": "handbook",
+      "language": "en",
+      "domain": "cad",
+      "path": "standards/nasa-sp-8007-rev2.pdf"
+    },
+    {
+      "doc_id": "nasa-std-5018",
+      "title": "NASA-STD-5018 Strength Design and Verification Criteria for Glass, Ceramics, and Windows in Human Space Flight Applications",
+      "authors": [
+        "NASA"
+      ],
+      "publisher": "NASA",
+      "edition": "Baseline w/Change 1",
+      "date": "2011",
+      "authority": "standard",
+      "language": "en",
+      "domain": "cad",
+      "path": "standards/nasa-std-5018.pdf"
+    },
+    {
+      "doc_id": "nasa-tm-106943",
+      "title": "NASA TM-106943 Preloaded Joint Analysis Methodology for Space Flight Systems",
+      "authors": [
+        "NASA"
+      ],
+      "publisher": "NASA",
+      "edition": "TM-106943",
+      "date": "1995",
+      "authority": "handbook",
+      "language": "en",
+      "domain": "cad",
+      "path": "standards/nasa-tm-106943.pdf"
+    },
+    {
+      "doc_id": "nasa-tm-x-73305",
+      "title": "NASA TM X-73305 Astronautic Structures Manual, Volume I",
+      "authors": [
+        "NASA"
+      ],
+      "publisher": "NASA",
+      "edition": "Volume I",
+      "date": "1975",
+      "authority": "handbook",
+      "language": "en",
+      "domain": "cad",
+      "path": "standards/nasa-tm-x-73305.pdf"
+    }
+  ]
+}

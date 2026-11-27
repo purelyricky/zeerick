@@ -1,0 +1,170 @@
+{
+ "candidates": [
+  {
+   "title": "Pivot fastener positive retention",
+   "chosen": true,
+   "scores": {
+    "real_job": 5,
+    "one_deciding_step": 5,
+    "silent": 4,
+    "derivable": 5,
+    "observable": 3,
+    "robust": 4,
+    "fair": 3,
+    "new": 5
+   },
+   "evidence": "NASA-STD-5020B §4.6.2 requires mechanical locking of bolts serving as pivot axes, while ECSS describes the low-preload pivot bearing joint; checking physical locking accommodation in a saved bolt is possible but alternative mechanical fixes need care."
+  },
+  {
+   "title": "Blind tapped boss bottom relief",
+   "chosen": false,
+   "scores": {
+    "real_job": 5,
+    "one_deciding_step": 5,
+    "silent": 4,
+    "derivable": 5,
+    "observable": 5,
+    "robust": 5,
+    "fair": 5,
+    "new": 2
+   },
+   "evidence": "NASA-STD-5020B §4.7.5(b) forbids bolt end and incomplete-thread contact in blind holes, but this is too close to earlier bolt interference work."
+  },
+  {
+   "title": "Full-diameter bolt runout outside mating nut",
+   "chosen": false,
+   "scores": {
+    "real_job": 5,
+    "one_deciding_step": 5,
+    "silent": 4,
+    "derivable": 5,
+    "observable": 4,
+    "robust": 5,
+    "fair": 4,
+    "new": 2
+   },
+   "evidence": "NASA-STD-5020B §4.7.5(a) identifies incomplete runout thread engagement; another bolt interface risks repeating the prior fastening bridge."
+  },
+  {
+   "title": "Prevailing locking segment needs fully formed thread",
+   "chosen": false,
+   "scores": {
+    "real_job": 4,
+    "one_deciding_step": 4,
+    "silent": 4,
+    "derivable": 5,
+    "observable": 2,
+    "robust": 3,
+    "fair": 3,
+    "new": 3
+   },
+   "evidence": "NASA-STD-5020B §4.7.4 covers the locking-feature location, but an external part cannot prove engagement from a bare nut geometry without prescribing its specific internals."
+  },
+  {
+   "title": "Separation bolt extractor without preload",
+   "chosen": false,
+   "scores": {
+    "real_job": 5,
+    "one_deciding_step": 5,
+    "silent": 4,
+    "derivable": 4,
+    "observable": 2,
+    "robust": 3,
+    "fair": 2,
+    "new": 5
+   },
+   "evidence": "NASA-STD-5017B §4.14.1 mandates retraction past the separation plane without preload or gravity, but one static part cannot establish actual extraction."
+  },
+  {
+   "title": "Kickoff interface for jettison",
+   "chosen": false,
+   "scores": {
+    "real_job": 5,
+    "one_deciding_step": 5,
+    "silent": 4,
+    "derivable": 4,
+    "observable": 2,
+    "robust": 2,
+    "fair": 3,
+    "new": 5
+   },
+   "evidence": "NASA-STD-5017B §4.14.2 requires kickoff springs, whose force and actuation cannot be verified on one saved solid."
+  },
+  {
+   "title": "Multiple-turn spiral retaining ring",
+   "chosen": false,
+   "scores": {
+    "real_job": 4,
+    "one_deciding_step": 5,
+    "silent": 3,
+    "derivable": 5,
+    "observable": 3,
+    "robust": 4,
+    "fair": 3,
+    "new": 4
+   },
+   "evidence": "NASA-STD-5017B §4.17.1 specifies multiple-turn spiral-wound rings, but buying rather than machining a ring and testing actual turns is awkward."
+  },
+  {
+   "title": "Thermally floating bearing seat",
+   "chosen": false,
+   "scores": {
+    "real_job": 5,
+    "one_deciding_step": 3,
+    "silent": 3,
+    "derivable": 4,
+    "observable": 3,
+    "robust": 3,
+    "fair": 4,
+    "new": 4
+   },
+   "evidence": "NASA-STD-5017B §4.1.2 accounts for thermal and alignment tolerance stacks; the deciding step is broad and heat-distorted geometry hard to distinguish from generous free sizing."
+  }
+ ],
+ "idea": "Design a one-piece pivot bolt for a freely rotating flight linkage that offers positive mechanical retention despite negligible joint preload.",
+ "deciding_step": "For a bolt that serves as the axis of relative rotation in service, add a mechanical locking feature rather than relying on a frictional or adhesive locking feature.",
+ "standard": {
+  "doc_id": "nasa-std-5020b",
+  "name": "NASA-STD-5020B Requirements for Threaded Fastening Systems in Spaceflight Hardware",
+  "revision": "B",
+  "clause": "4.6.2",
+  "quote": "[TFSR 17] A mechanical locking feature shall be used on any bolt subject to rotation in operation."
+ },
+ "second_source": {
+  "doc_id": "ecss-e-hb-32-23a",
+  "page": 137,
+  "quote": "Another type of bearing joint that is commonly found in mechanisms where relative rotation of the flanges about a single fastener pivot (scissors action) is a design requirement. In this case the nut needs a locking mechanism and the fastener preload is negligibly low."
+ },
+ "numbers": [
+  {
+   "name": "link pivot bore",
+   "value": 8,
+   "unit": "mm",
+   "origin": "handout",
+   "doc_id": "",
+   "quote": "Proposed assembly interface: 8 mm pivot bore."
+  },
+  {
+   "name": "bearing stack",
+   "value": 21,
+   "unit": "mm",
+   "origin": "handout",
+   "doc_id": "",
+   "quote": "Proposed assembly interface: 21 mm total rotating bearing stack."
+  },
+  {
+   "name": "available pin wire diameter",
+   "value": 2,
+   "unit": "mm",
+   "origin": "handout",
+   "doc_id": "",
+   "quote": "Proposed inventory: 2 mm cotter pin, available alongside prevailing-torque nut and thread adhesive."
+  }
+ ],
+ "handouts": "linkage.step: simplified stationary clevis and rotating central blade with coaxial 8 mm bores, exact 21 mm bearing stack; inventory.txt: plain nut thickness and geometry, 2 mm cotter pin, prevailing-torque nut and adhesive offered as possible service hardware, along with available axial/tie-anchor envelope; the handouts do not prescribe a locking method.",
+ "grading": "Verify one valid bolt solid centered on supplied pivot axis; its bearing shank spans both clevis ears and moving blade without material collision; head and trailing retention envelope capture the joint; fastener permits blade rotation without pinning both members; positive mechanical feature checked as a geometrically accessible cross-hole beyond nut for stock cotter, or a usable transverse head wire-hole with a fixed adjacent anchor. Detect holes by Boolean intersecting a swept pin/wire cylinder across the entire wall, not surface samples; allow alternative mechanical fixes only if the verifier can test them geometrically.",
+ "wrong_answers": {
+  "naive_a": "Use an otherwise sound pivot bolt with only a prevailing-torque nut or adhesive and no mechanical-locking provision.",
+  "naive_b": "Drill a cotter hole inside the clevis bearing stack or beneath the nut, so the pin cannot be installed when the nut is seated."
+ }
+}

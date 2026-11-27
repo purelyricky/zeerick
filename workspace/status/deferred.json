@@ -1,0 +1,26 @@
+{
+  "freecad": {
+    "state": "verified",
+    "at": "2026-11-27T00:23:51.543Z",
+    "command": "zeericks1 selftest freecad",
+    "detail": "docker 1.1.4 ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c"
+  },
+  "jev": {
+    "state": "verified",
+    "at": "2026-11-27T00:23:52.192Z",
+    "command": "zeericks1 selftest jev",
+    "detail": "model jev-1.14.0"
+  },
+  "research": {
+    "state": "verified",
+    "at": "2026-11-27T00:24:34.636Z",
+    "command": "zeericks1 selftest research",
+    "detail": "pinecone, embedder pinecone-integrated/llama-text-embed-v2/1024, 14264 chunks, 28 cards"
+  },
+  "make": {
+    "state": "pending",
+    "at": "2026-11-25T20:45:09.499Z",
+    "command": "zeericks1 selftest make",
+    "detail": "no real package in submit/ yet"
+  }
+}

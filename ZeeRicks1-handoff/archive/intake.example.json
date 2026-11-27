@@ -1,0 +1,45 @@
+{
+  "task_id": "replace-with-task-id",
+  "title": null,
+  "destination_profile": "internal-ai-authored-cad",
+  "provenance": {
+    "authored_by": "ai",
+    "operator": null
+  },
+  "job_context": null,
+  "required_function": null,
+  "load_cases": [],
+  "speed_and_duty": null,
+  "material": null,
+  "manufacturing_constraints": [],
+  "mating_parts": [],
+  "assembly_reference_frame": null,
+  "purchased_parts": [],
+  "governing_standard": {
+    "identifier": null,
+    "edition": null,
+    "authorized_source_ids": []
+  },
+  "engineering_review_observation": null,
+  "approved_source_ids": [],
+  "rights_and_provenance": [],
+  "platform_template_path": null,
+  "tools": {
+    "freecad_runner": "docker",
+    "freecad_mcp": {
+      "enabled": false,
+      "pinned_revision": null
+    },
+    "typesafe_api_key_env": "TYPESAFE_API_KEY",
+    "qdrant_url_env": "QDRANT_URL"
+  },
+  "corpus_manifest": null,
+  "run_profile": {
+    "models": [
+      "Kimi K3.1 Pro",
+      "Claude Opus 5.5"
+    ],
+    "trials_each": 5,
+    "submit_to_platform": false
+  }
+}

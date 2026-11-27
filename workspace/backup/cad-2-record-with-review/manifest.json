@@ -1,0 +1,84 @@
+{
+  "task_id": "cad-2-20261127-0004",
+  "type": "cad-freecad",
+  "label": "AI-authored",
+  "ai_authored": true,
+  "created": "2026-11-27T00:18:55.989Z",
+  "state": "checked",
+  "harness": {
+    "name": "zeericks1",
+    "version": "0.2.0"
+  },
+  "fixture_run": false,
+  "platform_verified": false,
+  "brief_confirmed_unchanged": false,
+  "model_review": true,
+  "image": "ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c",
+  "image_digest": "sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c",
+  "rehearsed_hash": "cd6059560c25557fac92f112be7ee024e918fae095beab960b140d1789e5e173",
+  "tools": {
+    "model": "openai/gpt-6-sol",
+    "jev": "jev-1.14.0",
+    "model_calls": 49,
+    "tokens": 3150763,
+    "cost": 0
+  },
+  "upload_files": {
+    "3-task-files/inventory.txt": {
+      "sha256": "c17cb888e0f872d6731ab429c9b5098dd6aee9c901295f490cfe709c4fb4b53b",
+      "bytes": 2498
+    },
+    "3-task-files/linkage.step": {
+      "sha256": "43f333a358902ae7c2f38c74fefd56fd1c4b46e18eb1a451f63e6d7d4413e256",
+      "bytes": 1640
+    },
+    "4-prompt/PROMPT.md": {
+      "sha256": "bb06484eecd34111e2e88f0328b7070353af22abd341adbd9771c97dd7918d45",
+      "bytes": 866
+    },
+    "4-prompt/title.txt": {
+      "sha256": "edf1f8efe2584af8addc06c6433a3191dfcd6af98e90c4b5d95584a8ce2dd202",
+      "bytes": 69
+    },
+    "5.1-steps/paste-one-step-per-line.txt": {
+      "sha256": "8a500096e6f09c56a1383e172c6ac6a8461fb331587b7e5690795b6e8bccda57",
+      "bytes": 441
+    },
+    "5.1-steps/steps.md": {
+      "sha256": "392ceffa6107fd95e9034d8fa5147f06bd35a2b5d181d225001ed4528dff77c2",
+      "bytes": 4076
+    },
+    "5.2-correct-answer/gold.py": {
+      "sha256": "e0296af15044efeaacc016433981a6f04a4abeabbf71cc934117f380b327d23c",
+      "bytes": 1575
+    },
+    "5.3-common-mistakes/naive_a.py": {
+      "sha256": "c0dfd42c1a02891ec1d8c795c53643b1c3e66d4284a90965ee9d3b2c7ceccaf3",
+      "bytes": 935
+    },
+    "5.3-common-mistakes/naive_b.py": {
+      "sha256": "f35602cdcdb7997339e41957e6329aedd6caa575327b8097a92a918833342789",
+      "bytes": 953
+    },
+    "5.3-common-mistakes/naive_c.py": {
+      "sha256": "0879a9ed55754bf28f6f09bef6d25d9731ba9b2efa26d5039868d5f5f55c13a4",
+      "bytes": 943
+    },
+    "5.3-common-mistakes/naive_d.py": {
+      "sha256": "328ce1783df89852bdb05b6e10d8ec5680df8e5e15a3ee73a0ead2430186f3aa",
+      "bytes": 968
+    },
+    "5.3-common-mistakes/naive_e.py": {
+      "sha256": "e1b79e329f9d6587c7e67c7a61ec6c590db52172522443df1b641dd55c04b667",
+      "bytes": 928
+    },
+    "5.4-verifier/grade.py": {
+      "sha256": "a57c4090f80d9814fa8cde8ff20eda7755abb86dd37f3259a3d7a4c0225f3c3b",
+      "bytes": 8720
+    },
+    "5.4-verifier/report.py": {
+      "sha256": "ba120a6e237b8691715238d7c22e70789cb0d3332711b4102b2b5b875272cd14",
+      "bytes": 2085
+    }
+  }
+}

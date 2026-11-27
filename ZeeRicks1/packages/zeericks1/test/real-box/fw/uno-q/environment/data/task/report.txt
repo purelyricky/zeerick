@@ -1,0 +1,1 @@
+FIXTURE. The count must reach 3 within 5 seconds.

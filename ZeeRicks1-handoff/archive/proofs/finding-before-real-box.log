@@ -1,0 +1,66 @@
+/pkg/run.sh: 2: cd: can't cd to /app
+plate.step
+=== F1: gold.py exactly as uploaded, no ZR_ARGS (handouts are in /app/data/task)
+<Exception> File to load not existing or not readable
+<Exception> File to load not existing or not readable
+Exception while processing file: /pkg/gold.py [FreeCAD exception thrown (File to load not existing or not readable)]
+ls: cannot access '/app/part.FCStd': No such file or directory
+ls: cannot access '/app/*.FCStd': No such file or directory
+--- python3 gold.py (platform's 'Python' reference type)
+ModuleNotFoundError: No module named 'FreeCAD'
+=== F2: grade with NO answer file
+exit 0
+{
+  "reward": 0.0,
+  "strict_pass": false,
+  "info": {
+    "checks": [
+      {
+        "id": "width",
+        "value": null,
+        "unit": "mm",
+        "limit": [
+          9.9,
+          10.1
+        ],
+        "allowance": 0,
+        "weight": 1,
+        "passed": false,
+        "diagnostic": "no_submission: no file at /app/part.FCStd"
+      }
+    ],
+    "failed": [
+      "width"
+    ],
+    "pass_vector": "0",
+    "category": "no_submission"
+  }
+}
+=== F3 + F17: grade a wrong design
+exit 0
+{
+  "reward": 0.0,
+  "strict_pass": false,
+  "info": {
+    "checks": [
+      {
+        "id": "width",
+        "value": 20.0,
+        "unit": "mm",
+        "limit": [
+          9.9,
+          10.1
+        ],
+        "allowance": 0,
+        "weight": 1,
+        "passed": false,
+        "diagnostic": "20.0 outside [9.9, 10.1] +/- 0 mm"
+      }
+    ],
+    "failed": [
+      "width"
+    ],
+    "pass_vector": "0",
+    "category": "wrong_answer"
+  }
+}

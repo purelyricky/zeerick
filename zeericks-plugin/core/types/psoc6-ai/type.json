@@ -1,0 +1,49 @@
+{
+  "id": "psoc6-ai",
+  "short": "psoc",
+  "family": "firmware",
+  "title": "PSoC 6 AI Kit (ModusToolbox C firmware)",
+  "image": "ghcr.io/talentrator/dop-docker-images/mtb-psoc6@sha256:bd6185f02276b75d313fd857620f573480685d86c58b0dbf301108c511ad1a07",
+  "image_download_gb": 0.19,
+  "cpus": 4,
+  "memory": "8g",
+  "grade_timeout_s": 900,
+  "smoke": "psoc6-smoke-test",
+  "domains": [
+    "fw-psoc6-ai"
+  ],
+  "requires_standard": false,
+  "answer_paths": [],
+  "reference_command": "python3",
+  "build": "psoc6-build",
+  "entry": ".c",
+  "answer_example": "/app/myproject/",
+  "serial_input": "/app/serial.log",
+  "failure_categories": [
+    "wrong_answer",
+    "no_submission",
+    "no_answer_file",
+    "build_failed",
+    "tests_failed",
+    "not_measured",
+    "tampering",
+    "budget_breach"
+  ],
+  "handout_extensions": [
+    ".ino",
+    ".c",
+    ".h",
+    ".cpp",
+    ".txt",
+    ".md",
+    ".csv",
+    ".log",
+    ".slcp",
+    ".cmake",
+    "makefile",
+    ".ld",
+    ".s",
+    ".json"
+  ],
+  "forbidden_handout_extensions": []
+}

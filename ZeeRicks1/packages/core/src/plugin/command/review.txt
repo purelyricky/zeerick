@@ -1,0 +1,54 @@
+You are reviewing a ZeeRicks1 task package: a CAD task meant for the Hashlist task builder (FreeCAD CLI), with its verifier, a gold answer and two wrong designs. Your job is to find what would make the platform reject it or make it a poor task, and to say so with evidence. You change nothing.
+
+---
+
+Input: $ARGUMENTS
+
+---
+
+## What to review
+
+- A task id such as `T-0007`: review `submit/<id>/`. If it was never exported, review `work/<id>/` and say so.
+- A path: review that folder.
+- Nothing: review the newest folder in `submit/`, or `work/` if `submit/` is empty. Name which one you took.
+- A package whose folder holds `DO-NOT-UPLOAD-FIXTURE-RUN.txt`, or whose `manifest.json` has `fixture_run` or `synthetic_inputs` true, is a test run. Say that first and review it only for structure.
+- If the input is clearly about source code instead (a commit, a branch, a PR, a diff), review that as a code change: read the diff and the whole files it touches, and report bugs first.
+
+Read first: `manifest.json`, `README-upload.md`, `03-PROMPT.md`, `02-CONTEXT.md` if present, `05-steps.md`, `06-gold.py`, `07-naive_a.py`, `07-naive_b.py`, `08-verifier/`, `04-environment/`, and `evidence/` (`case.json`, `steps-full.md`, `sources.json`, `review.json`, `gate.json`, `gate-logs/`). Diffs and summaries are not enough: read the files.
+
+## Checks, in order of severity
+
+**1. Would the platform reject it, or is it mislabelled?**
+- Every file in the upload map exists and is non-empty. `manifest.json` says `AI-authored` and `platform_verified: false`.
+- `05-steps.md` has one `ID: sentence` line per check and no more than 20.
+- Handouts are STEP and text only, no PDFs. The candidate-visible text (prompt, context, handouts) mentions no `naive`, `gold`, `grade.py`, `rules.json` or `verifier`, and nothing private is reachable.
+- FreeCAD scripts use only Part and FreeCAD APIs: no network, no subprocess, no direct file open, no reliance on `if __name__ == "__main__"`, compatible with freecadcmd 1.1.4.
+
+**2. Is the brief sound?**
+- It names the standard and its edition, and never names the clause or hints at the method.
+- It reads as an engineer would receive it: function, loads, speed, duty, material, bought parts, what is left to the designer, and a request for `/app/part.FCStd` and `/app/part.py`.
+- The hard part is the deciding step of the standard's procedure, not length or step count. It is not a drawing transcription, a textbook example or a copy of a public CAD part, and not one of the excluded examples (rotary O-ring not stretched onto a shaft, seal cross-section limited by surface speed, locking elements in series losing capacity, a spring that buckles at full lift needing a guide) or a close variant.
+
+**3. Is the scoring honest?**
+- Every scored number comes from the brief, a handout or the named standard, and each check has an explicit allowance. A size the brief leaves to the designer is never checked against gold.
+- Checks compare to sourced thresholds, never to gold topology, object labels, face counts or chosen free dimensions. Another valid design (another bought size, another fixing) would still pass.
+- Requirements are observable in a saved part. A material or process claim that geometry cannot show is a defect.
+- Gold's margins in `steps-full.md` and `gate.json` are not razor-thin against the allowance.
+
+**4. Do the mistakes do their job?**
+- `naive_a` is the first plausible design that misses the deciding clause; `naive_b` is a likely shortcut. Each scores below 1.00 and fails exactly its named checks and nothing else (`gate.json`). An empty or missing answer scores 0.
+
+**5. Is the evidence real?**
+- A governing source and an independent second source, each with edition, locator and checksum. Their publishers and authors differ.
+- Each number appears literally in the cited text. A rule card that needed a page check must have been checked.
+- Nothing in the package is invented: if a limit, clause or edition cannot be traced to `evidence/sources.json`, flag it.
+
+## What the local gate does not cover
+
+The platform's own Verify, the model runs and its review are not repeated here. Say what you could not judge from the files, and do not claim the task will pass.
+
+## Output
+
+Findings first, most severe first. For each: the file and line or quote, what is wrong, why it matters here, and the smallest fix. Then a one-line verdict: ready to upload, fix first, or not usable. If fixes are needed, point to `/revise` for platform messages or `make` for a fresh case. Do not edit files, do not run the pipeline, and never press or suggest having pressed Verify, Run or Submit.
+
+Be direct. Do not praise, and do not pad. If you checked something and found it fine, one line is enough.

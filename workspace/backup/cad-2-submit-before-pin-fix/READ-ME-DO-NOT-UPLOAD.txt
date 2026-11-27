@@ -1,0 +1,18 @@
+DO NOT UPLOAD THIS FILE. AI-authored (ZeeRicks1): nothing here says a human wrote the task.
+
+DO THIS ON SCREEN 5.2 OR EVERYTHING SCORES 0:
+  delete the default answer path /app/answer.txt
+  add  /app/part.FCStd
+  add  /app/part.py
+
+WHAT TO PUT WHERE
+  3.1  3-task-files/         upload all
+  4.1  4-prompt/title.txt    paste as the title
+  4.3  4-prompt/PROMPT.md
+  5.1  5.1-steps/            paste paste-one-step-per-line.txt; steps.md is the references note
+  5.2  5.2-correct-answer/   gold.py (type: Python)
+       answer paths: /app/part.FCStd  and  /app/part.py (see the top of this file)
+  5.3  5.3-common-mistakes/  one upload each
+  5.4  5.4-verifier/         upload all
+
+Before pressing Run, make sure it does not submit for review on that account.

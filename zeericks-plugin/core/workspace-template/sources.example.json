@@ -1,0 +1,16 @@
+{
+  "sources": [
+    {
+      "doc_id": "example-handbook",
+      "path": "books/example-handbook.txt",
+      "title": "Replace with the book title",
+      "authors": ["Author One", "Author Two"],
+      "publisher": "Publisher",
+      "edition": "11th",
+      "date": "2020-01-01",
+      "authority": "handbook",
+      "language": "en",
+      "consent_ref": "optional note or path for your own records; never verified"
+    }
+  ]
+}
