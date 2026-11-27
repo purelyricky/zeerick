@@ -1,0 +1,19 @@
+{
+  "top": "<FILL top module>",
+  "answer": "/app/block/constraints/block.sdc",
+  "reference_sdc": "reference.sdc",
+  "netlist": "netlist.v",
+  "liberty": ["/OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib"],
+  "slack_tol_ns": 0.05,
+  "clocks": [
+    {"name": "<FILL check name, e.g. clk_core_period>", "source": "<FILL port or pin>", "period_ns": 0.0, "tol_ns": 0.01}
+  ],
+  "paths": [
+    {"name": "<FILL check name>", "from": "<FILL pin/port>", "to": "<FILL pin/port>", "delay": "max", "netlist": "netlist.v",
+     "why": "<FILL which decision this path measures>"},
+    {"name": "<FILL hold-side check>", "from": "<FILL>", "to": "<FILL>", "delay": "min", "netlist": "netlist.v", "why": "<FILL>"},
+    {"name": "<FILL probe: a path a too-broad exception would hide>", "from": "<FILL>", "to": "<FILL>", "delay": "max", "netlist": "probes/probe_1.v",
+     "why": "<FILL>"}
+  ],
+  "unconstrained_max": 0
+}

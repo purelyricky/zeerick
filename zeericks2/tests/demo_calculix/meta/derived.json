@@ -1,0 +1,6 @@
+[
+  {"name": "tip deflection (mm)", "value": 0.353, "unit": "mm", "tol": 0.004},
+  {"name": "first frequency (Hz)", "value": 568, "unit": "Hz", "tol": 6},
+  {"name": "tip stiffness (N/mm)", "value": 283, "unit": "N/mm", "tol": 3},
+  {"name": "root rotational stiffness (N mm/rad)", "value": 6250000, "unit": "N*mm/rad", "tol": 1000}
+]

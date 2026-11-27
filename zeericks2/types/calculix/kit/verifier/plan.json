@@ -1,0 +1,30 @@
+{
+  "_note": "min/max are SI (m, Pa, N, N/m, Hz). The solver may answer in any unit; report.py converts.",
+  "answer": "/app/answer.txt",
+  "fea_dir": "/app/fea",
+  "max_decks": 6,
+  "deck_timeout_s": 600,
+  "answers": [
+    {
+      "name": "<FILL check name>",
+      "label": "<FILL label the prompt asks for>",
+      "min": 0,
+      "max": 0,
+      "weight": 2,
+      "deck_result": {
+        "reader": "max_mises",
+        "rel_tol": 0.05
+      }
+    }
+  ],
+  "setup": [
+    {
+      "name": "<FILL e.g. modal_step_present>",
+      "any_deck_has": [
+        "*FREQUENCY"
+      ],
+      "no_deck_has": [],
+      "why": "<FILL>"
+    }
+  ]
+}

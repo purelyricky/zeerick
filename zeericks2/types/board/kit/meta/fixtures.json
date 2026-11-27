@@ -1,0 +1,7 @@
+[
+  {"file": "gold.txt", "reward": 1.0, "note": "made up: what gold should print on the bench"},
+  {"file": "naive_a.txt", "reward": [0.0, 0.99], "note": "made up: what naive_a prints"},
+  {"file": "fake_expected_text.txt", "reward": [0.0, 0.5], "note": "prints the expected lines without doing the work"},
+  {"file": "stale_then_gold.txt", "reward": 1.0, "note": "lines from before a reset, then a good run"},
+  {"file": "empty.txt", "reward": 0.0}
+]

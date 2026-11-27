@@ -1,0 +1,1 @@
+<FILL the work request: who needs what part, for what, the real inputs (mating parts in the STEP files, loads, service conditions, the standard and its edition), the hand-in (/app/part.FCStd with visible solids in the handout coordinates, and /app/part.py, the script that built it). Never the derived values in meta/derived.json, never the clause, never how it is checked.>

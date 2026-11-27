@@ -1,0 +1,2 @@
+{"id": "cad-1-20261126-2225", "type": "cad", "board": null, "idea": "Flight-control cable pulley keeper (guard lip band and route around a pulley)", "when": "2026-11-26", "outcome": "platform: 5 of 5 at 1.0, sent back too easy; pulley.step had no geometry"}
+{"id": "cad-2-20261127", "type": "cad", "board": null, "idea": "Toleranced flight-link pivot bolt (shoulder over the thickest stack, thread runout, locking)", "when": "2026-11-27", "outcome": "platform: 8 of 10 full passes, too easy"}

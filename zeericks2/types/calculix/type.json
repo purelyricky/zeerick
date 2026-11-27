@@ -1,0 +1,29 @@
+{
+  "id": "calculix",
+  "title": "Simulation with CalculiX: check or size a part by finite-element analysis",
+  "pay": 300,
+  "image": "platform box: Debian, CalculiX 2.23 (ccx, cgx), Gmsh 4.15.2 with Python API, Python with numpy, scipy, meshio, matplotlib (pin the digest the builder shows)",
+  "limits": {"steps": 150, "internet": "off", "answer_folder_max_mb": 50},
+  "answer_paths": ["/app/answer.txt", "/app/fea/"],
+  "required": ["title.txt", "agent/PROMPT.md", "task/", "references/gold.py", "references/steps.md", "verifier/report.py", "verifier/plan.json", "HANDOFF.md", "IDEA.md"],
+  "naive_min": 2,
+  "naive_max": null,
+  "derived_min": 3,
+  "checks_min": 5,
+  "flat_task_dir": true,
+  "allowed_ext": [".step", ".stp", ".md", ".txt", ".csv", ".png", ".jpg", ".inp", ".geo"],
+  "forbidden_ext": [".pdf"],
+  "steps_sections": ["Idea", "Requirements", "Hand calculation", "Mesh study"],
+  "screens": [
+    ["3.1-task-files", ["task/"]],
+    ["3.1-hooks", ["hooks/"]],
+    ["4.1-title", ["title.txt"]],
+    ["4.2-context", ["agent/CONTEXT.md"]],
+    ["4.3-prompt", ["agent/PROMPT.md"]],
+    ["5.1-steps", ["references/steps.md"]],
+    ["5.2-correct-answer", ["references/gold.py"]],
+    ["5.3-common-mistakes", ["references/"]],
+    ["5.4-verifier", ["verifier/"]]
+  ],
+  "rehearse": {"solve": "python3 {ref}", "grade": "python3 /tests/report.py"}
+}
