@@ -1,7 +1,7 @@
 {
   "name": "zeericks",
-  "version": "0.3.0",
-  "description": "Author CAD (FreeCAD) and firmware tasks: a tasker agent in a locked box with a book library, an idea judge, rehearsal, four reviewers and export.",
+  "version": "1.0.0",
+  "description": "Author and revise Hashlist benchmark tasks (CAD/FreeCAD, Zephyr on Renode, real-board firmware, SDC timing, CalculiX FEA) in one Claude session: the hashlist-task skill, /new, /revise and /result commands, and an optional desk server for the book library and the FreeCAD box.",
   "author": {
     "name": "MACHUNGO ERICK"
   },
@@ -9,8 +9,8 @@
     "workspace": {
       "type": "directory",
       "title": "ZeeRicks workspace folder",
-      "description": "The folder holding zeericks1.json, the book library, work/ and submit/.",
-      "required": true
+      "description": "The folder holding the book library (zeericks1.json, sources.json). Tasks are written to the folder Claude Code is opened in.",
+      "required": false
     }
   }
 }

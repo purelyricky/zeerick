@@ -1,0 +1,22 @@
+[
+ {
+  "name": "required driving torque at 60 deg",
+  "value": 1455,
+  "unit": "N mm",
+  "tol": 1
+ },
+ {
+  "name": "holding torque required",
+  "value": 1050,
+  "unit": "N mm",
+  "tol": 1
+ },
+ {
+  "name": "minimum spring axis offset",
+  "value": 12,
+  "unit": "mm",
+  "tol": 0.01,
+  "weak": true,
+  "note": "12.0 also appears as an unrelated spring tension in hinge_notes.txt"
+ }
+]

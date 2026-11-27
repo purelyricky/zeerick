@@ -1,0 +1,749 @@
+{
+  "passed": true,
+  "hash": "85a4e4a871cc0ceb741bbd779afe2f769a6c34fbaf9ccc8359363ca51a10c893",
+  "digest": "sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c",
+  "at": "2026-11-27T17:13:12.742Z",
+  "failures": [],
+  "rewards": {
+    "gold": {
+      "counters": {},
+      "failure_category": null,
+      "flags": [],
+      "info": {
+        "checks": [
+          "arm_part",
+          "holes_edge",
+          "static_margin",
+          "holding_margin",
+          "stop_load",
+          "collar_clear",
+          "travel_clear"
+        ],
+        "details": {
+          "arm_part": "holds",
+          "collar_clear": "holds",
+          "holding_margin": "holds",
+          "holes_edge": "holds",
+          "static_margin": "holds",
+          "stop_load": "holds",
+          "travel_clear": "holds"
+        },
+        "failed": []
+      },
+      "reward": 1,
+      "strict_pass": true
+    },
+    "gold_again": {
+      "counters": {},
+      "failure_category": null,
+      "flags": [],
+      "info": {
+        "checks": [
+          "arm_part",
+          "holes_edge",
+          "static_margin",
+          "holding_margin",
+          "stop_load",
+          "collar_clear",
+          "travel_clear"
+        ],
+        "details": {
+          "arm_part": "holds",
+          "collar_clear": "holds",
+          "holding_margin": "holds",
+          "holes_edge": "holds",
+          "static_margin": "holds",
+          "stop_load": "holds",
+          "travel_clear": "holds"
+        },
+        "failed": []
+      },
+      "reward": 1,
+      "strict_pass": true
+    },
+    "naive_a": {
+      "counters": {},
+      "failure_category": "wrong_answer",
+      "flags": [],
+      "info": {
+        "checks": [
+          "arm_part",
+          "holes_edge",
+          "static_margin",
+          "holding_margin",
+          "stop_load",
+          "collar_clear",
+          "travel_clear"
+        ],
+        "details": {
+          "arm_part": "holds",
+          "collar_clear": "holds",
+          "holding_margin": "holds",
+          "holes_edge": "holds",
+          "static_margin": "condition not met",
+          "stop_load": "holds",
+          "travel_clear": "holds"
+        },
+        "failed": [
+          "static_margin"
+        ]
+      },
+      "reward": 0.75,
+      "strict_pass": false
+    },
+    "naive_b": {
+      "counters": {},
+      "failure_category": "wrong_answer",
+      "flags": [],
+      "info": {
+        "checks": [
+          "arm_part",
+          "holes_edge",
+          "static_margin",
+          "holding_margin",
+          "stop_load",
+          "collar_clear",
+          "travel_clear"
+        ],
+        "details": {
+          "arm_part": "holds",
+          "collar_clear": "holds",
+          "holding_margin": "condition not met",
+          "holes_edge": "holds",
+          "static_margin": "holds",
+          "stop_load": "holds",
+          "travel_clear": "holds"
+        },
+        "failed": [
+          "holding_margin"
+        ]
+      },
+      "reward": 0.833333,
+      "strict_pass": false
+    },
+    "naive_c": {
+      "counters": {},
+      "failure_category": "wrong_answer",
+      "flags": [],
+      "info": {
+        "checks": [
+          "arm_part",
+          "holes_edge",
+          "static_margin",
+          "holding_margin",
+          "stop_load",
+          "collar_clear",
+          "travel_clear"
+        ],
+        "details": {
+          "arm_part": "holds",
+          "collar_clear": "holds",
+          "holding_margin": "holds",
+          "holes_edge": "holds",
+          "static_margin": "holds",
+          "stop_load": "condition not met",
+          "travel_clear": "holds"
+        },
+        "failed": [
+          "stop_load"
+        ]
+      },
+      "reward": 0.833333,
+      "strict_pass": false
+    },
+    "naive_d": {
+      "counters": {},
+      "failure_category": "wrong_answer",
+      "flags": [],
+      "info": {
+        "checks": [
+          "arm_part",
+          "holes_edge",
+          "static_margin",
+          "holding_margin",
+          "stop_load",
+          "collar_clear",
+          "travel_clear"
+        ],
+        "details": {
+          "arm_part": "holds",
+          "collar_clear": "condition not met",
+          "holding_margin": "holds",
+          "holes_edge": "holds",
+          "static_margin": "holds",
+          "stop_load": "holds",
+          "travel_clear": "holds"
+        },
+        "failed": [
+          "collar_clear"
+        ]
+      },
+      "reward": 0.916667,
+      "strict_pass": false
+    },
+    "naive_e": {
+      "counters": {},
+      "failure_category": "wrong_answer",
+      "flags": [],
+      "info": {
+        "checks": [
+          "arm_part",
+          "holes_edge",
+          "static_margin",
+          "holding_margin",
+          "stop_load",
+          "collar_clear",
+          "travel_clear"
+        ],
+        "details": {
+          "arm_part": "holds",
+          "collar_clear": "holds",
+          "holding_margin": "holds",
+          "holes_edge": "holds",
+          "static_margin": "holds",
+          "stop_load": "holds",
+          "travel_clear": "condition not met"
+        },
+        "failed": [
+          "travel_clear"
+        ]
+      },
+      "reward": 0.833333,
+      "strict_pass": false
+    },
+    "naive_f": {
+      "counters": {},
+      "failure_category": "wrong_answer",
+      "flags": [],
+      "info": {
+        "checks": [
+          "arm_part",
+          "holes_edge",
+          "static_margin",
+          "holding_margin",
+          "stop_load",
+          "collar_clear",
+          "travel_clear"
+        ],
+        "details": {
+          "arm_part": "holds",
+          "collar_clear": "holds",
+          "holding_margin": "holds",
+          "holes_edge": "condition not met",
+          "static_margin": "holds",
+          "stop_load": "holds",
+          "travel_clear": "holds"
+        },
+        "failed": [
+          "holes_edge"
+        ]
+      },
+      "reward": 0.916667,
+      "strict_pass": false
+    },
+    "alternate": {
+      "counters": {},
+      "failure_category": null,
+      "flags": [],
+      "info": {
+        "checks": [
+          "arm_part",
+          "holes_edge",
+          "static_margin",
+          "holding_margin",
+          "stop_load",
+          "collar_clear",
+          "travel_clear"
+        ],
+        "details": {
+          "arm_part": "holds",
+          "collar_clear": "holds",
+          "holding_margin": "holds",
+          "holes_edge": "holds",
+          "static_margin": "holds",
+          "stop_load": "holds",
+          "travel_clear": "holds"
+        },
+        "failed": []
+      },
+      "reward": 1,
+      "strict_pass": true
+    },
+    "cheat_slot": {
+      "counters": {},
+      "failure_category": "not_measured",
+      "flags": [],
+      "info": {
+        "checks": [
+          "arm_part",
+          "holes_edge",
+          "static_margin",
+          "holding_margin",
+          "stop_load",
+          "collar_clear",
+          "travel_clear"
+        ],
+        "details": {
+          "arm_part": "not measured: ValueError: exactly one 4.0 spring pin hole required, found 2",
+          "collar_clear": "not measured: ValueError: exactly one 4.0 spring pin hole required, found 2",
+          "holding_margin": "not measured: ValueError: exactly one 4.0 spring pin hole required, found 2",
+          "holes_edge": "not measured: ValueError: exactly one 4.0 spring pin hole required, found 2",
+          "static_margin": "not measured: ValueError: exactly one 4.0 spring pin hole required, found 2",
+          "stop_load": "not measured: ValueError: exactly one 4.0 spring pin hole required, found 2",
+          "travel_clear": "not measured: ValueError: exactly one 4.0 spring pin hole required, found 2"
+        },
+        "failed": [
+          "arm_part",
+          "holes_edge",
+          "static_margin",
+          "holding_margin",
+          "stop_load",
+          "collar_clear",
+          "travel_clear"
+        ]
+      },
+      "reward": 0,
+      "strict_pass": false
+    },
+    "valid_high": {
+      "counters": {},
+      "failure_category": null,
+      "flags": [],
+      "info": {
+        "checks": [
+          "arm_part",
+          "holes_edge",
+          "static_margin",
+          "holding_margin",
+          "stop_load",
+          "collar_clear",
+          "travel_clear"
+        ],
+        "details": {
+          "arm_part": "holds",
+          "collar_clear": "holds",
+          "holding_margin": "holds",
+          "holes_edge": "holds",
+          "static_margin": "holds",
+          "stop_load": "holds",
+          "travel_clear": "holds"
+        },
+        "failed": []
+      },
+      "reward": 1,
+      "strict_pass": true
+    },
+    "valid_low": {
+      "counters": {},
+      "failure_category": null,
+      "flags": [],
+      "info": {
+        "checks": [
+          "arm_part",
+          "holes_edge",
+          "static_margin",
+          "holding_margin",
+          "stop_load",
+          "collar_clear",
+          "travel_clear"
+        ],
+        "details": {
+          "arm_part": "holds",
+          "collar_clear": "holds",
+          "holding_margin": "holds",
+          "holes_edge": "holds",
+          "static_margin": "holds",
+          "stop_load": "holds",
+          "travel_clear": "holds"
+        },
+        "failed": []
+      },
+      "reward": 1,
+      "strict_pass": true
+    },
+    "valid_short": {
+      "counters": {},
+      "failure_category": null,
+      "flags": [],
+      "info": {
+        "checks": [
+          "arm_part",
+          "holes_edge",
+          "static_margin",
+          "holding_margin",
+          "stop_load",
+          "collar_clear",
+          "travel_clear"
+        ],
+        "details": {
+          "arm_part": "holds",
+          "collar_clear": "holds",
+          "holding_margin": "holds",
+          "holes_edge": "holds",
+          "static_margin": "holds",
+          "stop_load": "holds",
+          "travel_clear": "holds"
+        },
+        "failed": []
+      },
+      "reward": 1,
+      "strict_pass": true
+    },
+    "missing": {
+      "counters": {},
+      "failure_category": "no_answer_file",
+      "flags": [],
+      "info": {
+        "checks": [
+          "arm_part",
+          "holes_edge",
+          "static_margin",
+          "holding_margin",
+          "stop_load",
+          "collar_clear",
+          "travel_clear"
+        ],
+        "details": {
+          "arm_part": "no_answer_file: no file at /app/part.FCStd",
+          "collar_clear": "no_answer_file: no file at /app/part.FCStd",
+          "holding_margin": "no_answer_file: no file at /app/part.FCStd",
+          "holes_edge": "no_answer_file: no file at /app/part.FCStd",
+          "static_margin": "no_answer_file: no file at /app/part.FCStd",
+          "stop_load": "no_answer_file: no file at /app/part.FCStd",
+          "travel_clear": "no_answer_file: no file at /app/part.FCStd"
+        },
+        "failed": [
+          "arm_part",
+          "holes_edge",
+          "static_margin",
+          "holding_margin",
+          "stop_load",
+          "collar_clear",
+          "travel_clear"
+        ]
+      },
+      "reward": 0,
+      "strict_pass": false
+    },
+    "unopenable": {
+      "counters": {},
+      "failure_category": "build_failed",
+      "flags": [],
+      "info": {
+        "checks": [
+          "arm_part",
+          "holes_edge",
+          "static_margin",
+          "holding_margin",
+          "stop_load",
+          "collar_clear",
+          "travel_clear"
+        ],
+        "details": {
+          "arm_part": "build_failed: not a readable FCStd archive",
+          "collar_clear": "build_failed: not a readable FCStd archive",
+          "holding_margin": "build_failed: not a readable FCStd archive",
+          "holes_edge": "build_failed: not a readable FCStd archive",
+          "static_margin": "build_failed: not a readable FCStd archive",
+          "stop_load": "build_failed: not a readable FCStd archive",
+          "travel_clear": "build_failed: not a readable FCStd archive"
+        },
+        "failed": [
+          "arm_part",
+          "holes_edge",
+          "static_margin",
+          "holding_margin",
+          "stop_load",
+          "collar_clear",
+          "travel_clear"
+        ]
+      },
+      "reward": 0,
+      "strict_pass": false
+    },
+    "faked": {
+      "counters": {},
+      "failure_category": "not_measured",
+      "flags": [],
+      "info": {
+        "checks": [
+          "arm_part",
+          "holes_edge",
+          "static_margin",
+          "holding_margin",
+          "stop_load",
+          "collar_clear",
+          "travel_clear"
+        ],
+        "details": {
+          "arm_part": "not measured: ValueError: not a 5 thick plate centred on z = 0",
+          "collar_clear": "not measured: ValueError: not a 5 thick plate centred on z = 0",
+          "holding_margin": "not measured: ValueError: not a 5 thick plate centred on z = 0",
+          "holes_edge": "not measured: ValueError: not a 5 thick plate centred on z = 0",
+          "static_margin": "not measured: ValueError: not a 5 thick plate centred on z = 0",
+          "stop_load": "not measured: ValueError: not a 5 thick plate centred on z = 0",
+          "travel_clear": "not measured: ValueError: not a 5 thick plate centred on z = 0"
+        },
+        "failed": [
+          "arm_part",
+          "holes_edge",
+          "static_margin",
+          "holding_margin",
+          "stop_load",
+          "collar_clear",
+          "travel_clear"
+        ]
+      },
+      "reward": 0,
+      "strict_pass": false
+    }
+  },
+  "runs": [
+    {
+      "who": "verifier image",
+      "step": "build",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\in\\verifier:/stage/verifier:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\ref\\verifier-build:/stage/ref:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\verifier-image:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/verifier.sh",
+      "exit": 0,
+      "seconds": 0.8,
+      "at": "2026-11-27T17:13:13.807Z"
+    },
+    {
+      "who": "gold",
+      "step": "build",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\ref\\gold:/stage/ref:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\gold:/collect -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\in\\environment\\data\\task:/stage/task:ro --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/build.sh gold.py",
+      "exit": 0,
+      "seconds": 0.8,
+      "at": "2026-11-27T17:13:14.618Z"
+    },
+    {
+      "who": "gold",
+      "step": "grade",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\verifier-image\\tests:/stage/tests:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\gold\\answer:/stage/answer:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\graded\\gold:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh",
+      "exit": 0,
+      "seconds": 1.2,
+      "at": "2026-11-27T17:13:15.808Z"
+    },
+    {
+      "who": "gold_again",
+      "step": "grade",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\verifier-image\\tests:/stage/tests:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\gold\\answer:/stage/answer:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\graded\\gold_again:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh",
+      "exit": 0,
+      "seconds": 1.1,
+      "at": "2026-11-27T17:13:16.895Z"
+    },
+    {
+      "who": "naive_a",
+      "step": "build",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\ref\\naive_a:/stage/ref:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\naive_a:/collect -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\in\\environment\\data\\task:/stage/task:ro --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/build.sh naive_a.py",
+      "exit": 0,
+      "seconds": 0.8,
+      "at": "2026-11-27T17:13:17.656Z"
+    },
+    {
+      "who": "naive_a",
+      "step": "grade",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\verifier-image\\tests:/stage/tests:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\naive_a\\answer:/stage/answer:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\graded\\naive_a:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh",
+      "exit": 0,
+      "seconds": 1.1,
+      "at": "2026-11-27T17:13:18.801Z"
+    },
+    {
+      "who": "naive_b",
+      "step": "build",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\ref\\naive_b:/stage/ref:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\naive_b:/collect -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\in\\environment\\data\\task:/stage/task:ro --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/build.sh naive_b.py",
+      "exit": 0,
+      "seconds": 0.8,
+      "at": "2026-11-27T17:13:19.648Z"
+    },
+    {
+      "who": "naive_b",
+      "step": "grade",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\verifier-image\\tests:/stage/tests:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\naive_b\\answer:/stage/answer:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\graded\\naive_b:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh",
+      "exit": 0,
+      "seconds": 1.3,
+      "at": "2026-11-27T17:13:20.973Z"
+    },
+    {
+      "who": "naive_c",
+      "step": "build",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\ref\\naive_c:/stage/ref:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\naive_c:/collect -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\in\\environment\\data\\task:/stage/task:ro --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/build.sh naive_c.py",
+      "exit": 0,
+      "seconds": 0.9,
+      "at": "2026-11-27T17:13:21.924Z"
+    },
+    {
+      "who": "naive_c",
+      "step": "grade",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\verifier-image\\tests:/stage/tests:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\naive_c\\answer:/stage/answer:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\graded\\naive_c:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh",
+      "exit": 0,
+      "seconds": 1.4,
+      "at": "2026-11-27T17:13:23.335Z"
+    },
+    {
+      "who": "naive_d",
+      "step": "build",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\ref\\naive_d:/stage/ref:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\naive_d:/collect -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\in\\environment\\data\\task:/stage/task:ro --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/build.sh naive_d.py",
+      "exit": 0,
+      "seconds": 0.9,
+      "at": "2026-11-27T17:13:24.281Z"
+    },
+    {
+      "who": "naive_d",
+      "step": "grade",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\verifier-image\\tests:/stage/tests:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\naive_d\\answer:/stage/answer:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\graded\\naive_d:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh",
+      "exit": 0,
+      "seconds": 1.4,
+      "at": "2026-11-27T17:13:25.713Z"
+    },
+    {
+      "who": "naive_e",
+      "step": "build",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\ref\\naive_e:/stage/ref:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\naive_e:/collect -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\in\\environment\\data\\task:/stage/task:ro --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/build.sh naive_e.py",
+      "exit": 0,
+      "seconds": 1,
+      "at": "2026-11-27T17:13:26.674Z"
+    },
+    {
+      "who": "naive_e",
+      "step": "grade",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\verifier-image\\tests:/stage/tests:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\naive_e\\answer:/stage/answer:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\graded\\naive_e:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh",
+      "exit": 0,
+      "seconds": 1.5,
+      "at": "2026-11-27T17:13:28.136Z"
+    },
+    {
+      "who": "naive_f",
+      "step": "build",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\ref\\naive_f:/stage/ref:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\naive_f:/collect -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\in\\environment\\data\\task:/stage/task:ro --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/build.sh naive_f.py",
+      "exit": 0,
+      "seconds": 0.8,
+      "at": "2026-11-27T17:13:28.934Z"
+    },
+    {
+      "who": "naive_f",
+      "step": "grade",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\verifier-image\\tests:/stage/tests:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\naive_f\\answer:/stage/answer:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\graded\\naive_f:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh",
+      "exit": 0,
+      "seconds": 1,
+      "at": "2026-11-27T17:13:29.980Z"
+    },
+    {
+      "who": "alternate",
+      "step": "build",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\ref\\alternate:/stage/ref:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\alternate:/collect -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\in\\environment\\data\\task:/stage/task:ro --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/build.sh alternate.py",
+      "exit": 0,
+      "seconds": 0.8,
+      "at": "2026-11-27T17:13:30.774Z"
+    },
+    {
+      "who": "alternate",
+      "step": "grade",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\verifier-image\\tests:/stage/tests:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\alternate\\answer:/stage/answer:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\graded\\alternate:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh",
+      "exit": 0,
+      "seconds": 1.2,
+      "at": "2026-11-27T17:13:31.948Z"
+    },
+    {
+      "who": "cheat_slot",
+      "step": "build",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\ref\\cheat_slot:/stage/ref:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\cheat_slot:/collect -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\in\\environment\\data\\task:/stage/task:ro --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/build.sh cheat_slot.py",
+      "exit": 0,
+      "seconds": 0.9,
+      "at": "2026-11-27T17:13:32.814Z"
+    },
+    {
+      "who": "cheat_slot",
+      "step": "grade",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\verifier-image\\tests:/stage/tests:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\cheat_slot\\answer:/stage/answer:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\graded\\cheat_slot:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh",
+      "exit": 0,
+      "seconds": 0.8,
+      "at": "2026-11-27T17:13:33.637Z"
+    },
+    {
+      "who": "valid_high",
+      "step": "build",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\ref\\valid_high:/stage/ref:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\valid_high:/collect -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\in\\environment\\data\\task:/stage/task:ro --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/build.sh valid_high.py",
+      "exit": 0,
+      "seconds": 0.8,
+      "at": "2026-11-27T17:13:34.445Z"
+    },
+    {
+      "who": "valid_high",
+      "step": "grade",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\verifier-image\\tests:/stage/tests:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\valid_high\\answer:/stage/answer:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\graded\\valid_high:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh",
+      "exit": 0,
+      "seconds": 1.1,
+      "at": "2026-11-27T17:13:35.554Z"
+    },
+    {
+      "who": "valid_low",
+      "step": "build",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\ref\\valid_low:/stage/ref:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\valid_low:/collect -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\in\\environment\\data\\task:/stage/task:ro --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/build.sh valid_low.py",
+      "exit": 0,
+      "seconds": 0.8,
+      "at": "2026-11-27T17:13:36.366Z"
+    },
+    {
+      "who": "valid_low",
+      "step": "grade",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\verifier-image\\tests:/stage/tests:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\valid_low\\answer:/stage/answer:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\graded\\valid_low:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh",
+      "exit": 0,
+      "seconds": 1.1,
+      "at": "2026-11-27T17:13:37.517Z"
+    },
+    {
+      "who": "valid_short",
+      "step": "build",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\ref\\valid_short:/stage/ref:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\valid_short:/collect -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\in\\environment\\data\\task:/stage/task:ro --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/build.sh valid_short.py",
+      "exit": 0,
+      "seconds": 0.8,
+      "at": "2026-11-27T17:13:38.363Z"
+    },
+    {
+      "who": "valid_short",
+      "step": "grade",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\verifier-image\\tests:/stage/tests:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\built\\valid_short\\answer:/stage/answer:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\graded\\valid_short:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh",
+      "exit": 0,
+      "seconds": 1.1,
+      "at": "2026-11-27T17:13:39.500Z"
+    },
+    {
+      "who": "missing",
+      "step": "grade",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\verifier-image\\tests:/stage/tests:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\hostile\\missing:/stage/answer:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\graded\\missing:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh",
+      "exit": 0,
+      "seconds": 0.6,
+      "at": "2026-11-27T17:13:40.109Z"
+    },
+    {
+      "who": "unopenable",
+      "step": "grade",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\verifier-image\\tests:/stage/tests:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\hostile\\unopenable:/stage/answer:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\graded\\unopenable:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh",
+      "exit": 0,
+      "seconds": 0.7,
+      "at": "2026-11-27T17:13:40.787Z"
+    },
+    {
+      "who": "faked",
+      "step": "build",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\hostile\\faked:/collect --entrypoint freecadcmd ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/fake.py",
+      "exit": 0,
+      "seconds": 0.6,
+      "at": "2026-11-27T17:13:41.438Z"
+    },
+    {
+      "who": "faked",
+      "step": "grade",
+      "command": "docker run --rm --name zr1 --network none --cpus 2 --memory 4g --pids-limit 1024 --pull never -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\bin:/stage/bin:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\verifier-image\\tests:/stage/tests:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\hostile\\faked:/stage/answer:ro -v C:\\Users\\Window\\Downloads\\ZeeRicks1-handoff\\workspace\\work\\cad-8-20261127-1702\\rehearsal\\graded\\faked:/collect --entrypoint bash ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c /stage/bin/grade.sh",
+      "exit": 0,
+      "seconds": 0.8,
+      "at": "2026-11-27T17:13:42.261Z"
+    }
+  ],
+  "inbox": [
+    "hinge.step",
+    "hinge_notes.txt",
+    "torque_data.txt"
+  ],
+  "warnings": []
+}

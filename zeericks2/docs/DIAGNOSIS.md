@@ -43,3 +43,8 @@ Reading: about 8k words (RULES, BRIEF, PLAYBOOK, SEEDS) once. Building: the file
 | 10 budget not visible | one session, no hidden stages |
 | 11 author = reviewer | no local reviewer |
 | 13 topic choice | seeds chosen for static geometry (CAD) or what Renode models |
+
+## Update after the 27 November CAD handoff
+- The tasks that met the bar (cad-7: Kimi 0/5, Opus 2/5; cad-1 harder: Kimi 1/5, Opus 4/5) were made by one model freehand in Claude Code with the plugin's library tools and a checker. The judged pipelines (ZeeRicks1 `make`, plugin v0.3 `make-cad`) produced none: idea refusals over the "second source" bar ended several runs, and step caps cut sessions mid-edit. So the operator's impression "the plugin performs better" is really "one Claude session with good tools performs better"; v1.0 of the plugin and the skill are built around exactly that.
+- Added from the handoff: the beliefs model (`zr beliefs`), STEP export with `exportStep` and read-back, faster graders (cheap rejection before exact Booleans), graders that search the solver's free choices, per-model result recording (`zr result`), import of hand-built packages, and the lessons in `lessons/cad.md`.
+- Still open: a controlled comparison (same model, same topics, 5 tasks per arm) and per-check failure data from the platform.

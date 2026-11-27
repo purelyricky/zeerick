@@ -27,7 +27,7 @@ import { Task } from "../core/src/task"
 import { loadType, returnForm, typeIds, type TaskType } from "../core/src/types"
 import { hashOf, nowIso, readJson, writeJson } from "../core/src/util"
 
-const config: Config = loadConfig(process.env.ZEERICKS1_WORKSPACE ?? process.cwd(), process.env)
+const config: Config = loadConfig(process.env.ZEERICKS1_WORKSPACE || process.cwd(), process.env)
 const currentFile = join(config.workspace, "status", "plugin-current.json")
 const deps = { config } as Deps
 

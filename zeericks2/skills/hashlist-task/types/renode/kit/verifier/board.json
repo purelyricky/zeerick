@@ -1,0 +1,7 @@
+{
+  "board": "nucleo_f767zi",
+  "project": "/app/project",
+  "build_timeout_s": 900,
+  "copy_in": ["src", "prj.conf", "app.overlay", "CMakeLists.txt", "Kconfig", "boards"],
+  "locked_files": {}
+}

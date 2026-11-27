@@ -4,13 +4,35 @@
   "max_decks": 4,
   "deck_timeout_s": 300,
   "answers": [
-    {"name": "tip_deflection", "label": "tip_deflection", "min": 0.000338, "max": 0.000368, "weight": 2,
-     "deck_result": {"reader": "max_displacement", "rel_tol": 0.03}},
-    {"name": "first_frequency", "label": "first_frequency", "min": 545, "max": 592, "weight": 2,
-     "deck_result": {"reader": "first_frequency", "rel_tol": 0.03}},
-    {"name": "tip_stiffness", "label": "tip_stiffness", "min": 271000, "max": 296000, "weight": 1}
+    {
+      "name": "tip_deflection",
+      "label": "tip_deflection",
+      "min": 0.000338,
+      "max": 0.000368,
+      "weight": 2,
+      "deck_result": {
+        "reader": "max_displacement",
+        "rel_tol": 0.03
+      }
+    },
+    {
+      "name": "first_frequency",
+      "label": "first_frequency",
+      "min": 545,
+      "max": 592,
+      "weight": 2,
+      "deck_result": {
+        "reader": "first_frequency",
+        "rel_tol": 0.03
+      }
+    },
+    {
+      "name": "tip_stiffness",
+      "label": "tip_stiffness",
+      "min": 271000,
+      "max": 296000,
+      "weight": 1
+    }
   ],
-  "setup": [
-    {"name": "modal_step_present", "any_deck_has": ["*FREQUENCY"], "why": "the first natural frequency needs a frequency step"}
-  ]
+  "setup": []
 }

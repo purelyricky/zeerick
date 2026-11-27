@@ -1,0 +1,1 @@
+- 2026-11-26: A NUCLEO grader that assumed /app/serial.log scored a correct answer 0.00 on Verify. The serial source is unconfirmed: keep read_serial() probing, read info.details.serial_source from the first Verify, then zr confirm-serial.

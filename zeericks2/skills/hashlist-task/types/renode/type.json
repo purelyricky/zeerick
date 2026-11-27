@@ -1,0 +1,35 @@
+{
+  "id": "renode",
+  "title": "Zephyr firmware on simulated boards (Renode)",
+  "pay": 300,
+  "image": "ghcr.io/talentrator/dop-docker-images/zephyr-renode:latest",
+  "image_note": "Pin the digest the builder's toolchain screen shows. Brief read 2026-11-27: Zephyr 4.4.2, SDK 1.0.1, Renode 1.17.0.",
+  "limits": {"steps": 100, "internet": "off"},
+  "answer_paths": ["/app/project/"],
+  "required": ["title.txt", "agent/PROMPT.md", "task/", "hooks/setup.sh", "references/gold.py", "references/steps.md", "verifier/report.py", "verifier/runner.py", "HANDOFF.md", "IDEA.md"],
+  "naive_min": 2,
+  "naive_max": null,
+  "derived_min": 3,
+  "checks_min": 5,
+  "flat_task_dir": true,
+  "allowed_ext": [".zip", ".md", ".txt", ".csv", ".json", ".png"],
+  "forbidden_ext": [".pdf"],
+  "steps_sections": ["Idea", "Requirements", "Margins"],
+  "boards_supported": ["nucleo_f767zi", "stm32f4_disco", "stm32f072b_disco", "nrf52840dk/nrf52840", "cortex_r8_virtual"],
+  "screens": [
+    ["3.1-task-files", ["task/"]],
+    ["3.1-hooks", ["hooks/"]],
+    ["4.1-title", ["title.txt"]],
+    ["4.2-context", ["agent/CONTEXT.md"]],
+    ["4.3-prompt", ["agent/PROMPT.md"]],
+    ["5.1-steps", ["references/steps.md"]],
+    ["5.2-correct-answer", ["references/gold.py"]],
+    ["5.3-common-mistakes", ["references/"]],
+    ["5.4-verifier", ["verifier/"]]
+  ],
+  "rehearse": {
+    "solve": "python3 {ref}",
+    "grade": "python3 /tests/report.py",
+    "grade_timeout_s": 1800
+  }
+}

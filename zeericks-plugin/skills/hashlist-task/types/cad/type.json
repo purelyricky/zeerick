@@ -1,0 +1,117 @@
+{
+  "id": "cad",
+  "title": "CAD part to an engineering standard (FreeCAD 1.1 CLI)",
+  "pay": 300,
+  "image": "ghcr.io/talentrator/dop-desktop@sha256:1ca6b6a0ec50bcb9bde404ada88895c3e75a7e8d56bdeed0ccd21be8a9d3674c",
+  "limits": {
+    "cpus": 2,
+    "memory": "4 GiB",
+    "disk": "8 GiB",
+    "grader_timeout_min": 30,
+    "steps": 200,
+    "working_min": 30,
+    "internet": "off"
+  },
+  "answer_paths": [
+    "/app/part.FCStd",
+    "/app/part.py"
+  ],
+  "required": [
+    "title.txt",
+    "agent/PROMPT.md",
+    "task/",
+    "references/gold.py",
+    "references/steps.md",
+    "verifier/report.py",
+    "verifier/grade.py",
+    "HANDOFF.md",
+    "IDEA.md"
+  ],
+  "naive_min": 2,
+  "naive_max": null,
+  "derived_min": 3,
+  "checks_min": 5,
+  "flat_task_dir": true,
+  "allowed_ext": [
+    ".step",
+    ".stp",
+    ".md",
+    ".txt",
+    ".csv",
+    ".png",
+    ".jpg",
+    ".jpeg"
+  ],
+  "forbidden_ext": [
+    ".pdf",
+    ".fcstd"
+  ],
+  "steps_sections": [
+    "Idea",
+    "Deciding clause",
+    "Requirements",
+    "Margins|Gold's numbers|Gold's margins"
+  ],
+  "screens": [
+    [
+      "3.1-task-files",
+      [
+        "task/"
+      ]
+    ],
+    [
+      "3.1-hooks",
+      [
+        "hooks/"
+      ]
+    ],
+    [
+      "4.1-title",
+      [
+        "title.txt"
+      ]
+    ],
+    [
+      "4.2-context",
+      [
+        "agent/CONTEXT.md"
+      ]
+    ],
+    [
+      "4.3-prompt",
+      [
+        "agent/PROMPT.md"
+      ]
+    ],
+    [
+      "5.1-steps",
+      [
+        "references/steps.md"
+      ]
+    ],
+    [
+      "5.2-correct-answer",
+      [
+        "references/gold.py"
+      ]
+    ],
+    [
+      "5.3-common-mistakes",
+      [
+        "references/"
+      ]
+    ],
+    [
+      "5.4-verifier",
+      [
+        "verifier/"
+      ]
+    ]
+  ],
+  "rehearse": {
+    "solve": "python3 {ref}",
+    "grader_build": "cd /app && python3 /tests/gold.py && mkdir -p /tests/hidden && mv /app/part.FCStd /tests/hidden/truth.FCStd && mv /app/scene.FCStd /tests/hidden/scene.FCStd && mv /app/rules.json /tests/hidden/rules.json && rm -f /app/part.py",
+    "grade": "python3 /tests/report.py"
+  },
+  "beliefs_expected": true
+}

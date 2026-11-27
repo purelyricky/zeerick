@@ -1,49 +1,44 @@
-# ZeeRicks plugin for Claude Code
+# ZeeRicks plugin for Claude Code (v1.0)
 
-Makes CAD (FreeCAD) and firmware tasks with Claude as the agent.
+Authors and revises Hashlist benchmark tasks with Claude: CAD (FreeCAD), Zephyr on Renode, real-board firmware (NUCLEO, UNO Q, Nano Matter, xG24, PSoC 6), SDC timing constraints, CalculiX FEA. One Claude session per task; no judge or reviewer agents; no model grades anything locally.
+
+## Why v1.0 changed
+The tasks that met the platform's bar (cad-7: Kimi 0 of 5 full; cad-1 harder: Kimi 1 of 5) were built by Claude working freehand in one session, using the plugin's library tools and a checker, not by the idea-judge, tasker and four-reviewer loop of v0.3 (that loop's one plugin run stopped after an idea verdict and built nothing). v1.0 packages that way of working: the `hashlist-task` skill, its free checker `zr`, the beliefs step that proved each mistake costs a check, and the desk server for the book library.
 
 ## Install
-
-In Claude Code, with the path of this folder:
-
 ```text
 /plugin marketplace add C:\path\to\zeericks-plugin
 /plugin install zeericks@zeericks-local
 ```
+Optional: give the workspace folder holding your book library when asked (the desk server uses it). Restart Claude Code.
 
-When asked, give the **workspace folder** (the one holding `zeericks1.json`, the library, `work/` and `submit/`). Restart Claude Code.
-
-Needs on this machine: Docker Desktop (running), Bun, Node, and for setup Python and `uv`.
+Needs Python 3. For the library and the FreeCAD box: Bun, Docker and a set-up ZeeRicks workspace (`/zeericks:setup`).
 
 ## Use
-
+Open Claude Code in the folder where tasks should be written, then:
 ```text
-/zeericks:make-cad
-/zeericks:make-cad cad-freecad "a hydraulic manifold interface"
-/zeericks:setup
+/zeericks:new cad
+/zeericks:new board --board nucleo
+/zeericks:revise cad-7            (then paste the reviewer's text)
+/zeericks:revise C:\old\submit\cad-2-20261127-0004
+/zeericks:result cad-7 kimi-k3.1-pro 0.64,0.64,0.64,0.64,0.64
 ```
+Or just ask: "make a Renode task", "the reviewer says this is too easy: ...". The skill triggers on its own.
 
-The output is in `<workspace>/submit/<task>/`; notes about it are in `<workspace>/work/<task>/record/CHECK.md`.
+Output: `submit/<id>-v<N>/`, one folder per builder screen plus `READ-ME-DO-NOT-UPLOAD.txt`, and a zip.
 
 ## What is inside
-
 | Part | Does |
 |---|---|
-| `desk` MCP server | the locked box, the library, idea card checks, rehearsal, export |
-| `tasker` agent | authors the task; reaches only the box, the library and the web |
-| `idea-judge` agent | refuses easy ideas before anything is built |
-| `reviewer` agent | blind reader, domain checker, grader attacker, final judge |
-| `make-cad` skill | the loop |
-| `core/` | the studio's own code, task types and grader kits |
+| `skills/hashlist-task/` | the skill: procedure, references (rules, method, revising), five task types with brief, playbook, seeds, kits; `scripts/zr.py` (no model calls) |
+| `commands/` | `/zeericks:new`, `/zeericks:revise`, `/zeericks:result` |
+| `.mcp.json`, `server/`, `core/` | the desk server: `research_search`, `research_read`, `research_page`, `rule_search` over the book library; `studio_status`; the FreeCAD box. Optional |
+| `skills/setup/` | prepare the library and images |
 
-Not included: keys, books, standards, or earlier tasks. They stay in your workspace.
+The skill is built from `zeericks2/skills/hashlist-task` by `zeericks2/build_dist.py`; edit it there.
 
-## Differences from `zeericks1 make`
+## The skill on its own
+`hashlist-task-skill.zip` (from `zeericks2/dist/`) works without the plugin: unzip into `~/.claude/skills/` for Claude Code, or upload it in claude.ai under Settings, Capabilities, Skills (code execution on). Without the plugin there is no book library; the skill then quotes public sources.
 
-- The model is Claude, on your Claude plan, not the studio's model.
-- No hard token ceiling or step count; agents have turn limits only.
-- The loop is followed by Claude from the skill. The server enforces the important gates: no package is written before an idea is accepted (through `box_write`), and nothing is exported unless it rehearses.
-- The tasker is told not to fetch the platform; Claude Code does not enforce that.
-- Your main Claude session keeps its other tools. Only the tasker and reviewers are restricted.
-
-Every package is labelled AI-authored. The plugin never contacts the platform.
+## Never
+Contact the platform, upload, verify, run or submit anything; remove the AI-authored label; claim human authorship.

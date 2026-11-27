@@ -15,16 +15,21 @@ SRC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 class Harness(unittest.TestCase):
     def setUp(self):
-        self.root = tempfile.mkdtemp(prefix="zr-test-")
-        for item in ("tools", "types", "lessons", "ledger"):
-            shutil.copytree(os.path.join(SRC, item), os.path.join(self.root, item))
+        # skill code in one temp folder, the workspace (tasks, submit, ledger, lessons) in another
+        self.skill_parent = tempfile.mkdtemp(prefix="zr-skill-")
+        shutil.copytree(os.path.join(SRC, "skills", "hashlist-task"), os.path.join(self.skill_parent, "hashlist-task"))
+        self.skill = os.path.join(self.skill_parent, "hashlist-task")
+        self.root = tempfile.mkdtemp(prefix="zr-ws-")
 
     def tearDown(self):
         shutil.rmtree(self.root, ignore_errors=True)
+        shutil.rmtree(self.skill_parent, ignore_errors=True)
 
     def zr(self, *args, stdin=None, ok=None):
-        p = subprocess.run([sys.executable, os.path.join(self.root, "tools", "zr.py"), *args], capture_output=True, text=True,
-                           input=stdin, cwd=self.root)
+        env = dict(os.environ)
+        env.pop("ZR_HOME", None)
+        p = subprocess.run([sys.executable, os.path.join(self.skill, "scripts", "zr.py"), *args], capture_output=True, text=True,
+                           input=stdin, cwd=self.root, env=env)
         if ok is True:
             self.assertEqual(p.returncode, 0, p.stdout + p.stderr)
         if ok is False:
@@ -142,7 +147,7 @@ class TestRenode(Harness):
         self.assertIn("1 hidden scenarios", out)
 
     def test_runner_script_and_evaluate(self):
-        sys.path.insert(0, os.path.join(self.root, "types", "renode", "kit", "verifier"))
+        sys.path.insert(0, os.path.join(self.skill, "types", "renode", "kit", "verifier"))
         try:
             import runner
         finally:
@@ -184,8 +189,11 @@ class TestCalculixEndToEnd(Harness):
         self.assertLess(results["naive_rigid.py"]["reward"], 1.0)
         self.assertIn("first_frequency", results["naive_rigid.py"]["info"]["failed"])
         self.assertIn("first_frequency_from_deck", results["naive_typed.py"]["info"]["failed"])
+        b = self.zr("beliefs", "c")
+        self.assertEqual(b.returncode, 0, b.stdout + b.stderr)
         c = self.zr("check", "c")
         self.assertEqual(c.returncode, 0, c.stdout)
+        self.assertNotIn("WARN", c.stdout.replace("WARN no reference .inp", ""))
         p = self.zr("pack", "c", ok=True)
         sub = os.path.join(self.root, "submit", "c-v1")
         self.assertTrue(os.path.isfile(os.path.join(sub, "READ-ME-DO-NOT-UPLOAD.txt")))
@@ -193,6 +201,64 @@ class TestCalculixEndToEnd(Harness):
         self.assertFalse(os.path.exists(os.path.join(sub, "5.3-common-mistakes", "steps.md")))
         self.assertTrue(os.path.isfile(sub + ".zip"))
         self.assertIn("c", self.zr("ledger").stdout)
+
+
+class TestBeliefsAndResult(Harness):
+    def test_kit_beliefs_example_passes_and_check_flags_template(self):
+        self.zr("new", "cad", "--id", "b", ok=True)
+        p = self.zr("beliefs", "b", ok=True)
+        for n in ("naive_a", "naive_b", "naive_c", "naive_d"):
+            self.assertIn(n, p.stdout)
+        self.assertNotIn("WARN", p.stdout)
+        self.assertIn("EXAMPLE-REPLACE", self.zr("check", "b").stdout)  # the example must be replaced before packing
+
+    def test_beliefs_catches_a_belief_that_changes_nothing(self):
+        self.zr("new", "cad", "--id", "b2", ok=True)
+        path = os.path.join(self.task("b2"), "references", "beliefs.py")
+        s = open(path).read().replace('"naive_d": {"length_rule": "standard_32"', '"naive_d": {"length_rule": "minimum"')
+        open(path, "w").write(s)
+        p = self.zr("beliefs", "b2", ok=False)
+        self.assertIn("naive_d        FAIL (passes everything", p.stdout)
+        self.assertIn("check wall_clearance is failed by no wrong belief", p.stdout)
+
+    def test_result_reports_the_bar(self):
+        self.zr("new", "cad", "--id", "r", ok=True)
+        p = self.zr("result", "r", "--model", "kimi-k3.1-pro", "--scores", "1,1,1,0.8,1", ok=True)
+        self.assertIn("TOO EASY", p.stdout)
+        p = self.zr("result", "r", "--model", "claude-opus-5.5", "--scores", "1,1,1,1,1", "--lesson", "printed values", ok=True)
+        self.assertIn("lesson added", p.stdout)
+        self.assertIn("printed values", open(os.path.join(self.root, "lessons", "cad.md")).read())
+
+
+class TestRealCadTasks(unittest.TestCase):
+    """The imported CAD tasks that met the platform's bar must pass the free check (no false giveaways)."""
+
+    def test_cad1_cad7_clean(self):
+        for t in ("cad-1", "cad-7"):
+            if not os.path.isdir(os.path.join(SRC, "tasks", t)):
+                self.skipTest("tasks not in this checkout")
+            p = subprocess.run([sys.executable, os.path.join(SRC, "skills", "hashlist-task", "scripts", "zr.py"), "check", t],
+                               capture_output=True, text=True, env=dict(os.environ, ZR_HOME=SRC))
+            self.assertEqual(p.returncode, 0, p.stdout)
+
+
+class TestSkillFormat(unittest.TestCase):
+    """Agent Skills rules: name lowercase/hyphens <= 64 chars, no reserved words; description <= 1024; body < 500 lines;
+    every file the body links to exists."""
+
+    def test_skill_md(self):
+        import re
+        path = os.path.join(SRC, "skills", "hashlist-task", "SKILL.md")
+        text = open(path).read()
+        m = re.match(r"^---\nname: (.+)\ndescription: (.+)\n---\n(.*)$", text, re.S)
+        self.assertIsNotNone(m, "frontmatter must be name then description")
+        name, desc, body = m.group(1).strip(), m.group(2).strip(), m.group(3)
+        self.assertRegex(name, r"^[a-z0-9-]{1,64}$")
+        self.assertNotRegex(name, r"anthropic|claude")
+        self.assertLessEqual(len(desc), 1024)
+        self.assertLess(len(body.splitlines()), 500)
+        for link in re.findall(r"\]\(([^)]+)\)", body):
+            self.assertTrue(os.path.exists(os.path.join(os.path.dirname(path), link)), link)
 
 
 if __name__ == "__main__":

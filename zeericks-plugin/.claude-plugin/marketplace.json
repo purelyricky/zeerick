@@ -7,7 +7,7 @@
     {
       "name": "zeericks",
       "source": "./",
-      "description": "ZeeRicks task authoring"
+      "description": "Hashlist task authoring: the hashlist-task skill, commands and the book-library desk server"
     }
   ]
 }

@@ -1,0 +1,114 @@
+{
+  "id": "sdc",
+  "title": "Timing constraints: write or repair the SDC of a block (OpenSTA)",
+  "pay": 500,
+  "image": "openroad/orfs (pin the digest the builder shows; brief: OpenSTA 3.2.0, Yosys 0.68, sky130_fd_sc_hd tt_025C_1v80)",
+  "limits": {
+    "steps": 150,
+    "working_min": 60,
+    "internet": "off"
+  },
+  "answer_paths": [
+    "/app/block/constraints/block.sdc"
+  ],
+  "required": [
+    "title.txt",
+    "agent/PROMPT.md",
+    "task/",
+    "references/gold.py",
+    "references/steps.md",
+    "verifier/report.py",
+    "verifier/plan.json",
+    "HANDOFF.md",
+    "IDEA.md"
+  ],
+  "naive_min": 4,
+  "naive_max": null,
+  "derived_min": 3,
+  "checks_min": 6,
+  "flat_task_dir": false,
+  "allowed_ext": [
+    ".v",
+    ".sv",
+    ".sdc",
+    ".md",
+    ".txt",
+    ".csv",
+    ".json",
+    ".tcl",
+    ".lib",
+    ".rpt",
+    ".png"
+  ],
+  "forbidden_ext": [
+    ".pdf"
+  ],
+  "steps_sections": [
+    "Idea",
+    "Requirements",
+    "Derivation"
+  ],
+  "screens": [
+    [
+      "3.1-task-files",
+      [
+        "task/"
+      ]
+    ],
+    [
+      "3.1-hooks",
+      [
+        "hooks/"
+      ]
+    ],
+    [
+      "4.1-title",
+      [
+        "title.txt"
+      ]
+    ],
+    [
+      "4.2-context",
+      [
+        "agent/CONTEXT.md"
+      ]
+    ],
+    [
+      "4.3-prompt",
+      [
+        "agent/PROMPT.md"
+      ]
+    ],
+    [
+      "5.1-steps",
+      [
+        "references/steps.md"
+      ]
+    ],
+    [
+      "5.2-correct-answer",
+      [
+        "references/gold.py",
+        "references/alt_1.sdc",
+        "references/alt_2.sdc"
+      ]
+    ],
+    [
+      "5.3-common-mistakes",
+      [
+        "references/"
+      ]
+    ],
+    [
+      "5.4-verifier",
+      [
+        "verifier/"
+      ]
+    ]
+  ],
+  "rehearse": {
+    "solve": "python3 {ref}",
+    "grade": "python3 /tests/report.py"
+  },
+  "beliefs_expected": true
+}

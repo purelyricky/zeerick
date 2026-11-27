@@ -1,0 +1,165 @@
+{
+  "id": "board",
+  "title": "Firmware on a real board (graded from serial output)",
+  "pay": 150,
+  "limits": {
+    "cpus": 4,
+    "memory": "8 GiB",
+    "disk": "8 GiB",
+    "steps": 100,
+    "working_min": 30,
+    "grader_timeout_min": 15,
+    "internet": "off"
+  },
+  "answer_paths": [
+    "/app/myproject/"
+  ],
+  "boards": {
+    "nucleo": {
+      "title": "NUCLEO-H503RB (STM32CubeH5)",
+      "image": "ghcr.io/talentrator/dop-docker-images/stm32cube-h5@sha256:f0c94ffbab9e9d8092a6eb248c9a90f44c484bd8130784e046179a9aed8a6879",
+      "build": "stm32h5-build",
+      "answer_paths": [
+        "/app/myproject/"
+      ],
+      "typed_input": true
+    },
+    "unoq": {
+      "title": "Arduino UNO Q (arduino:zephyr)",
+      "image": "ghcr.io/talentrator/dop-docker-images/arduino-unoq@sha256:b573aa9a42038a6b028ced9779d5d71cc0b561c78174b979d86e9e5702d9f00f",
+      "build": "unoq-build",
+      "answer_paths": [
+        "/app/mysketch/"
+      ],
+      "stale_lines": true
+    },
+    "nano-matter": {
+      "title": "Arduino Nano Matter (SiliconLabs:silabs)",
+      "image": "ghcr.io/talentrator/dop-docker-images/arduino-nano-matter@sha256:7a5d426c70e473691565c16a0e9c3138d37f5b3e2cae1149d9a8b64a15ed97ae",
+      "build": "nano-matter-build",
+      "answer_paths": [
+        "/app/mysketch/"
+      ]
+    },
+    "xg24": {
+      "title": "xG24 Dev Kit (Simplicity SDK)",
+      "image": "ghcr.io/talentrator/dop-docker-images/simplicity-sdk@sha256:7267608c27f541772217a5b685dddcd3ca9ac419215a4e9683eda17284a3fea9",
+      "build": "sisdk-build",
+      "answer_paths": [
+        "/app/myproject/"
+      ]
+    },
+    "psoc6": {
+      "title": "PSoC 6 AI Kit (ModusToolbox)",
+      "image": "ghcr.io/talentrator/dop-docker-images/mtb-psoc6@sha256:bd6185f02276b75d313fd857620f573480685d86c58b0dbf301108c511ad1a07",
+      "build": "psoc6-build",
+      "answer_paths": [
+        "/app/myproject/"
+      ]
+    }
+  },
+  "required": [
+    "title.txt",
+    "agent/PROMPT.md",
+    "task/",
+    "references/gold.py",
+    "references/steps.md",
+    "verifier/report.py",
+    "HANDOFF.md",
+    "IDEA.md",
+    "meta/fixtures.json"
+  ],
+  "naive_min": 1,
+  "naive_max": 3,
+  "derived_min": 2,
+  "checks_min": 4,
+  "flat_task_dir": false,
+  "allowed_ext": [
+    ".md",
+    ".txt",
+    ".csv",
+    ".c",
+    ".h",
+    ".cpp",
+    ".ino",
+    ".slcp",
+    ".json",
+    ".log",
+    ".png",
+    ".zip",
+    ".mk",
+    ".cmake",
+    ""
+  ],
+  "forbidden_ext": [
+    ".pdf"
+  ],
+  "selftest": true,
+  "steps_sections": [
+    "Idea",
+    "Trap",
+    "Requirements",
+    "Measured"
+  ],
+  "screens": [
+    [
+      "3.1-task-files",
+      [
+        "task/"
+      ]
+    ],
+    [
+      "3.1-hooks",
+      [
+        "hooks/"
+      ]
+    ],
+    [
+      "4.1-title",
+      [
+        "title.txt"
+      ]
+    ],
+    [
+      "4.2-context",
+      [
+        "agent/CONTEXT.md"
+      ]
+    ],
+    [
+      "4.3-prompt",
+      [
+        "agent/PROMPT.md"
+      ]
+    ],
+    [
+      "5.1-steps",
+      [
+        "references/steps.md"
+      ]
+    ],
+    [
+      "5.2-correct-answer",
+      [
+        "references/gold.py"
+      ]
+    ],
+    [
+      "5.3-common-mistakes",
+      [
+        "references/"
+      ]
+    ],
+    [
+      "5.4-verifier",
+      [
+        "verifier/"
+      ]
+    ]
+  ],
+  "rehearse": {
+    "solve": "python3 {ref} && for d in /app/myproject /app/mysketch; do if [ -d $d ]; then B=$(ls /usr/local/bin | grep -E -- '-build$' | head -1); $B $d 2>&1 | tail -n 20; fi; done",
+    "grade": "true",
+    "build_only": true
+  }
+}

@@ -1,0 +1,5 @@
+Control cable
+
+Construction: 7x7 corrosion-resistant steel wire rope
+Nominal outside diameter: 1.6 mm (treat as the cable envelope)
+In service the cable under tension sits on the bottom of the pulley groove.

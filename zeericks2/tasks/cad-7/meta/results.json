@@ -1,0 +1,30 @@
+[
+  {
+    "version": 1,
+    "model": "kimi-k3.1-pro",
+    "scores": [
+      0.64,
+      0.64,
+      0.64,
+      0.64,
+      0.64
+    ],
+    "failed_checks": [],
+    "when": "2026-11-27",
+    "note": "identical: one repeated misreading"
+  },
+  {
+    "version": 1,
+    "model": "claude-opus-5.5",
+    "scores": [
+      0.86,
+      0.86,
+      1.0,
+      1.0,
+      0.86
+    ],
+    "failed_checks": [],
+    "when": "2026-11-27",
+    "note": ""
+  }
+]

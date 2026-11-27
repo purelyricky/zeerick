@@ -1,0 +1,18 @@
+Pulley station, installation data (millimetres)
+
+Frame: the frame of pulley.step. The pulley turns about the Z axis. Both cable runs lie in the z = 0 plane.
+Pulley: as modelled in pulley.step (reference hardware, it rotates).
+
+Spindle: fixed, 5.2 mm diameter, on the Z axis, long enough to carry the keeper on either side of the pulley.
+The keeper is carried on the spindle with a bore of 5.2 to 5.4 mm diameter.
+
+Cable routing: the cable passes over the +Y side of the pulley. Each run is straight from the pulley to the
+point given below.
+
+Run A, to a fixed fairlead:            x = -4.0,  y = -40.0
+Run B, to a bellcrank clevis, which moves with the controls:
+    controls neutral:                  x =  9.0,  y = -40.0
+    one end of travel:                 x = 16.0,  y = -39.0
+    other end of travel:               x =  2.0,  y = -40.0
+
+Minimum clearance from the keeper to the pulley, and to the cable in any control position: 0.25 mm.

@@ -1,0 +1,16 @@
+Hardware available (millimetres)
+
+Bolt blank, one size: M8 x 1 thread
+    full-diameter body 8.0; thread region drawn as a plain 6.8 diameter cylinder
+    round head 14 diameter x 4 high
+    forged under-head fillet radius 0.8, not reworkable
+    body length, thread length and any cross hole are machined to your drawing
+
+Plain washer: 1.2 thick, inside diameter 8.4. Up to five per bolt.
+Countersunk washer: 2.0 thick, countersunk on one face to clear a 0.8 fillet. One per bolt at most.
+    (Either washer type may be fitted wherever it is suitable.)
+
+Self-locking (prevailing torque) nut, M8 x 1: height 7.5.
+Castle nut, M8 x 1: height 7.5; slots 3.6 deep in the outer end. The nut can be turned to line a slot up
+    with a cross hole.
+Cotter pin: 2.0 diameter. It must sit fully within the depth of a castle nut slot.

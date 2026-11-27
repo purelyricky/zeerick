@@ -1,54 +1,49 @@
 # ZeeRicks2
 
-Authors Hashlist tasks end to end for an AI-labelled benchmark. The operator picks a task type; the agent picks the idea, builds the task, and leaves a folder per builder screen ready to upload. Platform reviews come back in with one command.
+Authors and revises Hashlist benchmark tasks for an AI-labelled dataset. The operator names a task type or pastes platform feedback; Claude (or OpenCode, Codex) does the rest in one session and leaves a folder per builder screen.
 
-Five task types: `renode` (Zephyr on Renode, $300), `board` (NUCLEO, UNO Q, Nano Matter, xG24, PSoC 6, $150), `sdc` (timing constraints, $500), `calculix` (FEA, $300), `cad` (FreeCAD to a standard, $300).
+**One source, three ways to use it.** The skill `skills/hashlist-task/` is the whole method and tooling. `python3 build_dist.py` makes:
 
-## Use it
-Needs Python 3.9+ and either Claude Code or OpenCode. Docker and the type's image are optional (only for `zr rehearse`).
+| Deliverable | For |
+|---|---|
+| `dist/hashlist-task-skill.zip` | the skill alone: `~/.claude/skills/` (Claude Code) or claude.ai Settings, Capabilities, Skills |
+| `../zeericks-plugin/` and `dist/zeericks-plugin.zip` | the Claude Code plugin: the skill, `/zeericks:new`, `/zeericks:revise`, `/zeericks:result`, and the desk server (book library, FreeCAD box) |
+| this folder, `dist/zeericks2-harness.zip` | repo mode: open the folder in Claude Code or OpenCode; `/new`, `/revise`, `/result`; `AGENTS.md` points at the skill |
 
-Open this folder in Claude Code (or OpenCode) and type:
+Types: `cad` ($300, the only type with platform results), `renode` ($300), `board` ($150, five boards), `sdc` ($500), `calculix` ($300).
 
+## Use (repo mode)
 ```text
-/new renode
-/new board --board nucleo
 /new cad
-/revise cad-001-20261127   (then paste the platform's review)
-/revise C:\path\to\old\submit\cad-2-...-004   (an old ZeeRicks1 folder: it is imported first)
+/revise cad-7        (then paste the review)
+/result cad-7 kimi-k3.1-pro 0.64,0.64,0.64,0.64,0.64
 ```
-
-The result is `submit/<id>-v<version>/` and a zip of it: one folder per builder screen and `READ-ME-DO-NOT-UPLOAD.txt` saying what goes where (answer paths on 5.2 first). Upload, Verify, Run on the platform. Paste what comes back into `/revise`.
-
-Without an agent, the same tool by hand:
-
+By hand:
 ```bash
-python3 tools/zr.py new calculix
+python3 skills/hashlist-task/scripts/zr.py new cad
 ```
 ```bash
-python3 tools/zr.py check calculix-001-20261127
+python3 skills/hashlist-task/scripts/zr.py beliefs cad-001-20261127
 ```
 ```bash
-python3 tools/zr.py pack calculix-001-20261127
+python3 skills/hashlist-task/scripts/zr.py check cad-001-20261127
+```
+```bash
+python3 skills/hashlist-task/scripts/zr.py pack cad-001-20261127
 ```
 
-## What is where
+## The method in one paragraph
+Choose several coupled decisions, each with a plausible wrong reading that still gives a clean answer (METHOD.md). Model the solver's beliefs in `references/beliefs.py` and run `zr beliefs`: gold passes, each wrong belief fails its own check, valid variants pass, every limit binds. Then build from one generator script; give inputs, never results (`zr check` fails a task whose prompt prints a derived value or whose STEP has no solid); pack; let the platform's Verify and Run judge; record what comes back with `zr result` and `zr revise`.
+
+## Workspace contents
 | Path | What |
 |---|---|
-| `AGENTS.md` (`CLAUDE.md` imports it) | the agent's whole procedure: new, revise, token discipline, hard rules |
-| `.claude/commands/`, `.opencode/command/` | `/new` and `/revise` |
-| `tools/zr.py` | the free half: scaffold, check, selftest, rehearse, bundle, pack, revise, import, ledger, lessons |
-| `types/_common/RULES.md` | platform rules every task follows; reward.json format |
-| `types/<type>/` | `BRIEF.md` (platform facts), `PLAYBOOK.md` (how an expert makes it hard), `SEEDS.md` (inspiration with sources), `type.json` (box, answer paths, screens, limits), `kit/` (templates and tested grader code) |
-| `tasks/<id>/` | one task: the upload files, `IDEA.md`, `HANDOFF.md`, `meta/` (derived values, reviews, state), `history/v<N>/` |
-| `submit/` | packed versions |
-| `ledger/ideas.jsonl`, `lessons/<type>.md` | ideas used; what the platform taught |
-| `docs/DIAGNOSIS.md` | why ZeeRicks1 burned tokens and what changed |
-| `tests/` | `python3 -m unittest discover -s tests` |
+| `tasks/cad-1`, `tasks/cad-7`, `tasks/cad-8` | the 27 November CAD tasks (imported from the handoff), with derived values, evidence and the original generators in `build/` (absolute paths: a record) |
+| `tasks/<id>/meta/results.json` | platform runs recorded with `zr result` |
+| `ledger/ideas.jsonl`, `lessons/<type>.md` | ideas used and what each result taught (seeded from the skill) |
+| `tests/` | `python3 -m unittest discover -s tests` (15 tests; the CalculiX one runs the real solver when `ccx` is installed) |
+| `docs/DIAGNOSIS.md` | why ZeeRicks1 spent a million tokens per idea, what changed, and what the handoff showed |
 
-## What is proven and what is not
-- Proven here: the CLI (10 tests); the CalculiX grader on real `ccx` 2.21 runs (gold 1.00; a rigid-mount answer and a typed-in answer each lose their own checks; any unit system accepted); the Renode runner's script generation and checks on synthetic console output; the board grader on made-up transcripts, including stale pre-reset lines and no serial text at all.
-- Not proven: any grader inside the platform's images (the image registry was not reachable from the build machine); the Renode runner against real Renode 1.17 (`CloseFileBackend`, per-board Monitor names); the SDC kit against OpenSTA 3.2.0; how board serial text reaches `report.py` (the kit finds out on the first Verify); whether any task meets the platform's difficulty bar.
-- First task of each type: treat it as a calibration run. Record its token cost and the platform result with `zr lesson`.
-
-## Platform note
-Every brief says AI-generated tasks are rejected and pressing Run hands a task in for review. The operator states there is a written agreement with Hashlist for this benchmark. Packages are labelled AI-authored in their READ-ME and nothing uploaded claims human authorship.
+## Proven and not
+- Proven here: the CLI; the CalculiX grader on real ccx runs (gold 1.00; rigid-mount and typed-number answers lose their own checks); the beliefs tool on the kit example and the demo; the giveaway check on cad-1 and cad-7 (clean) and cad-8 (a coincidental 12.0 flagged as a warning); the Renode runner's script generation; the board grader on made-up transcripts.
+- Not proven: graders inside the platform's images (registry blocked from the build machine); Renode against real Renode; SDC against OpenSTA; how board serial text reaches `report.py` (the first Verify tells); difficulty of any non-CAD type; whether plugin, harness or skill makes better tasks (the handoff's controlled test, 5 tasks per arm, is still to be run).

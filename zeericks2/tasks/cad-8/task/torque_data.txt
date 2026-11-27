@@ -1,0 +1,16 @@
+Resisting and disturbing torques about the hinge axis (maximum values, newton millimetres)
+
+1. Bearing friction, 150, constant over travel. Changes with environment and cycling.
+   Source: acceptance test of the flight hardware at the expected environmental extremes.
+
+2. Harness bending, changes with set and temperature. Source: analysis only.
+       angle      0    15    30    45    60    75    90
+       torque    40    40   190   300   340   300   190
+   Take it as linear between the listed angles.
+
+3. Vehicle spin load on the panel, 100, constant over travel. Not affected by environment or cycling.
+   Source: qualification test.
+
+4. Disturbance while deployed, which tries to back the panel off its latch position: 350.
+   Source: analysis only. The latch is not to be relied on; the springs hold the panel on the stop.
+   No friction or harness torque is to be counted as helping to hold.

@@ -1,0 +1,16 @@
+Control-linkage pivot joint (millimetres)
+
+Frame: that of joint.step. The pivot axis is Z. z = 0 is the outer face of the near ear.
+joint.step shows, at nominal size: near ear, rotating link, far ear (all bored on the axis),
+and a piece of fixed structure beyond the far ear.
+
+Manufactured thicknesses, stacked face to face:
+    near ear  4 +/- 0.15
+    link     10 +/- 0.3
+    far ear   4 +/- 0.15
+Bores are as modelled. The members may not be reworked.
+
+The link turns about the bolt in service. The joint is installed with negligible preload.
+The full-diameter body of the bolt must bear over the whole thickness of all three members.
+Keep at least 0.5 mm between the bolt and the fixed structure.
+The line fits one standard hardware build-up to every unit: no selective assembly, no shimming.

@@ -1,0 +1,123 @@
+[
+  {
+    "id": "pulley_guard",
+    "idea": "Guard a cable pulley across both lead departures",
+    "scores": {
+      "job": 5,
+      "deciding": 5,
+      "silent": 4,
+      "derivable": 5,
+      "observable": 5,
+      "robust": 4,
+      "alternatives": 4,
+      "new": 5
+    },
+    "evidence": "NASA-STD-5017B p.44 specifies guards up to cable tangencies; visible fixed keeper.",
+    "chosen": true
+  },
+  {
+    "id": "adjustable_clearance",
+    "idea": "Allow clearance over full mechanism adjustment",
+    "scores": {
+      "job": 5,
+      "deciding": 4,
+      "silent": 4,
+      "derivable": 4,
+      "observable": 3,
+      "robust": 4,
+      "alternatives": 4,
+      "new": 5
+    },
+    "evidence": "NASA-STD-5017B p.18 \u00a74.2.5 requires full adjustability but a single static position is weak evidence."
+  },
+  {
+    "id": "bolt_runout",
+    "idea": "Choose bolt grip to avoid incomplete thread runout",
+    "scores": {
+      "job": 5,
+      "deciding": 5,
+      "silent": 4,
+      "derivable": 4,
+      "observable": 3,
+      "robust": 4,
+      "alternatives": 4,
+      "new": 5
+    },
+    "evidence": "NASA-STD-5020B p.42 \u00a74.7.5; thread geometry in a static STEP is hard to distinguish robustly."
+  },
+  {
+    "id": "thread_engagement",
+    "idea": "Use sufficient thread length in aluminum tapped holes",
+    "scores": {
+      "job": 5,
+      "deciding": 4,
+      "silent": 3,
+      "derivable": 4,
+      "observable": 3,
+      "robust": 4,
+      "alternatives": 4,
+      "new": 5
+    },
+    "evidence": "ECSS handbook p.61 \u00a76.4.2.9: 1.5 diameters, but source is a handbook rather than named standard."
+  },
+  {
+    "id": "retaining_ring",
+    "idea": "Use multiple-turn spiral retaining ring",
+    "scores": {
+      "job": 4,
+      "deciding": 5,
+      "silent": 3,
+      "derivable": 5,
+      "observable": 3,
+      "robust": 3,
+      "alternatives": 2,
+      "new": 5
+    },
+    "evidence": "NASA-STD-5017B p.45 \u00a74.17.1; real spiral cannot easily be judged from simple geometry."
+  },
+  {
+    "id": "separation_bolt",
+    "idea": "Retract release bolt beyond mating plane",
+    "scores": {
+      "job": 4,
+      "deciding": 4,
+      "silent": 3,
+      "derivable": 4,
+      "observable": 2,
+      "robust": 3,
+      "alternatives": 4,
+      "new": 5
+    },
+    "evidence": "NASA-STD-5017B p.43 \u00a74.14.1; retraction is a motion outcome, excluded."
+  },
+  {
+    "id": "pin_backup",
+    "idea": "Backup retention of quick-release pin",
+    "scores": {
+      "job": 4,
+      "deciding": 3,
+      "silent": 3,
+      "derivable": 4,
+      "observable": 3,
+      "robust": 3,
+      "alternatives": 4,
+      "new": 4
+    },
+    "evidence": "NASA-STD-5017B p.92 A.2.8.3 is best practice, pin ball loss dynamic."
+  },
+  {
+    "id": "bearing_shoulder",
+    "idea": "Keep bearing contact ellipse within shoulder",
+    "scores": {
+      "job": 4,
+      "deciding": 3,
+      "silent": 4,
+      "derivable": 3,
+      "observable": 2,
+      "robust": 3,
+      "alternatives": 3,
+      "new": 5
+    },
+    "evidence": "NASA-STD-5017B p.34 \u00a74.9 discusses ellipse but stresses are not static CAD observables."
+  }
+]

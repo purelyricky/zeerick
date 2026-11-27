@@ -1,0 +1,21 @@
+Deployment hinge, spring drive (millimetres, newtons, newton millimetres, degrees)
+
+Frame: that of hinge.step. The hinge axis is Z. hinge.step shows the fixed structure: the hinge shaft with its
+two collars, the spring anchor pin, and an equipment box.
+
+The arm turns on the shaft with the deploying panel. Angle 0 is stowed, 90 is deployed against its stop.
+Deployment is counter-clockwise seen from +Z.
+
+Arm: a flat plate 5 thick, centred on z = 0, bore 10.0 on the hinge axis, one spring pin hole 4.0 parallel to Z.
+At least 3.0 of material all round each hole.
+Keep at least 2.0 between the arm and the equipment box at every angle.
+
+Drive: two identical extension springs in parallel, one on each face of the arm, each hooked between the arm
+pin and the anchor pin. Length L is measured between the two pin axes.
+    force of one spring at length L:  F = Fi + k (L - L0)
+    free length L0 = 50
+    initial tension Fi = 12.0, tolerance +/- 15 percent
+    rate k = 0.40 per millimetre, tolerance +/- 10 percent
+    spring body outside diameter 8.0; keep at least 1.0 between the spring body and the hinge collars.
+
+Stop and latch: qualified for a total spring torque of not more than 1950 at the deployed position.

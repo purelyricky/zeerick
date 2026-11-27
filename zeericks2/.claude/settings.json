@@ -1,7 +1,7 @@
 {
   "permissions": {
     "allow": [
-      "Bash(python3 tools/zr.py:*)",
+      "Bash(python3 skills/hashlist-task/scripts/zr.py:*)",
       "Bash(python3:*)",
       "Bash(docker run:*)",
       "Bash(docker image inspect:*)",

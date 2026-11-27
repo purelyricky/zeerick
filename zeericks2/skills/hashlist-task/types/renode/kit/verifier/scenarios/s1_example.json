@@ -1,0 +1,12 @@
+{
+  "name": "s1_example",
+  "duration_s": 2.0,
+  "events": [
+    {"at_s": 0.5, "uart_in": "<FILL hidden input that changes the right output>\r\n"}
+  ],
+  "checks": [
+    {"name": "<FILL check_name>", "type": "uart_value", "pattern": "<FILL regex with one number group>", "min": 0, "max": 0,
+     "from_s": 0.5, "to_s": 2.0, "hidden_input": "<FILL what the firmware cannot know without doing the work>"},
+    {"name": "<FILL single_boot>", "type": "boot_count", "count": 1}
+  ]
+}

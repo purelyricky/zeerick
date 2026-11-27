@@ -1,0 +1,44 @@
+[
+ {
+  "name": "body end, lower bound",
+  "value": 18.6,
+  "unit": "mm",
+  "tol": 0.02
+ },
+ {
+  "name": "body end, upper bound",
+  "value": 19.0,
+  "unit": "mm",
+  "tol": 0.02
+ },
+ {
+  "name": "bolt end minimum",
+  "value": 31.7,
+  "unit": "mm",
+  "tol": 0.02
+ },
+ {
+  "name": "bolt end maximum",
+  "value": 32.0,
+  "unit": "mm",
+  "tol": 0.02
+ },
+ {
+  "name": "cotter axis lower",
+  "value": 27.1,
+  "unit": "mm",
+  "tol": 0.02
+ },
+ {
+  "name": "cotter axis upper",
+  "value": 27.5,
+  "unit": "mm",
+  "tol": 0.02
+ },
+ {
+  "name": "head face",
+  "value": -2.0,
+  "unit": "mm",
+  "tol": 0.01
+ }
+]

@@ -1,0 +1,7 @@
+{
+  "blocking": [],
+  "warnings": [
+    "verifier/grade.py mentions labels, face or edge counts, gold or a reference; check no valid design is failed for differing from yours",
+    "evidence/ideas.json is missing: no record of the idea tournament"
+  ]
+}

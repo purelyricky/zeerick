@@ -1,0 +1,38 @@
+[
+ {
+  "name": "cable centreline radius",
+  "value": 12.8,
+  "unit": "mm",
+  "tol": 0.02
+ },
+ {
+  "name": "run leaves to fairlead",
+  "value": 192.86,
+  "unit": "deg",
+  "tol": 0.1
+ },
+ {
+  "name": "bellcrank run, extreme",
+  "value": -15.78,
+  "unit": "deg",
+  "tol": 0.1
+ },
+ {
+  "name": "bellcrank run, other extreme",
+  "value": 4.63,
+  "unit": "deg",
+  "tol": 0.05
+ },
+ {
+  "name": "guard inner radius minimum",
+  "value": 14.78,
+  "unit": "mm",
+  "tol": 0.02
+ },
+ {
+  "name": "guard inner radius maximum",
+  "value": 15.6,
+  "unit": "mm",
+  "tol": 0.02
+ }
+]
